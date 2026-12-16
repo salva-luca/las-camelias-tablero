@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preguntas para Las Camelias</title>
+<meta name="claude:search" content="Lista de preguntas para Las Camelias, con lugar para responder cada una: datos de productores, packs, certificaciones, LinkedIn y fotos oficiales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/marca.css"><link rel="stylesheet" href="css/sitio.css">
+<style>
+.top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.prog{display:flex;align-items:center;gap:12px;font:700 15px/1 var(--fb)}
+.bar{width:180px;height:10px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--rojo);transition:width .3s}
+.aviso{font-size:14px;margin-bottom:22px}
+.qs{display:grid;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;grid-template-columns:44px 1fr;gap:4px 16px}
+.q.ok{border-color:light-dark(#9CC98A,#3F6B33)}
+.q .num{grid-row:span 3;width:40px;height:40px;border-radius:50%;background:var(--rojo);color:#fff;display:flex;align-items:center;justify-content:center;font:900 17px/1 var(--fb)}
+.q.ok .num{background:light-dark(#3E7D2C,#5FA34A)}
+.q h3{font-size:19px;margin:6px 0 6px}
+.q .para{font-size:13px;font-family:var(--fb);font-weight:700;color:var(--sub);text-transform:uppercase;letter-spacing:.06em}
+.q .ctx{color:var(--sub);font-size:15px;margin:0 0 12px}
+.q .ctx b{color:var(--ink)}
+.f{display:grid;gap:12px}
+.f label{display:grid;gap:6px;font:700 14px/1.3 var(--fb)}
+.f input[type=text],.f textarea{font:400 16px/1.4 var(--ft);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;width:100%;box-sizing:border-box}
+.f textarea{min-height:76px;resize:vertical}
+.f input:focus,.f textarea:focus{outline:2px solid var(--rojo);outline-offset:1px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 14px/1 var(--fb);cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.pie{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:14px}
+.pie label{display:inline-flex;align-items:center;gap:8px;font:700 14px/1 var(--fb);cursor:pointer;min-height:40px}
+.pie input{width:20px;height:20px;accent-color:var(--rojo)}
+.est{font-size:13px;color:var(--sub)}
+</style>
+</head>
+<body>
+<header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
+<h1>Preguntas para Las Camelias</h1>
+<p class="lead">Lo que necesitamos saber para que lo que publicamos sea exacto. Ninguna frena el arranque del 21/12. Pueden responder acá mismo, de a una y cuando puedan; cada respuesta se guarda sola.</p>
+</div></header>
+
+<section class="band"><div class="wrap">
+<div class="top"><div class="prog"><div class="bar"><i id="pb"></i></div><span id="pt">0 de 0 respondidas</span></div>
+<button class="btn" id="copiar"><span class="ic">⧉</span>Copiar todas las respuestas</button></div>
+<div class="pend aviso" id="aviso" hidden></div>
+<div class="qs" id="qs"></div>
+</div></section>
+
+<script src="js/piezas.js"></script><script src="js/datos.js"></script><script src="js/sitio.js"></script>
+<script>
+const Q=[
+ {id:'moretto',para:'Posteo del 28/12 · Familias Las Camelias',t:'Franco Moretto, el productor del primer posteo de familias',
+  ctx:'Lo presentamos con nombre, lugar y una frase suya. Hoy el texto dice solo «Franco Moretto cría pollos para Las Camelias en Entre Ríos».',
+  f:[['loc','¿De qué localidad es?'],['anios','¿Hace cuántos años cría para Las Camelias?'],['frase','Una frase de él que podamos citar (por ejemplo, qué es lo que más le gusta de su trabajo)','area']]},
+ {id:'integradas',para:'Posteos de familias y de calidad',t:'Cómo trabajan las familias con Las Camelias',
+  ctx:'Queremos explicarlo bien y en una línea. ¿Es correcto decir que <b>Las Camelias pone los pollitos, el alimento y la asistencia veterinaria, y la familia pone el galpón y el cuidado de todos los días</b>?',
+  op:['Sí, es así','No exactamente'],f:[['det','Si no es así, ¿cómo lo dirían ustedes?','area']]},
+ {id:'packs',para:'Carrusel del 7/1 · Packs nuevos',t:'Las piezas de los packs nuevos',
+  ctx:'En el carrusel decimos que <b>las piezas vienen separadas dentro del pack, así se saca del freezer solo lo que se va a usar</b>. Vale para pechuguitas, bife de pechuga, pechuga y pata muslo.',
+  op:['Sí, es correcto','No en todos'],f:[['det','Si no es correcto en todos, ¿en cuáles no?','area']]},
+ {id:'granjas',para:'Reel del 11/1 · 6:10 en Colonia San José',t:'Dónde se filmó el material de campo',
+  ctx:'Usamos el material que filmó Fabri (el amanecer, los galpones, la camioneta). Hoy lo nombramos como Colonia San José, Entre Ríos.',
+  op:['Colonia San José está bien','Es otro lugar'],f:[['det','Si es otro lugar, ¿cuál? (granja y localidad)']]},
+ {id:'tefi',para:'Stories de diciembre',t:'Los dos últimos reels de Tefi Russo',
+  ctx:'Los vamos a compartir en stories. Necesitamos los links o los archivos de los dos últimos reels de diciembre.',
+  f:[['links','Links o dónde están los archivos','area']]},
+ {id:'sellos',para:'LinkedIn del 11/1 y manual',t:'Sellos y certificaciones que podemos mencionar',
+  ctx:'Queremos contar una certificación por vez, simple: qué certifica y qué cambia para el que compra. Solo mencionamos las que ustedes confirmen.',
+  f:[['lista','¿Cuáles tienen? (nombre de cada una)','area'],['primera','¿Con cuál empezamos el 11/1?']]},
+ {id:'linkedin',para:'LinkedIn de la empresa · 21/12 y 28/12',t:'Datos para LinkedIn',
+  ctx:'El 21/12 publicamos un balance del año 90 y el 28/12, las aperturas de 2026. Sin estos datos, esos posteos esperan.',
+  f:[['aperturas','Locales que abrieron en 2026: ciudad y mes','area'],['granjas','¿Cuántas familias o granjas crían para Las Camelias?'],['novedades','Otras novedades del año: convenciones, exportación, cambios en la planta','area']]},
+ {id:'duenos',para:'LinkedIn de los dueños',t:'¿Los dueños quieren publicar en LinkedIn?',
+  ctx:'Es opcional: el mismo contenido de la empresa, contado en primera persona. Lo publicamos nosotros o les mandamos el texto listo.',
+  op:['Sí, quieren','Más adelante','No por ahora'],f:[['quien','¿Quiénes? (nombre y cargo de cada uno)']]},
+ {id:'fotos',para:'Reels y plantillas',t:'Fotos oficiales de los packs, en alta',
+  ctx:'Cada vez que un pack aparece en un video tiene que ser idéntico al real. Necesitamos la foto oficial de cada pack, en la mejor calidad que tengan.',
+  f:[['link','Link a la carpeta (Drive, WeTransfer o la que usen)']]}
+];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const LS='lc-preguntas';let local={};try{local=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
+const S={};Q.forEach(q=>S[q.id]=Object.assign({campos:{},op:'',listo:false},local[q.id]||{}));
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<article class="q" id="q-${q.id}"><div class="num">${i+1}</div>
+<div class="para">${esc(q.para)}</div><h3>${esc(q.t)}</h3>
+<div><p class="ctx">${q.ctx}</p><div class="f">
+${q.op?`<div class="opts" role="group" aria-label="Respuesta">${q.op.map(o=>`<button type="button" data-q="${q.id}" data-op="${esc(o)}" aria-pressed="false">${esc(o)}</button>`).join('')}</div>`:''}
+${q.f.map(f=>`<label>${esc(f[1])}${f[2]==='area'?`<textarea data-q="${q.id}" data-c="${f[0]}"></textarea>`:`<input type="text" data-q="${q.id}" data-c="${f[0]}">`}</label>`).join('')}
+</div><div class="pie"><label><input type="checkbox" data-listo="${q.id}">Respondida</label><span class="est" id="e-${q.id}"></span></div></div></article>`).join('');
+const pinta=id=>{const s=S[id],el=document.getElementById('q-'+id);
+ el.querySelectorAll('[data-c]').forEach(x=>{if(document.activeElement!==x)x.value=s.campos[x.dataset.c]||''});
+ el.querySelectorAll('[data-op]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.op===s.op)));
+ el.querySelector('[data-listo]').checked=!!s.listo;el.classList.toggle('ok',!!s.listo);
+ if(s.cuando)document.getElementById('e-'+id).textContent='Guardado '+new Date(s.cuando).toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});};
+const prog=()=>{const n=Q.filter(q=>S[q.id].listo).length;document.getElementById('pt').textContent=`${n} de ${Q.length} respondidas`;document.getElementById('pb').style.width=(100*n/Q.length)+'%'};
+Q.forEach(q=>pinta(q.id));prog();
+let db=null,modoLocal=false;const tm={},enVuelo={},otra={};
+const aviso=t=>{const a=document.getElementById('aviso');a.hidden=false;a.innerHTML=t};
+const guarda=id=>{S[id].cuando=Date.now();local[id]=S[id];try{localStorage.setItem(LS,JSON.stringify(local))}catch(e){}
+ const e=document.getElementById('e-'+id);
+ if(!db||modoLocal){pinta(id);return}
+ clearTimeout(tm[id]);e.textContent='Guardando…';
+ tm[id]=setTimeout(async function w(){if(enVuelo[id]){otra[id]=true;return}enVuelo[id]=true;
+  try{await db.doc('respuestas/'+id).set({campos:S[id].campos,op:S[id].op,listo:S[id].listo,cuando:S[id].cuando});pinta(id)}
+  catch(err){modoLocal=true;e.textContent='Guardado en este navegador';
+   aviso('<b>Tu usuario no puede guardar respuestas en el tablero.</b> Quedan guardadas en este navegador. Cuando termines, tocá «Copiar todas las respuestas» y mandalas por WhatsApp o mail.')}
+  enVuelo[id]=false;if(otra[id]){otra[id]=false;w()}},700);};
+document.getElementById('qs').addEventListener('input',ev=>{const x=ev.target;if(!x.dataset.c)return;S[x.dataset.q].campos[x.dataset.c]=x.value;guarda(x.dataset.q)});
+document.getElementById('qs').addEventListener('click',ev=>{const b=ev.target.closest('[data-op]');if(!b)return;const s=S[b.dataset.q];s.op=s.op===b.dataset.op?'':b.dataset.op;pinta(b.dataset.q);guarda(b.dataset.q)});
+document.getElementById('qs').addEventListener('change',ev=>{const x=ev.target;if(!x.dataset.listo)return;S[x.dataset.listo].listo=x.checked;pinta(x.dataset.listo);prog();guarda(x.dataset.listo)});
+document.getElementById('copiar').addEventListener('click',async ev=>{
+ const txt='Preguntas para Las Camelias: respuestas\n\n'+Q.map((q,i)=>{const s=S[q.id];const l=[`${i+1}. ${q.t}`];if(s.op)l.push('   '+s.op);q.f.forEach(f=>{const v=(s.campos[f[0]]||'').trim();if(v)l.push(`   ${f[1]}: ${v}`)});if(l.length===1)l.push('   (sin responder)');return l.join('\n')}).join('\n\n');
+ try{await navigator.clipboard.writeText(txt);ev.currentTarget.lastChild.textContent='Copiadas'}catch(e){prompt('Copiá el texto:',txt)}
+ setTimeout(()=>{document.getElementById('copiar').lastChild.textContent='Copiar todas las respuestas'},2500)});
+(async()=>{
+ const t=setTimeout(()=>{if(!db){modoLocal=true;aviso('Las respuestas se guardan en este navegador. Cuando termines, tocá «Copiar todas las respuestas» y mandalas por WhatsApp o mail.')}},10000);
+ const d=await (window.claude?.use?window.claude.use('db'):Promise.resolve(null)).catch(()=>null);
+ clearTimeout(t);
+ if(!d){modoLocal=true;aviso('Las respuestas se guardan en este navegador. Cuando termines, tocá «Copiar todas las respuestas» y mandalas por WhatsApp o mail.');return}
+ db=d;modoLocal=false;document.getElementById('aviso').hidden=true;
+ db.collection('respuestas').onSnapshot(snap=>{snap.docs.forEach(doc=>{const id=doc.id;if(!S[id]||!doc.exists)return;const v=doc.data();
+   if(enVuelo[id]||tm[id]&&S[id].cuando>(v.cuando||0))return;
+   S[id]={campos:Object.assign({},v.campos||{}),op:v.op||'',listo:!!v.listo,cuando:v.cuando};pinta(id)});prog()},()=>{});
+})();
+</script>
+</body>
+</html>

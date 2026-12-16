@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plantillas de Instagram</title>
+<meta name="claude:search" content="Seis plantillas de Instagram para Pollo Las Camelias, cada una en posteo 4:5, variante de carrusel y story 9:16, con fotos reales de la marca. Sirve para elegir y corregir el sistema visual de las piezas. Fondo crema, rojo y tipografía Brandon.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/marca.css"><link rel="stylesheet" href="css/sitio.css">
+<style>
+.tp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:32px;align-items:start}
+.tp .rd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:end}
+.crs-st{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,230px);gap:14px;overflow-x:auto;padding-bottom:10px;margin:18px 0 34px}
+.crs-st figure{margin:0}
+.crs-st figcaption{font-size:13.5px;margin-top:8px;color:var(--sub)}
+.crs-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.crs-h h3{font-size:26px}
+.tp .rd figure{margin:0}.tp .rd figcaption{font:700 13px/1.3 var(--fb);color:var(--sub);margin-top:8px}
+.cod{font:900 15px/1 var(--fb);color:#fff;background:var(--rojo);border-radius:8px;padding:8px 10px;display:inline-block;margin-bottom:14px}
+.tp h2{margin-bottom:12px}
+.tp .ar{display:inline-flex;gap:8px;margin:14px 0 18px;flex-wrap:wrap}
+@media(max-width:860px){.tp{grid-template-columns:1fr}}
+@media(max-width:520px){.tp .rd{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
+<h1>Seis plantillas para Instagram</h1>
+<p class="lead">Una familia de piezas para las cuatro áreas: Gente real, Comida real, Lugares reales y Calidad real. Todas con fotos reales del material de Las Camelias. Cada una tiene su posteo 4:5, una variante para carrusel y su versión story.</p>
+<div class="meta"><span class="chip">Para elegir y corregir</span><span class="chip">Posteo 1080 × 1350</span><span class="chip">Story y reel 1080 × 1920</span></div>
+</div></header>
+
+<div class="band" style="padding-block:0"><div class="wrap scroll"><div class="jump" id="jump"></div></div></div>
+<main id="lista"></main>
+<section class="band sec" id="carruseles"><div class="wrap">
+<h2>Carruseles completos</h2>
+<p class="intro">Dos recetas de punta a punta, para ver cómo se combinan las plantillas: T2 en la portada, T3 en los pasos, el dato final sin foto y el cierre de T4. El pollo crudo aparece solo adentro de su pack.</p>
+<div id="crs"></div>
+</div></section>
+
+<section class="band sec"><div class="wrap">
+<h2>Cómo elegimos</h2>
+<p class="intro">Para la ronda de corrección alcanza con nombrar el código: «T2 sí, T5 con otro marco, T6 sin el mantel». Lo que quede aprobado pasa al manual y a las plantillas editables.</p>
+<div class="grid g3">
+<div class="card"><h3>Lo que no cambia</h3><ul class="rule" style="margin-top:12px"><li>Brandon para títulos, Work Sans para textos.</li><li>La etiqueta dentada de los packs como sello de cada serie.</li><li>Isotipo o logo en todas las piezas, nunca los dos grandes.</li></ul></div>
+<div class="card"><h3>Lo que se puede ajustar</h3><ul class="rule" style="margin-top:12px"><li>Proporción foto y texto en T1, T2 y T6.</li><li>El marco de T5 y el mantel de T6.</li><li>El tamaño del número en T3.</li></ul></div>
+<div class="card"><h3>Zona segura</h3><ul class="rule" style="margin-top:12px"><li>Stories: nada importante en los 230 px de arriba ni en los 330 de abajo.</li><li>Portadas de reel: el título en el centro, que es lo que se ve en la grilla 3:4.</li></ul></div>
+</div></div></section>
+<footer class="band foot"><div class="wrap">Las Camelias · sistema de piezas para redes · diciembre 2026</div></footer>
+
+<script src="js/piezas.js"></script><script src="js/sitio.js"></script>
+<script>
+{
+const TP=[
+ {c:'T1',n:'Familias Las Camelias',a:'gente',uso:'Una familia productora por mes, con nombre y apellido. Portada de carrusel y retratos.',
+  anat:['Foto de retrato a sangre, con velo abajo para el texto.','«Los» en serif itálica y el apellido en Brandon Black, gigante.','Etiqueta menta con el número de la serie.','Una línea de texto con un hecho, no un adjetivo.'],
+  v:[[{t:'familia',foto:'g-moretto-retrato.jpg',pos:'68% center',apellido:'Moretto',linea:'Franco Moretto cría pollos para Las Camelias en Entre Ríos.'},'feed','Portada 4:5'],
+     [{t:'familia2',foto:'g-moretto-atardecer.jpg',pos:'center 40%',titulo:'Franco, al atardecer',texto:'Recorre los galpones antes de cerrar el día.'},'feed','Interior de carrusel'],
+     [{t:'familia',foto:'g-pessolani-hija.jpg',pos:'center',apellido:'Pessolani',linea:'Rubén y su familia crían pollos para Las Camelias.',num:'N.º 2'},'story','Story']]},
+ {c:'T2',n:'Receta de todos los días',a:'comida',uso:'La mitad del calendario. Plato terminado arriba, receta corta abajo. También es la portada de los reels.',
+  anat:['Foto del plato terminado: el 60 % de la pieza.','Etiqueta amarilla de Comida real montada sobre el corte.','Título en Brandon y bajada en serif roja.','Tres datos con íconos: tiempo, producto, método.'],
+  v:[[{t:'receta',foto:'c-mila-salsa.jpg',pos:'center 60%',titulo:'Mila en air fryer',sub:'la de todos los días',meta:[['reloj','15 min'],['freezer','Sin descongelar'],['airfryer','200 °C']]},'feed','Posteo 4:5'],
+     [{t:'portada',foto:'c-alitas-fuente.jpg',pos:'center',titulo:'Alitas al horno',sub:'para compartir'},'feed','Portada de reel en el feed'],
+     [{t:'portada',foto:'c-ensalada-top.jpg',pos:'center',titulo:'Algo fresco para el 31',sub:'15 minutos'},'story','Portada de reel 9:16']]},
+ {c:'T3',n:'Paso a paso',a:'calidad',uso:'Interior de carruseles que explican o enseñan: cómo se cría, recetas en pasos, los packs.',
+  anat:['Fondo crema con el pattern de surcos.','Nombre de la serie arriba y contador.','Número grande en serif roja.','Con foto o, si no hay, con la gallina grabada.'],
+  v:[[{t:'paso',serie:'Del freezer al plato',cnt:'2/6',num:'1',titulo:'Pechuga al limón',texto:'Plancha bien caliente, 6 minutos por lado, limón y pimienta.',foto:'c-ensalada-limon.jpg',pos:'center 30%'},'feed','Con foto'],
+     [{t:'paso',serie:'Cómo se cría un pollo Las Camelias',cnt:'3/6',num:'3',titulo:'Galpones con luz y aire',texto:'Texto de ejemplo: el dato final sale de la visita a la planta.'},'feed','Sin foto'],
+     [{t:'paso',serie:'Packs nuevos',cnt:'6/6',icon:'freezer',titulo:'Sacás lo que usás. El resto, al freezer.',texto:'Las piezas vienen separadas.',foto:'p-pechuguitas.jpg'},'story','Story']]},
+ {c:'T4',n:'Frase de marca',a:'calidad',uso:'Las frases que la marca ya tiene, datos fuertes y el cierre de los carruseles.',
+  anat:['Fondo rojo trama, el de la marca.','Gallina grabada grande, casi invisible.','Frase en Brandon Black, mayúsculas.','Logo horizontal y sello de calidad abajo.'],
+  v:[[{t:'frase',kicker:'Calidad desde 1936',titulo:'Hacer las cosas bien lleva tiempo.',texto:'Desde hoy, esta cuenta muestra cómo.'},'feed','Rojo trama'],
+     [{t:'frase',fondo:'crema',kicker:'100 % pollo entrerriano',titulo:'El único agregado es pasión por la calidad.'},'feed','Crema'],
+     [{t:'cierre',texto:'Todas las semanas, algo real de Las Camelias.'},'story','Cierre']]},
+ {c:'T5',n:'Hora y lugar',a:'lugares',uso:'El campo, la planta y los locales. La hora en serif gigante y el lugar con su nombre.',
+  anat:['Foto o fotograma a sangre, sin filtros.','Marco blanco fino, como una postal.','Hora en serif itálica de 300 px.','Lugar en Brandon, con espaciado.'],
+  v:[[{t:'lugar',foto:'v-amanecer-galpones.jpg',pos:'center',hora:'6:10',lugar:'Colonia San José · Entre Ríos',texto:'Amanece en la granja.'},'feed','Posteo 4:5'],
+     [{t:'lugar',foto:'l-local-frente.jpg',pos:'center',hora:'9:00',lugar:'Local Las Camelias',texto:'Abrimos. Vení a conocer al equipo.'},'feed','Apertura de local'],
+     [{t:'lugar',foto:'l-fardo.jpg',pos:'center',hora:'17:40',lugar:'Entre Ríos',texto:'Lo que pasa en el campo antes de llegar a tu mesa.'},'story','Story']]},
+ {c:'T6',n:'Producto en primer plano',a:'calidad',uso:'Los packs nuevos y los cortes. Toma la etiqueta dentada del pack y la vuelve pieza.',
+  anat:['Fondo rojo con mantel, como el de las fotos de recetas.','Foto del pack inclinada, con borde blanco.','Etiquetas dentadas con los colores de cada corte.','La variante «un pack» repite la etiqueta real.'],
+  v:[[{t:'producto',foto:'p-todos.jpg',titulo:'Lo nuevo en tu freezer',sub:'cuatro cortes, el mismo pollo',tags:[['Pechuguitas','yema',4,36,-6],['Bife de pechuga','lima',58,47,4],['Pechuga','menta',6,70,3],['Pata muslo','lino',62,78,-4]]},'feed','Portada 4:5'],
+     [{t:'pack',foto:'p-bife.jpg',nombre:'Bife de pechuga',desc:'De pollo, sin piel, sin hueso, congelado',color:'lima',texto:'Finito y parejo: va directo a la plancha.'},'feed','Un pack'],
+     [{t:'pack',foto:'p-pechuguitas.jpg',nombre:'Pechuguitas de pollo',desc:'Centro de pechuga congelada',color:'yema',texto:'Para rebozar, saltear o al horno.'},'story','Story']]}
+];
+document.getElementById('jump').innerHTML=TP.map(t=>`<a href="#${t.c.toLowerCase()}">${t.c} · ${t.n}</a>`).join('')+'<a href="#carruseles">Carruseles completos</a>';
+const CR=[
+ {n:'Pechuga al limón',d:'Receta de todos los días · 7 láminas',sl:[
+  [{t:'receta',foto:'c-pechuga-plato.jpg',pos:'center 45%',titulo:'Pechuga al limón',sub:'lista en 15 minutos',meta:[['reloj','15 min'],['pack','Bife de pechuga'],['sarten','Plancha']]},'Portada · T2'],
+  [{t:'paso',serie:'Pechuga al limón',cnt:'2/7',num:'1',titulo:'Dos bifes del pack',texto:'Van directo a la plancha, sin descongelar.',foto:'p-bife-marmol.jpg',pos:'center 60%'},'Paso con foto · T3'],
+  [{t:'paso',serie:'Pechuga al limón',cnt:'3/7',num:'2',titulo:'Plancha bien caliente',texto:'Un hilo de aceite. Que humee apenas antes de apoyar.'},'Paso sin foto · T3'],
+  [{t:'paso',serie:'Pechuga al limón',cnt:'4/7',num:'3',titulo:'Una sola vuelta',texto:'Entre 3 y 4 minutos por lado. Si lo movés, no se dora.',foto:'r2-ia-plancha.jpg',pos:'center 60%'},'Paso con foto · T3'],
+  [{t:'paso',serie:'Pechuga al limón',cnt:'5/7',num:'4',titulo:'Limón al final',texto:'Medio limón, sal y pimienta. Recién ahí, nunca antes.',foto:'c-ensalada-limon.jpg',pos:'center 30%'},'Paso con foto · T3'],
+  [{t:'paso',serie:'Pechuga al limón',cnt:'6/7',icon:'freezer',titulo:'Dato: finito y parejo',texto:'El bife de pechuga viene así para que se cocine parejo y rápido. Sacás lo que usás; el resto vuelve al freezer.'},'Dato final · T3 sin foto'],
+  [{t:'cierre',texto:'Guardala para el martes.'},'Cierre · T4']]},
+ {n:'Alitas al horno para compartir',d:'Receta para el finde · 6 láminas',sl:[
+  [{t:'receta',foto:'c-alitas-fuente.jpg',pos:'center',titulo:'Alitas al horno',sub:'para compartir',meta:[['reloj','45 min'],['horno','Horno fuerte'],['familia','Para 4']]},'Portada · T2'],
+  [{t:'paso',serie:'Alitas al horno',cnt:'2/6',num:'1',titulo:'El adobo',texto:'Pimentón, ajo, limón y un chorrito de aceite. Media hora en la heladera.'},'Paso sin foto · T3'],
+  [{t:'paso',serie:'Alitas al horno',cnt:'3/6',num:'2',titulo:'Horno fuerte, fuente amplia',texto:'Separadas, sin encimar: así se doran en vez de hervirse.',foto:'c-alitas-horno.jpg',pos:'center'},'Paso con foto · T3'],
+  [{t:'paso',serie:'Alitas al horno',cnt:'4/6',num:'3',titulo:'Vuelta a la mitad',texto:'A los 20 minutos se dan vuelta. Otros 20 y están.',foto:'c-alitas.jpg',pos:'center 55%'},'Paso con foto · T3'],
+  [{t:'paso',serie:'Alitas al horno',cnt:'5/6',icon:'reloj',titulo:'Dato: el punto',texto:'Están listas cuando la piel cruje al tocarla con la pinza. Si dudás, cinco minutos más.'},'Dato final · T3 sin foto'],
+  [{t:'cierre',texto:'¿Con qué salsa las acompañás?'},'Cierre · T4']]}
+];
+document.getElementById('crs').innerHTML=CR.map(c=>`<div class="crs-h"><h3>${LC.esc(c.n)}</h3><span class="sub">${LC.esc(c.d)}</span></div><div class="crs-st">${c.sl.map(x=>`<figure>${LC.pieza(x[0],'feed')}<figcaption>${x[1]}</figcaption></figure>`).join('')}</div>`).join('');
+document.getElementById('lista').innerHTML=TP.map(t=>`<section class="band sec" id="${t.c.toLowerCase()}"><div class="wrap tp">
+ <div><span class="cod">${t.c}</span><h2>${LC.esc(t.n)}</h2><p class="sub" style="font-size:17px">${LC.esc(t.uso)}</p>
+ <div class="ar"><span class="chip l"><span class="dot" style="background:var(--${LC.AR[t.a].c})"></span>${LC.AR[t.a].n}</span></div>
+ <ul class="rule">${t.anat.map(x=>`<li>${LC.esc(x)}</li>`).join('')}</ul></div>
+ <div class="rd">${t.v.map(v=>`<figure>${LC.pieza(v[0],v[1])}<figcaption>${v[2]}</figcaption></figure>`).join('')}</div>
+</div></section>`).join('');
+}
+</script>
+</body>
+</html>
