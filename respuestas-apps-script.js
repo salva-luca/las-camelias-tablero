@@ -1,12 +1,18 @@
-// Respuestas de las preguntas del tablero de Las Camelias.
-// 1. Crear una planilla de Google nueva (por ejemplo «Las Camelias · Respuestas del tablero»).
-// 2. Extensiones > Apps Script. Reemplazar todo por este código y guardar.
-// 3. Implementar > Nueva implementación > tipo «Aplicación web»:
-//    Ejecutar como: Yo · Quién tiene acceso: Cualquier usuario.
-// 4. Copiar la URL que termina en /exec y pasársela a Claude (va en URL_ENVIO de preguntas.html).
-// Cada envío es una fila nueva: fecha, nombre y una columna por pregunta. Queda el historial.
+// Verificaciones del tablero de Las Camelias.
+// Va en la planilla «Las Camelias · Respuestas del tablero»: Extensiones > Apps Script, reemplazar todo por este código y guardar.
+// Para actualizar sin cambiar la URL: Implementar > Administrar implementaciones > lápiz > Versión: «Nueva versión» > Implementar.
+// Primera vez: Implementar > Nueva implementación > Aplicación web · Ejecutar como: Yo · Quién tiene acceso: Cualquier usuario.
+// Cada respuesta es una fila de la hoja «Verificaciones»: fecha, quién, id y título de la pregunta, respuesta. Queda el historial.
 
-const HOJA = 'Respuestas';
+const HOJA = 'Verificaciones';
+const COLS = ['Fecha', 'Quién', 'id', 'Pregunta', 'Respuesta'];
+
+function hoja_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let h = ss.getSheetByName(HOJA);
+  if (!h) { h = ss.insertSheet(HOJA); h.appendRow(COLS); h.setFrozenRows(1); }
+  return h;
+}
 
 function limpio_(v, max) {
   const s = String(v == null ? '' : v).slice(0, max).trim();
@@ -17,29 +23,26 @@ function salida_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
 
+function doGet() {
+  const v = hoja_().getDataRange().getValues();
+  v.shift();
+  const filas = v.filter(r => r[2]).map(r => ({
+    fecha: r[0] instanceof Date ? r[0].toISOString() : String(r[0]),
+    quien: String(r[1]), id: String(r[2]), pregunta: String(r[3]), respuesta: String(r[4])
+  }));
+  return salida_({ ok: true, filas: filas });
+}
+
 function doPost(e) {
   let d;
   try { d = JSON.parse(e.postData.contents); } catch (err) { return salida_({ ok: false, error: 'formato' }); }
-  const r = d && d.respuestas;
-  if (!r || typeof r !== 'object') return salida_({ ok: false, error: 'vacío' });
+  const id = limpio_(d && d.id, 40);
+  const resp = limpio_(d && d.respuesta, 4000);
+  if (!id || !resp) return salida_({ ok: false, error: 'vacío' });
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
-    let h = ss.getSheetByName(HOJA);
-    if (!h) { h = ss.insertSheet(HOJA); h.appendRow(['Fecha', 'Nombre']); h.setFrozenRows(1); }
-    const cab = h.getRange(1, 1, 1, h.getLastColumn()).getValues()[0];
-    const fila = [new Date(), limpio_(d.nombre || 'Sin nombre', 80)];
-    Object.keys(r).slice(0, 40).forEach(preg => {
-      const k = limpio_(preg, 200);
-      let i = cab.indexOf(k);
-      if (i < 0) { cab.push(k); i = cab.length - 1; h.getRange(1, i + 1).setValue(k); }
-      const v = r[preg];
-      const txt = typeof v === 'object' ? Object.keys(v).map(c => c + ': ' + v[c]).join('\n') : String(v);
-      fila[i] = limpio_(txt, 4000);
-    });
-    for (let i = 0; i < cab.length; i++) if (fila[i] === undefined) fila[i] = '';
-    h.appendRow(fila);
+    hoja_().appendRow([new Date(), limpio_(d.quien || 'Sin nombre', 80), id, limpio_(d.pregunta, 200), resp]);
     return salida_({ ok: true });
   } finally {
     lock.releaseLock();

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verificaciones</title>
+<meta name="claude:search" content="Verificaciones de Las Camelias: lo que queda por definir antes de publicar, con el estado de cada punto (pendiente o respondido), la última respuesta y quién la dio. Se responde ahí mismo eligiendo quién responde.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/marca.css"><link rel="stylesheet" href="css/sitio.css">
+<style>
+.top{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.prog{display:flex;align-items:center;gap:12px;font:700 15px/1 var(--fb)}
+.bar{width:180px;height:10px;border-radius:999px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--rojo);transition:width .3s}
+.aviso{font-size:14px;margin-bottom:22px}
+.qs{display:grid;gap:16px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;grid-template-columns:44px 1fr;gap:4px 16px}
+.q.ok{border-color:light-dark(#9CC98A,#3F6B33)}
+.q .num{grid-row:span 3;width:40px;height:40px;border-radius:50%;background:var(--rojo);color:#fff;display:flex;align-items:center;justify-content:center;font:900 17px/1 var(--fb)}
+.q.ok .num{background:light-dark(#3E7D2C,#5FA34A)}
+.q h3{font-size:19px;margin:6px 0 6px}
+.q .para{font-size:13px;font-family:var(--fb);font-weight:700;color:var(--sub);text-transform:uppercase;letter-spacing:.06em}
+.q .ctx{color:var(--sub);font-size:15px;margin:0 0 12px}
+.q .ctx b{color:var(--ink)}
+.f{display:grid;gap:12px}
+.f label{display:grid;gap:6px;font:700 14px/1.3 var(--fb)}
+.f input[type=text],.f textarea{font:400 16px/1.4 var(--ft);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;width:100%;box-sizing:border-box}
+.f textarea{min-height:76px;resize:vertical}
+.f input:focus,.f textarea:focus{outline:2px solid var(--rojo);outline-offset:1px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 14px/1 var(--fb);cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.pie{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:14px}
+.pie label{display:inline-flex;align-items:center;gap:8px;font:700 14px/1 var(--fb);cursor:pointer;min-height:40px}
+.pie input{width:20px;height:20px;accent-color:var(--rojo)}
+.est{font-size:13px;color:var(--sub)}
+.envio{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin-top:26px;padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.envio label{display:grid;gap:6px;font:700 14px/1.3 var(--fb);flex:1 1 240px}
+.envio input{font:400 16px/1.4 var(--ft);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+#estEnvio{font-size:15px;font-weight:600}
+
+.filtros{display:flex;flex-wrap:wrap;gap:8px}
+.filtros button,.quien select,.quien input{min-height:44px;font:700 14px/1 var(--fb)}
+.filtros button{padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.quien{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);margin-bottom:18px}
+.quien b{font:700 15px/1.2 var(--fb)}
+.quien select,.quien input{font-weight:400;font-size:16px;font-family:var(--ft);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:0 12px}
+.chipst{display:inline-block;font:700 12px/1 var(--fb);border-radius:6px;padding:5px 8px;margin-left:8px;vertical-align:middle}
+.chipst.pen{background:light-dark(#FFF1C2,#3A3212);color:light-dark(#6B5200,#F3D77A)}
+.chipst.res{background:light-dark(#DDF1E6,#1E3A2B);color:light-dark(#145A35,#9FE0BD)}
+.ult{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 14px;font-size:15px}
+.ult .rp{white-space:pre-line;margin-top:6px}
+.ult small{color:var(--sub);font-size:13px}
+.ult details{margin-top:8px;font-size:14px}.ult details p{white-space:pre-line;margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line)}
+.env{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px}
+.env .est{font-size:14px;font-weight:600}
+.q.res .num{background:light-dark(#3E7D2C,#5FA34A)}
+</style>
+</head>
+<body>
+<header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
+<h1>Verificaciones</h1>
+<p class="lead">Lo que queda por definir para que lo que publicamos sea exacto. Cualquiera de nosotros puede responder acá mismo: elegí quién sos, completá y tocá «Enviar». Queda guardado y lo ven todos.</p>
+</div></header>
+<section class="band"><div class="wrap">
+<div class="quien"><b>¿Quién responde?</b><select id="quien" aria-label="Quién responde"><option value="">Elegí tu nombre</option></select><input type="text" id="otro" placeholder="Nombre" aria-label="Nombre" hidden></div>
+<div class="top"><div class="prog"><div class="bar"><i id="pb"></i></div><span id="pt">Cargando…</span></div>
+<div class="filtros" role="group" aria-label="Filtrar"><button type="button" data-f="pen" aria-pressed="true">Pendientes</button><button type="button" data-f="res" aria-pressed="false">Respondidas</button><button type="button" data-f="todas" aria-pressed="false">Todas</button></div></div>
+<div class="pend aviso" id="aviso" hidden></div>
+<div class="qs" id="qs"></div>
+</div></section>
+<footer class="band foot"><div class="wrap">Las Camelias · verificaciones</div></footer>
+<script src="js/piezas.js"></script><script src="js/datos.js"></script><script src="js/sitio.js"></script>
+<script>
+{
+const Q=[
+ {id:'moretto',para:'Posteo del 28/12 · Familias Las Camelias',t:'Franco Moretto, el productor del primer posteo de familias',
+  ctx:'Lo presentamos con nombre, lugar y una frase suya. Hoy el texto dice solo «Franco Moretto cría pollos para Las Camelias en Entre Ríos».',
+  f:[['loc','¿De qué localidad es?'],['anios','¿Hace cuántos años cría para Las Camelias?'],['frase','Una frase de él que podamos citar (por ejemplo, qué es lo que más le gusta de su trabajo)','area']]},
+ {id:'integradas',para:'Posteos de familias y de calidad',t:'Cómo trabajan las familias con Las Camelias',
+  ctx:'Queremos explicarlo bien y en una línea. ¿Es correcto decir que <b>Las Camelias pone los pollitos, el alimento y la asistencia veterinaria, y la familia pone el galpón y el cuidado de todos los días</b>?',
+  op:['Sí, es así','No exactamente'],f:[['det','Si no es así, ¿cómo lo dirían ustedes?','area']]},
+ {id:'packs',para:'Carrusel del 7/1 · Packs nuevos',t:'Las piezas de los packs nuevos',
+  ctx:'En el carrusel decimos que <b>las piezas vienen separadas dentro del pack, así se saca del freezer solo lo que se va a usar</b>. Vale para pechuguitas, bife de pechuga, pechuga y pata muslo.',
+  op:['Sí, es correcto','No en todos'],f:[['det','Si no es correcto en todos, ¿en cuáles no?','area']]},
+ {id:'granjas',para:'Reel del 11/1 · 6:10 en Colonia San José',t:'Dónde se filmó el material de campo',
+  ctx:'Usamos el material que filmó Fabri (el amanecer, los galpones, la camioneta). Hoy lo nombramos como Colonia San José, Entre Ríos.',
+  op:['Colonia San José está bien','Es otro lugar'],f:[['det','Si es otro lugar, ¿cuál? (granja y localidad)']]},
+ {id:'tefi',para:'Stories de diciembre',t:'Los dos últimos reels de Tefi Russo',
+  ctx:'Los vamos a compartir en stories. Necesitamos los links o los archivos de los dos últimos reels de diciembre.',
+  f:[['links','Links o dónde están los archivos','area']]},
+ {id:'sellos',para:'LinkedIn del 11/1 y manual',t:'Sellos y certificaciones que podemos mencionar',
+  ctx:'Queremos contar una certificación por vez, simple: qué certifica y qué cambia para el que compra. Solo mencionamos las que ustedes confirmen.',
+  f:[['lista','¿Cuáles tienen? (nombre de cada una)','area'],['primera','¿Con cuál empezamos el 11/1?']]},
+ {id:'linkedin',para:'LinkedIn de la empresa · 21/12 y 28/12',t:'Datos para LinkedIn',
+  ctx:'El 21/12 publicamos un balance del año 90 y el 28/12, las aperturas de 2026. Sin estos datos, esos posteos esperan.',
+  f:[['aperturas','Locales que abrieron en 2026: ciudad y mes','area'],['granjas','¿Cuántas familias o granjas crían para Las Camelias?'],['novedades','Otras novedades del año: convenciones, exportación, premios','area']]},
+ {id:'duenos',para:'LinkedIn de los dueños',t:'¿Los dueños quieren publicar en LinkedIn?',
+  ctx:'Es opcional: el mismo contenido de la empresa, contado en primera persona. Lo publicamos nosotros o les mandamos el texto listo.',
+  op:['Sí, quieren','Más adelante','No por ahora'],f:[['quien','¿Quiénes? (nombre y cargo de cada uno)']]},
+ {id:'fotos',para:'Reels y plantillas',t:'Fotos oficiales de los packs, en alta',
+  ctx:'Cada vez que un pack aparece en un video tiene que ser idéntico al real. Necesitamos la foto oficial de cada pack, en la mejor calidad que tengan.',
+  f:[['link','Link a la carpeta (Drive, WeTransfer o la que usen)']]}
+];
+// Las respuestas viven en la planilla de Google (Apps Script, ver respuestas-apps-script.js).
+// El Artifact no puede conectarse afuera: esta página se usa desde https://salva-luca.github.io/las-camelias-tablero/verificaciones.html
+const URL_ENVIO='https://script.google.com/macros/s/AKfycbzyypBYCNKE1dvGvRWG9TD3VbH4Hd21r1UBNMddioVCsWKZLXrCbcDhbo-eEK7466bqqw/exec';
+const GH='https://salva-luca.github.io/las-camelias-tablero/verificaciones.html';
+const PERS=['Jime (Las Camelias)','Guillermo (Las Camelias)','Leandro (Las Camelias)','Fer (Las Camelias)','Emilio (Mundana)','Salva'];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+let filas=[],filtro='pen',cargado=false;const op={};
+const sel=$('quien'),otro=$('otro');
+sel.innerHTML+=PERS.map(p=>`<option>${esc(p)}</option>`).join('')+'<option value="__otro">Otra persona</option>';
+try{const g=JSON.parse(localStorage.getItem('lc-quien')||'{}');if(g.s){sel.value=g.s;otro.value=g.o||''}}catch(e){}
+const pintaQuien=()=>{otro.hidden=sel.value!=='__otro';try{localStorage.setItem('lc-quien',JSON.stringify({s:sel.value,o:otro.value}))}catch(e){}};
+sel.addEventListener('change',pintaQuien);otro.addEventListener('input',pintaQuien);pintaQuien();
+const quien=()=>sel.value==='__otro'?otro.value.trim():sel.value;
+const fecha=s=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})};
+const de=id=>filas.filter(f=>f.id===id).sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
+const card=(q,i)=>{const rs=de(q.id),u=rs[0];return `<article class="q${u?' res':''}" id="q-${q.id}"><div class="num">${i+1}</div>
+<div class="para">${esc(q.para)}</div><h3>${esc(q.t)}<span class="chipst ${u?'res':'pen'}">${u?'Respondida':'Pendiente'}</span></h3>
+<div><p class="ctx">${q.ctx}</p>
+${u?`<div class="ult"><small>Respondió ${esc(u.quien)} · ${esc(fecha(u.fecha))}</small><div class="rp">${esc(u.respuesta)}</div>${rs.length>1?`<details><summary>Respuestas anteriores (${rs.length-1})</summary>${rs.slice(1).map(r=>`<p><small>${esc(r.quien)} · ${esc(fecha(r.fecha))}</small><br>${esc(r.respuesta)}</p>`).join('')}</details>`:''}</div>`:''}
+<div class="f">
+${q.op?`<div class="opts" role="group" aria-label="Respuesta">${q.op.map(o=>`<button type="button" data-q="${q.id}" data-op="${esc(o)}" aria-pressed="${op[q.id]===o}">${esc(o)}</button>`).join('')}</div>`:''}
+${q.f.map(f=>`<label>${esc(f[1])}${f[2]==='area'?`<textarea id="c-${q.id}-${f[0]}"></textarea>`:`<input type="text" id="c-${q.id}-${f[0]}">`}</label>`).join('')}
+</div><div class="env"><button class="btn" type="button" data-enviar="${q.id}">${u?'Enviar otra respuesta':'Enviar'}</button><span class="est" id="e-${q.id}" role="status"></span></div></div></article>`};
+const pinta=()=>{
+ const n=Q.filter(q=>de(q.id).length).length;
+ $('pt').textContent=cargado?`${n} de ${Q.length} respondidas · ${Q.length-n} pendientes`:'Cargando…';$('pb').style.width=(100*n/Q.length)+'%';
+ const vis=Q.map((q,i)=>[q,i]).filter(([q])=>filtro==='todas'||(filtro==='res')===(de(q.id).length>0));
+ const borr={};document.querySelectorAll('#qs textarea,#qs input').forEach(x=>{if(x.value)borr[x.id]=x.value});
+ $('qs').innerHTML=vis.length?vis.map(([q,i])=>card(q,i)).join(''):`<p class="ctx">${filtro==='pen'?'No queda nada pendiente. ¡Gracias!':'Todavía no hay respuestas.'}</p>`;
+ Object.entries(borr).forEach(([k,v])=>{const x=$(k);if(x)x.value=v});
+};
+const carga=()=>fetch(URL_ENVIO).then(r=>r.json()).then(d=>{if(d&&d.ok){filas=d.filas||[];cargado=true;$('aviso').hidden=true;pinta()}}).catch(()=>{cargado=true;pinta()});
+document.querySelector('.filtros').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filtro=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));pinta()});
+$('qs').addEventListener('click',async e=>{
+ const b=e.target.closest('[data-op]');if(b){const id=b.dataset.q;op[id]=op[id]===b.dataset.op?'':b.dataset.op;b.parentNode.querySelectorAll('[data-op]').forEach(x=>x.setAttribute('aria-pressed',String(op[id]===x.dataset.op)));return}
+ const s=e.target.closest('[data-enviar]');if(!s)return;
+ const id=s.dataset.enviar,q=Q.find(x=>x.id===id),est=$('e-'+id);
+ const who=quien();if(!who){est.textContent='Elegí quién responde, arriba de todo.';sel.focus();return}
+ const l=[];if(op[id])l.push(op[id]);q.f.forEach(f=>{const v=($(`c-${id}-${f[0]}`).value||'').trim();if(v)l.push(`${f[1]}: ${v}`)});
+ if(!l.length){est.textContent='Completá algo antes de enviar.';return}
+ if(!/github\.io$/.test(location.hostname)&&location.hostname!=='localhost'){est.innerHTML=`Desde esta vista no se puede enviar. Respondé en <a href="${GH}">el tablero de verificaciones</a>.`;return}
+ s.disabled=true;est.textContent='Enviando…';
+ try{const r=await fetch(URL_ENVIO,{method:'POST',body:JSON.stringify({quien:who,id,pregunta:q.t,respuesta:l.join('\n')})}).then(r=>r.json());if(!r.ok)throw 0;
+  filas.push({quien:who,id,pregunta:q.t,respuesta:l.join('\n'),fecha:new Date().toISOString()});delete op[id];
+  q.f.forEach(f=>{const x=$(`c-${id}-${f[0]}`);if(x)x.value=''});pinta();const e2=$('e-'+id);if(e2)e2.textContent='Enviado. ¡Gracias!';carga()}
+ catch(err){est.textContent='No se pudo enviar. Probá de nuevo en un rato.';s.disabled=false}});
+pinta();carga();setInterval(()=>{if(!document.hidden&&!document.activeElement.closest?.('#qs'))carga()},60000);
+}
+</script>
+</body>
+</html>

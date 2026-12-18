@@ -1,6 +1,6 @@
 /* navegación común + carruseles */
 (function(){
-const P=[['index.html','Tablero'],['manual.html','Manual de marca'],['plantillas.html','Plantillas'],['calendario.html','Primer mes'],['reels.html','Reels'],['linkedin.html','LinkedIn'],['comercial.html','Comercial'],['preguntas.html','Preguntas']];
+const P=[['index.html','Tablero'],['manual.html','Manual de marca'],['plantillas.html','Plantillas'],['calendario.html','Primer mes'],['reels.html','Reels'],['linkedin.html','LinkedIn'],['comercial.html','Comercial'],['verificaciones.html','Verificaciones']];
 const here=location.pathname.split('/').pop()||'index.html';
 const n=document.createElement('nav');n.className='nav';
 n.innerHTML=`<div class="wrap"><a class="home" href="index.html"><img src="brand/isotipo.png" alt="">Las Camelias · Redes</a><div class="links">${P.map(p=>`<a href="${p[0]}"${p[0]===here?' aria-current="page"':''}>${p[1]}</a>`).join('')}</div></div>`;
