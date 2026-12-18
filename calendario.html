@@ -69,12 +69,41 @@
 .tots div{background:rgba(255,255,255,.12);border-radius:12px;padding:14px 16px}
 .tots b{display:block;font:900 40px/1 var(--fb)}
 .tots span{font-size:14px;color:rgba(255,255,255,.88)}
+/* revisión */
+.rvbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.rvbar .res{font:700 15px/1.3 var(--fb)}
+.rvbar .res small{display:block;font:400 13px/1.3 var(--ft);color:var(--sub);margin-top:3px}
+.seg.rf button{min-height:36px;padding:0 12px;font-size:14px}
+.rb{position:absolute;top:6px;left:6px;z-index:2;border-radius:6px;padding:4px 6px;font:700 11px/1 var(--fb)}
+.it.sto .rb{position:static;margin-left:auto;flex:none}
+.rb.ok,.rst.ok{background:light-dark(#DDF1E6,#1E3A2B);color:light-dark(#145A35,#9FE0BD)}
+.rb.cam,.rst.cam{background:light-dark(#FFF1C2,#3A3212);color:light-dark(#6B5200,#F3D77A)}
+.rb.cor,.rst.cor{background:light-dark(#E3ECFA,#1E2B40);color:light-dark(#1F4A8A,#A9C6F2)}
+.rb.sin,.rst.sin{background:light-dark(#EFE8DD,#2E2A26);color:var(--sub)}
+.rst{display:inline-block;border-radius:6px;padding:5px 8px;font:700 12px/1 var(--fb)}
+.rv{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card);display:grid;gap:12px}
+.rv h3{margin:0;font-size:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.rv .ult{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px}
+.rv .ult small{color:var(--sub);font-size:13px}.rv .ult .tx{white-space:pre-line;margin-top:4px}
+.rv details{font-size:14px}.rv details p{white-space:pre-line;margin:8px 0 0;padding-top:8px;border-top:1px solid var(--line)}
+.rv .opts{display:flex;flex-wrap:wrap;gap:8px}
+.rv .opts button{min-height:42px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 14px/1 var(--fb);cursor:pointer}
+.rv .opts button[aria-pressed=true]{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.rv .opts button[data-e=Aprobado][aria-pressed=true]{background:light-dark(#3E7D2C,#5FA34A);border-color:light-dark(#3E7D2C,#5FA34A)}
+.rv label{display:grid;gap:6px;font:700 14px/1.3 var(--fb)}
+.rv textarea,.rv select,.rv input{font:400 16px/1.4 var(--ft);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;box-sizing:border-box}
+.rv textarea{min-height:90px;resize:vertical}
+.rv .who{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rv .env{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.rv .est{font-size:14px;font-weight:600}
+.rv [hidden]{display:none}
+.rv .cor{background:none;border:0;padding:0;color:var(--sub);font:500 13px/1.3 var(--ft);text-decoration:underline;cursor:pointer;justify-self:start}
 </style>
 </head>
 <body>
 <header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
 <h1>Primer mes en Pollo Las Camelias</h1>
-<p class="lead">Del lunes 21 de diciembre al viernes 15 de enero en Instagram, solo de lunes a viernes, con Facebook replicando el mismo día. Dos posteos y dos stories por semana, siguiendo las cuatro áreas. Tocá cualquier pieza para ver todas sus láminas y el texto.</p>
+<p class="lead">Del lunes 21 de diciembre al viernes 15 de enero en Instagram, solo de lunes a viernes, con Facebook replicando el mismo día. Dos posteos y dos stories por semana, siguiendo las cuatro áreas. Tocá cualquier pieza para ver todas sus láminas y el texto, y para aprobarla o dejar comentarios.</p>
 <div class="tots" id="tots"></div>
 </div></header>
 
@@ -83,6 +112,8 @@
  <div class="seg" role="group" aria-label="Vista"><button id="v-cal" aria-pressed="true">Calendario</button><button id="v-per" aria-pressed="false">Perfil</button><button id="v-lis" aria-pressed="false">Lista</button></div>
  <div class="flt" id="flt"></div>
 </div>
+<div class="rvbar"><div class="res" id="rvres" role="status">Cargando revisiones…</div>
+ <div class="seg rf" role="group" aria-label="Filtrar por revisión" id="rf"><button data-r="todos" aria-pressed="true">Todos</button><button data-r="sin" aria-pressed="false">Sin revisar</button><button data-r="cam" aria-pressed="false">Piden cambios</button><button data-r="ok" aria-pressed="false">Aprobados</button></div></div>
 <div id="vista"></div>
 <p class="small" style="margin-top:18px">Horarios sugeridos: los ajustamos con las métricas de las primeras semanas. Las fotos son del material de Las Camelias; donde falta un plano, el guion del reel lo marca como plano a hacer con IA.</p>
 </div></main>
@@ -97,17 +128,30 @@ const M=window.MES,AR=LC.AR,E=LC.esc;
 const DS=['lunes','martes','miércoles','jueves','viernes','sábado','domingo'],MS=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const pd=s=>{const[a,m,d]=s.split('-').map(Number);return new Date(a,m-1,d)};
 const fl=s=>{const d=pd(s);return `${DS[(d.getDay()+6)%7]} ${d.getDate()} de ${MS[d.getMonth()]}`};
-const on=new Set(Object.keys(AR));let vista='cal';
+const on=new Set(Object.keys(AR));let vista='cal',rfil='todos';
+// Revisión: cada aprobación o comentario va a la planilla de Google (hoja «Calendario», ver respuestas-apps-script.js).
+// El Artifact no puede conectarse afuera: para revisar se usa https://salva-luca.github.io/las-camelias-tablero/calendario.html
+const URL_ENVIO='https://script.google.com/macros/s/AKfycbzyypBYCNKE1dvGvRWG9TD3VbH4Hd21r1UBNMddioVCsWKZLXrCbcDhbo-eEK7466bqqw/exec';
+const GH='https://salva-luca.github.io/las-camelias-tablero/calendario.html';
+const PUEDE=/github\.io$/.test(location.hostname)||location.hostname==='localhost';
+const PERS=[['Mundana',['Salva','Emi','Valen']],['Las Camelias',['Jime','Lean']]];
+const EST={sin:'Sin revisar',ok:'Aprobado',cam:'Pide cambios',cor:'Corregido, a revisar'};
+let rev=[],cargado=false,falla=false;
+const revDe=id=>rev.filter(r=>r.id===id).sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)));
+const estado=id=>{let st='sin';revDe(id).forEach(r=>{if(r.estado==='Aprobado')st='ok';else if(r.estado==='Pide cambios')st='cam';else if(r.estado==='Corregido')st='cor'});return st};
+const enFiltro=x=>{if(rfil==='todos')return true;const st=estado(x.id);return rfil==='sin'?(st==='sin'||st==='cor'):st===rfil};
+const rb=x=>cargado&&!falla&&estado(x.id)!=='sin'?`<span class="rb ${estado(x.id)}">${estado(x.id)==='ok'?'✓ ':''}${EST[estado(x.id)]}</span>`:'';
+const fh=s=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})};
 const items=[...M.posts.map(p=>({...p,tipo:'post'})),...M.stories.map(s=>({...s,tipo:'story',formato:'Story'}))];
-const vis=x=>on.has(x.area);
+const vis=x=>on.has(x.area)&&enFiltro(x);
 document.getElementById('tots').innerHTML=[[M.posts.length,'posteos en el feed'],[M.posts.filter(p=>p.formato==='Carrusel').length,'carruseles'],[M.posts.filter(p=>p.formato==='Reel').length,'reels con guion'],[M.stories.length,'stories']].map(t=>`<div><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
 document.getElementById('flt').innerHTML=Object.entries(AR).map(([k,a])=>`<button data-a="${k}" aria-pressed="true"><span class="dot" style="background:var(--${a.c});box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)"></span>${a.n}</button>`).join('');
 document.getElementById('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.a;on.has(k)?on.delete(k):on.add(k);if(!on.size)Object.keys(AR).forEach(x=>on.add(x));document.querySelectorAll('#flt button').forEach(x=>x.setAttribute('aria-pressed',on.has(x.dataset.a)));draw()});
 
 function tile(x){
- if(x.tipo==='story')return `<button class="it sto" data-id="${x.id}"><span class="th">${LC.pieza(x.p,'story')}</span><span class="lb">${E(x.titulo)}</span></button>`;
+ if(x.tipo==='story')return `<button class="it sto" data-id="${x.id}"><span class="th">${LC.pieza(x.p,'story')}</span><span class="lb">${E(x.titulo)}</span>${rb(x)}</button>`;
  const s=x.slides[0];
- return `<button class="it" data-id="${x.id}"><div class="th r"><span class="fmt">${x.formato}${x.formato==='Carrusel'?' · '+x.slides.length:''}</span>${LC.pieza(s,s.fmt||'feed')}</div><span class="lb"><span class="dot" style="background:var(--${AR[x.area].c});box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)"></span>${E(x.titulo)}</span></button>`;
+ return `<button class="it" data-id="${x.id}"><div class="th r">${rb(x)}<span class="fmt">${x.formato}${x.formato==='Carrusel'?' · '+x.slides.length:''}</span>${LC.pieza(s,s.fmt||'feed')}</div><span class="lb"><span class="dot" style="background:var(--${AR[x.area].c});box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)"></span>${E(x.titulo)}</span></button>`;
 }
 function vCal(){
  const d0=pd(M.desde),d1=pd(M.hasta),DL=['Lunes','Martes','Miércoles','Jueves','Viernes'];let h='',sem=0;
@@ -131,9 +175,16 @@ function vPer(){
 }
 function vLis(){
  const its=items.filter(vis).sort((a,b)=>a.fecha.localeCompare(b.fecha));
- return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b>${x.pend?`<div class="small">${E(x.pend)}</div>`:''}</td></tr>`).join('')}</tbody></table></div>`;
+ return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b>${x.pend?`<div class="small">${E(x.pend)}</div>`:''}</td><td>${cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`;
 }
-function draw(){document.getElementById('vista').innerHTML=vista==='cal'?vCal():vista==='per'?vPer():vLis()}
+function resumen(){
+ const el=document.getElementById('rvres');
+ if(falla||!cargado){el.innerHTML=falla?(PUEDE?'No se pudieron cargar las revisiones. Probá de nuevo en un rato.':`Para aprobar o comentar, abrí <a href="${GH}">el calendario compartido</a>.`):'Cargando revisiones…';return}
+ const c={sin:0,ok:0,cam:0,cor:0};items.forEach(x=>c[estado(x.id)]++);
+ el.innerHTML=`${c.ok} de ${items.length} piezas aprobadas${c.cam?` · ${c.cam} piden cambios`:''} · ${c.sin+c.cor} sin revisar<small>Abrí cada pieza para aprobarla o dejar comentarios.</small>`;
+}
+function draw(){resumen();document.getElementById('vista').innerHTML=vista==='cal'?vCal():vista==='per'?vPer():vLis()}
+document.getElementById('rf').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;rfil=b.dataset.r;document.querySelectorAll('#rf button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
 ['cal','per','lis'].forEach(v=>document.getElementById('v-'+v).addEventListener('click',()=>{vista=v;['cal','per','lis'].forEach(w=>document.getElementById('v-'+w).setAttribute('aria-pressed',w===v));draw()}));
 
 const dlg=document.getElementById('dlg');
@@ -146,16 +197,57 @@ function abrir(id){
  <h2>${E(x.titulo)}</h2><p class="sub">${fl(x.fecha)}${x.hora?' · '+x.hora+' h':''}${x.plantillas?' · Plantillas '+E(x.plantillas):''}</p>
  ${x.copy?`<div><div class="row" style="justify-content:space-between;margin-bottom:8px"><b style="font-family:var(--fb)">Texto del posteo</b><button class="btn" id="copiar">Copiar texto</button></div><div class="cp" id="cp">${E(x.copy)}</div></div>`:''}
  ${r?`<a class="btn p" href="reels.html#${r.id}">Ver guion y storyboard</a>`:''}
- ${x.files?`<div><b style="font-family:var(--fb);display:block;margin-bottom:8px">Descargar</b><div class="row">${x.files.map(f=>`<a class="btn" href="${f[0]}" download>${E(f[1])}</a>`).join('')}</div></div>`:''}</div></div>`;
+ ${x.files?`<div><b style="font-family:var(--fb);display:block;margin-bottom:8px">Descargar</b><div class="row">${x.files.map(f=>`<a class="btn" href="${f[0]}" download>${E(f[1])}</a>`).join('')}</div></div>`:''}
+ <section class="rv" id="rv" aria-label="Revisión"></section></div></div>`;
+ abierto=x;aviso='';pintaRev();
  if(!dlg.open)dlg.showModal();
  carrusel(dlg.querySelector('.car'));
  const c=document.getElementById('copiar');c&&c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(x.copy);c.textContent='Copiado'}catch(e){c.textContent='Seleccioná y copiá'}});
 }
+let abierto=null,elec='',aviso='';
+function pintaRev(){
+ const x=abierto,box=document.getElementById('rv');if(!x||!box)return;
+ const rs=revDe(x.id).reverse(),u=rs[0],st=estado(x.id);
+ const borr=(document.getElementById('rvc')||{}).value||'';
+ let quien={};try{quien=JSON.parse(localStorage.getItem('lc-quien')||'{}')}catch(e){}
+ box.innerHTML=`<h3>Revisión ${cargado&&!falla?`<span class="rst ${st}">${EST[st]}</span>`:''}</h3>
+ ${u?`<div class="ult"><small>${E(u.estado)} · ${E(u.quien)} · ${E(fh(u.fecha))}</small>${u.comentario?`<div class="tx">${E(u.comentario)}</div>`:''}${rs.length>1?`<details><summary>Historial (${rs.length-1} más)</summary>${rs.slice(1).map(r=>`<p><small>${E(r.estado)} · ${E(r.quien)} · ${E(fh(r.fecha))}</small>${r.comentario?'<br>'+E(r.comentario):''}</p>`).join('')}</details>`:''}</div>`:''}
+ ${PUEDE?`<div class="opts" role="group" aria-label="Qué querés hacer"><button type="button" data-e="Aprobado" aria-pressed="${elec==='Aprobado'}">✓ Aprobar</button><button type="button" data-e="Pide cambios" aria-pressed="${elec==='Pide cambios'}">Pedir cambios</button><button type="button" data-e="Comentario" aria-pressed="${elec==='Comentario'}">Solo comentar</button></div>
+ <label>Comentario o corrección<textarea id="rvc" placeholder="Qué cambiarías: texto, imagen, lámina, fecha…"></textarea></label>
+ <div class="who"><label>Quién revisa<select id="rvq"><option value="">Elegí</option>${PERS.map(([g,ns])=>`<optgroup label="${E(g)}">${ns.map(n=>`<option>${E(n)}</option>`).join('')}</optgroup>`).join('')}<option value="__otro">Otra persona</option></select></label><label id="rvol" hidden>Nombre<input id="rvo" type="text"></label></div>
+ <div class="env"><button class="btn p" type="button" id="rvenv">Enviar</button><span class="est" id="rve" role="status">${E(aviso)}</span></div>
+ ${st==='cam'?`<button type="button" class="cor" data-e2="Corregido">Ya lo corregimos: marcar como corregido</button>`:''}`
+ :`<p class="small" style="margin:0">Para aprobar o dejar comentarios, abrí <a href="${GH}#${x.id}">este posteo en el calendario compartido</a>.</p>`}`;
+ const c=document.getElementById('rvc');if(c)c.value=borr;
+ const q=document.getElementById('rvq'),o=document.getElementById('rvo');
+ if(q){if(quien.s){q.value=quien.s;o.value=quien.o||''}document.getElementById('rvol').hidden=q.value!=='__otro';
+  const g=()=>{document.getElementById('rvol').hidden=q.value!=='__otro';try{localStorage.setItem('lc-quien',JSON.stringify({s:q.value,o:o.value}))}catch(e){}};q.addEventListener('change',g);o.addEventListener('input',g)}
+}
+async function enviar(estadoNuevo){
+ const x=abierto,est=document.getElementById('rve'),q=document.getElementById('rvq'),o=document.getElementById('rvo');
+ const who=q.value==='__otro'?o.value.trim():q.value,com=document.getElementById('rvc').value.trim();
+ if(!estadoNuevo){est.textContent='Elegí si aprobás, pedís cambios o solo comentás.';return}
+ if(!who){est.textContent='Elegí quién revisa.';q.focus();return}
+ if(estadoNuevo!=='Aprobado'&&estadoNuevo!=='Corregido'&&!com){est.textContent='Escribí el comentario o la corrección.';document.getElementById('rvc').focus();return}
+ const b=document.getElementById('rvenv');b.disabled=true;est.textContent='Enviando…';
+ const pub=fl(x.fecha)+(x.hora?' · '+x.hora:'');
+ try{const r=await fetch(URL_ENVIO,{method:'POST',body:JSON.stringify({hoja:'calendario',quien:who,id:x.id,posteo:x.titulo,publicacion:pub,estado:estadoNuevo,comentario:com})}).then(r=>r.json());if(!r.ok)throw 0;
+  rev.push({quien:who,id:x.id,posteo:x.titulo,publicacion:pub,estado:estadoNuevo,comentario:com,fecha:new Date().toISOString()});
+  elec='';aviso='Enviado. ¡Gracias!';document.getElementById('rvc').value='';pintaRev();draw();carga()}
+ catch(e){est.textContent='No se pudo enviar. Probá de nuevo en un rato.';b.disabled=false}
+}
+dlg.addEventListener('click',e=>{
+ const b=e.target.closest('[data-e]');if(b){elec=elec===b.dataset.e?'':b.dataset.e;b.parentNode.querySelectorAll('[data-e]').forEach(y=>y.setAttribute('aria-pressed',String(y.dataset.e===elec)));return}
+ if(e.target.closest('#rvenv'))enviar(elec);
+ if(e.target.closest('[data-e2]'))enviar('Corregido');
+});
+dlg.addEventListener('close',()=>{abierto=null;elec='';aviso=''});
+const carga=()=>fetch(URL_ENVIO).then(r=>r.json()).then(d=>{if(!d||!d.ok||!Array.isArray(d.calendario))throw 0;rev=d.calendario;cargado=true;falla=false;draw();pintaRev()}).catch(()=>{cargado=true;falla=true;draw();pintaRev()});
 document.getElementById('vista').addEventListener('click',e=>{const b=e.target.closest('[data-id]');b&&abrir(b.dataset.id)});
 document.getElementById('cerrar').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 if(location.hash==='#perfil'){vista='per';['cal','per','lis'].forEach(w=>document.getElementById('v-'+w).setAttribute('aria-pressed',w==='per'))}
-draw();
+draw();carga();setInterval(()=>{if(!document.hidden&&!dlg.open)carga()},60000);
 if(location.hash.slice(1)&&items.some(i=>i.id===location.hash.slice(1)))abrir(location.hash.slice(1));
 }
 </script>
