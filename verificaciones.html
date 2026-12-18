@@ -108,12 +108,12 @@ const Q=[
 // El Artifact no puede conectarse afuera: esta página se usa desde https://salva-luca.github.io/las-camelias-tablero/verificaciones.html
 const URL_ENVIO='https://script.google.com/macros/s/AKfycbzyypBYCNKE1dvGvRWG9TD3VbH4Hd21r1UBNMddioVCsWKZLXrCbcDhbo-eEK7466bqqw/exec';
 const GH='https://salva-luca.github.io/las-camelias-tablero/verificaciones.html';
-const PERS=['Jime (Las Camelias)','Guillermo (Las Camelias)','Leandro (Las Camelias)','Fer (Las Camelias)','Emilio (Mundana)','Salva'];
+const PERS=[['Mundana',['Salva','Emi','Valen']],['Las Camelias',['Jime','Lean']]];
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 let filas=[],filtro='pen',cargado=false;const op={};
 const sel=$('quien'),otro=$('otro');
-sel.innerHTML+=PERS.map(p=>`<option>${esc(p)}</option>`).join('')+'<option value="__otro">Otra persona</option>';
+sel.innerHTML+=PERS.map(([g,ns])=>`<optgroup label="${esc(g)}">${ns.map(n=>`<option>${esc(n)}</option>`).join('')}</optgroup>`).join('')+'<option value="__otro">Otra persona</option>';
 try{const g=JSON.parse(localStorage.getItem('lc-quien')||'{}');if(g.s){sel.value=g.s;otro.value=g.o||''}}catch(e){}
 const pintaQuien=()=>{otro.hidden=sel.value!=='__otro';try{localStorage.setItem('lc-quien',JSON.stringify({s:sel.value,o:otro.value}))}catch(e){}};
 sel.addEventListener('change',pintaQuien);otro.addEventListener('input',pintaQuien);pintaQuien();
