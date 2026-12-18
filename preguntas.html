@@ -104,7 +104,7 @@ const prog=()=>{const n=Q.filter(q=>S[q.id].listo).length;document.getElementByI
 Q.forEach(q=>pinta(q.id));prog();
 // Envío: el Artifact no puede mandar datos afuera, así que las respuestas se envían desde la copia del tablero en GitHub Pages
 // a la planilla de Google (Apps Script, ver respuestas-apps-script.js). En el Artifact, el botón lleva a esa copia.
-const URL_ENVIO='';
+const URL_ENVIO='https://script.google.com/macros/s/AKfycbzyypBYCNKE1dvGvRWG9TD3VbH4Hd21r1UBNMddioVCsWKZLXrCbcDhbo-eEK7466bqqw/exec';
 const GH='https://salva-luca.github.io/las-camelias-tablero/preguntas.html';
 const enGH=/github\.io$/.test(location.hostname);
 const guarda=id=>{S[id].cuando=Date.now();local[id]=S[id];try{localStorage.setItem(LS,JSON.stringify(local))}catch(e){}pinta(id)};
