@@ -118,8 +118,9 @@ try{const g=JSON.parse(localStorage.getItem('lc-quien')||'{}');if(g.s){sel.value
 const pintaQuien=()=>{otro.hidden=sel.value!=='__otro';try{localStorage.setItem('lc-quien',JSON.stringify({s:sel.value,o:otro.value}))}catch(e){}};
 sel.addEventListener('change',pintaQuien);otro.addEventListener('input',pintaQuien);pintaQuien();
 const quien=()=>sel.value==='__otro'?otro.value.trim():sel.value;
-const fecha=s=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})};
-const de=id=>filas.filter(f=>f.id===id).sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
+const ts=s=>{const t=Date.parse(String(s).replace(/\s*\(.*\)\s*$/,''));return isNaN(t)?0:t};
+const fecha=s=>{const d=new Date(ts(s));return isNaN(d)?'':d.toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})};
+const de=id=>filas.filter(f=>f.id===id&&!/^Prueba/.test(f.quien)).sort((a,b)=>ts(b.fecha)-ts(a.fecha));
 const card=(q,i)=>{const rs=de(q.id),u=rs[0];return `<article class="q${u?' res':''}" id="q-${q.id}"><div class="num">${i+1}</div>
 <div class="para">${esc(q.para)}</div><h3>${esc(q.t)}<span class="chipst ${u?'res':'pen'}">${u?'Respondida':'Pendiente'}</span></h3>
 <div><p class="ctx">${q.ctx}</p>

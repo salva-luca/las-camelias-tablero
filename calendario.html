@@ -137,11 +137,12 @@ const PUEDE=/github\.io$/.test(location.hostname)||location.hostname==='localhos
 const PERS=[['Mundana',['Salva','Emi','Valen']],['Las Camelias',['Jime','Lean']]];
 const EST={sin:'Sin revisar',ok:'Aprobado',cam:'Pide cambios',cor:'Corregido, a revisar'};
 let rev=[],cargado=false,falla=false;
-const revDe=id=>rev.filter(r=>r.id===id).sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)));
+const ts=s=>{const t=Date.parse(String(s).replace(/\s*\(.*\)\s*$/,''));return isNaN(t)?0:t};
+const revDe=id=>rev.filter(r=>r.id===id&&!/^Prueba/.test(r.quien)).sort((a,b)=>ts(a.fecha)-ts(b.fecha));
 const estado=id=>{let st='sin';revDe(id).forEach(r=>{if(r.estado==='Aprobado')st='ok';else if(r.estado==='Pide cambios')st='cam';else if(r.estado==='Corregido')st='cor'});return st};
 const enFiltro=x=>{if(rfil==='todos')return true;const st=estado(x.id);return rfil==='sin'?(st==='sin'||st==='cor'):st===rfil};
 const rb=x=>cargado&&!falla&&estado(x.id)!=='sin'?`<span class="rb ${estado(x.id)}">${estado(x.id)==='ok'?'✓ ':''}${EST[estado(x.id)]}</span>`:'';
-const fh=s=>{const d=new Date(s);return isNaN(d)?'':d.toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})};
+const fh=s=>{const d=new Date(ts(s));return isNaN(d)?'':d.toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})};
 const items=[...M.posts.map(p=>({...p,tipo:'post'})),...M.stories.map(s=>({...s,tipo:'story',formato:'Story'}))];
 const vis=x=>on.has(x.area)&&enFiltro(x);
 document.getElementById('tots').innerHTML=[[M.posts.length,'posteos en el feed'],[M.posts.filter(p=>p.formato==='Carrusel').length,'carruseles'],[M.posts.filter(p=>p.formato==='Reel').length,'reels con guion'],[M.stories.length,'stories']].map(t=>`<div><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
