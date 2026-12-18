@@ -28,7 +28,7 @@
 <body>
 <header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
 <h1>Cuatro reels para el primer mes</h1>
-<p class="lead">Cada reel con su idea, su portada y el storyboard plano por plano. El plato terminado en el segundo 0, el producto en el segundo 2 y la misma placa final para todos.</p>
+<p class="lead">Cada reel con su idea, su portada y el storyboard plano por plano. El plato terminado en el segundo 0, el producto en el segundo 2 y la placa final con la firma que le toca: «Puro sabor, puro pollo» en las recetas y «Hacer las cosas bien lleva tiempo» en la gente y los lugares.</p>
 <div class="meta"><span class="chip"><span class="dot" style="background:#9FE0BD"></span>Material propio</span><span class="chip"><span class="dot" style="background:#C3BCFF"></span>Producido</span><span class="chip"><span class="dot" style="background:#F3D77A"></span>Por producir</span></div>
 </div></header>
 <div class="band" style="padding-block:0"><div class="wrap scroll"><div class="jump" id="jump"></div></div></div>
@@ -42,7 +42,7 @@ const pd=s=>{const[a,m,d]=s.split('-').map(Number);return new Date(a,m-1,d)};
 const DS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],MS=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const fl=s=>{const d=pd(s);return `${DS[d.getDay()]} ${d.getDate()} de ${MS[d.getMonth()]}`};
 const estado=(r,x)=>x.est==='hay'?['propio','Material propio']:(r.video||(x.est==='ia'&&x.foto))?['prod','Producido']:['por','Por producir'];
-const cuadro=(r,x)=>x.placa?{t:'placa'}:!x.foto?{t:'cuadro',desc:x.plano,pantalla:x.pantalla,lbl:'Por producir',ico:'chispa'}:{t:'cuadro',foto:x.foto,pos:x.pos,pantalla:x.pantalla,serif:x.serif};
+const cuadro=(r,x)=>x.placa?{t:'placa',area:r.area}:!x.foto?{t:'cuadro',desc:x.plano,pantalla:x.pantalla,lbl:'Por producir',ico:'chispa'}:{t:'cuadro',foto:x.foto,pos:x.pos,pantalla:x.pantalla,serif:x.serif};
 document.getElementById('jump').innerHTML=M.reels.map(r=>`<a href="#${r.id}">${E(r.titulo)}</a>`).join('');
 document.getElementById('lista').innerHTML=M.reels.map(r=>{const p=M.posts.find(x=>x.id===r.post);return `<section class="band sec" id="${r.id}"><div class="wrap">
  <div class="rh"><div class="cv">${r.video?`<video src="${r.video}" poster="${r.poster||''}" controls playsinline preload="metadata"></video>`:`${LC.pieza(p.slides[0],'story')}<p class="small" style="margin-top:8px">Portada</p>`}</div>

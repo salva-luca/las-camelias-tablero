@@ -125,7 +125,7 @@ function vCal(){
 function vPer(){
  const ps=M.posts.filter(vis).slice().sort((a,b)=>a.id==='p1'?-1:b.id==='p1'?1:b.fecha.localeCompare(a.fecha));
  return `<div class="tel"><div class="phd"><div class="av"><img src="brand/isotipo.png" alt=""></div><div><div class="nm">pollolascamelias</div><div style="font-size:14px;color:#555">Pollo Las Camelias</div></div></div>
- <div class="bio">Pollo de Entre Ríos desde 1936.<br>Hacer las cosas bien lleva tiempo.<br><span style="color:#00376b">linktr.ee/pollolascamelias</span></div>
+ <div class="bio">Pollo de Entre Ríos desde 1936.<br>Puro sabor, puro pollo.<br><span style="color:#00376b">linktr.ee/pollolascamelias</span></div>
  <div class="gr">${ps.map(p=>{const s=p.slides[0],v=(s.fmt||'feed')==='story';return `<button data-id="${p.id}" aria-label="${E(p.titulo)}">${p.id==='p1'?`<svg class="pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z"/></svg>`:''}<div class="in ${v?'v':''}">${LC.pieza(s,s.fmt||'feed')}</div></button>`}).join('')}</div></div>
  <p class="small" style="text-align:center;margin-top:10px">Así queda la grilla del perfil al 17 de enero. El primer carrusel va fijado arriba.</p>`;
 }

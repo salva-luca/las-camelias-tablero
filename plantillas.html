@@ -85,14 +85,14 @@ const CR=[
   [{t:'paso',serie:'Pechuga al limón',cnt:'4/7',num:'3',titulo:'Una sola vuelta',texto:'Entre 3 y 4 minutos por lado. Si lo movés, no se dora.',foto:'r2-ia-plancha.jpg',pos:'center 60%'},'Paso con foto · T3'],
   [{t:'paso',serie:'Pechuga al limón',cnt:'5/7',num:'4',titulo:'Limón al final',texto:'Medio limón, sal y pimienta. Recién ahí, nunca antes.',foto:'c-ensalada-limon.jpg',pos:'center 30%'},'Paso con foto · T3'],
   [{t:'paso',serie:'Pechuga al limón',cnt:'6/7',icon:'freezer',titulo:'Dato: finito y parejo',texto:'El bife de pechuga viene así para que se cocine parejo y rápido. Sacás lo que usás; el resto vuelve al freezer.'},'Dato final · T3 sin foto'],
-  [{t:'cierre',texto:'Guardala para el martes.'},'Cierre · T4']]},
+  [{t:'cierre',texto:'Guardala para el martes.',firma:'Puro sabor, puro pollo.'},'Cierre · T4']]},
  {n:'Alitas al horno para compartir',d:'Receta para el finde · 6 láminas',sl:[
   [{t:'receta',foto:'c-alitas-fuente.jpg',pos:'center',titulo:'Alitas al horno',sub:'para compartir',meta:[['reloj','45 min'],['horno','Horno fuerte'],['familia','Para 4']]},'Portada · T2'],
   [{t:'paso',serie:'Alitas al horno',cnt:'2/6',num:'1',titulo:'El adobo',texto:'Pimentón, ajo, limón y un chorrito de aceite. Media hora en la heladera.'},'Paso sin foto · T3'],
   [{t:'paso',serie:'Alitas al horno',cnt:'3/6',num:'2',titulo:'Horno fuerte, fuente amplia',texto:'Separadas, sin encimar: así se doran en vez de hervirse.',foto:'c-alitas-horno.jpg',pos:'center'},'Paso con foto · T3'],
   [{t:'paso',serie:'Alitas al horno',cnt:'4/6',num:'3',titulo:'Vuelta a la mitad',texto:'A los 20 minutos se dan vuelta. Otros 20 y están.',foto:'c-alitas.jpg',pos:'center 55%'},'Paso con foto · T3'],
   [{t:'paso',serie:'Alitas al horno',cnt:'5/6',icon:'reloj',titulo:'Dato: el punto',texto:'Están listas cuando la piel cruje al tocarla con la pinza. Si dudás, cinco minutos más.'},'Dato final · T3 sin foto'],
-  [{t:'cierre',texto:'¿Con qué salsa las acompañás?'},'Cierre · T4']]}
+  [{t:'cierre',texto:'¿Con qué salsa las acompañás?',firma:'Puro sabor, puro pollo.'},'Cierre · T4']]}
 ];
 document.getElementById('crs').innerHTML=CR.map(c=>`<div class="crs-h"><h3>${LC.esc(c.n)}</h3><span class="sub">${LC.esc(c.d)}</span></div><div class="crs-st">${c.sl.map(x=>`<figure>${LC.pieza(x[0],'feed')}<figcaption>${x[1]}</figcaption></figure>`).join('')}</div>`).join('');
 document.getElementById('lista').innerHTML=TP.map(t=>`<section class="band sec" id="${t.c.toLowerCase()}"><div class="wrap tp">

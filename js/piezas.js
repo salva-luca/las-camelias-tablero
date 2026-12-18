@@ -76,7 +76,7 @@ const T={
     <div class="pad mid"><div class="hf">${esc(d.titulo)}</div>${d.texto?`<p>${br(d.texto)}</p>`:''}</div>
     <div class="pad bot"><img class="lg" src="${B(cr?'logo-h.png':'logo-h-blanco.png')}" alt="Las Camelias"><img class="sel" src="${B(cr?'sello-rojo.png':'sello-blanco.png')}" alt=""></div></div>`},
   // T4 · cierre de carrusel
-  cierre:d=>`<div class="s t4c f-trama"><div class="cen"><img class="l90" src="${B('logo-90-blanco.png')}" alt="Las Camelias 90 años"><div class="hm">${esc(d.texto)}</div></div>
+  cierre:d=>`<div class="s t4c f-trama"><div class="cen"><img class="l90" src="${B('logo-90-blanco.png')}" alt="Las Camelias 90 años"><div class="hm">${esc(d.texto)}</div>${d.firma?`<div class="fm">${esc(d.firma)}</div>`:''}</div>
     <div class="pad bot"><span class="kick">@pollolascamelias</span></div></div>`,
   // T5 · Hora y lugar
   lugar:d=>`<div class="s t5">${ph(d.foto,d.pos)}<div class="stp" style="background:linear-gradient(to bottom,rgba(20,9,7,.5),rgba(20,9,7,0) 40%)"></div><div class="sb"></div><div class="marco"></div>
@@ -98,7 +98,7 @@ const T={
     <img class="lg" src="${B('logo-h-blanco.png')}" alt="Las Camelias"></div></div>`,
   // foto con texto
   foto:d=>`<div class="s tf">${ph(d.foto,d.pos)}<div class="sb"></div>
-    <div class="pad bot">${d.area?tag(AR[d.area].n,AR[d.area].c):''}<div class="hm">${esc(d.texto)}</div></div></div>`,
+    <div class="pad bot">${d.area?tag(AR[d.area].n,AR[d.area].c):''}<div class="hm">${esc(d.texto)}</div>${d.firma?`<div class="fm">${esc(d.firma)}</div>`:''}</div></div>`,
   // stories
   encuesta:d=>`<div class="s ts ${d.foto?'':'f-trama'}">${d.foto?ph(d.foto,d.pos)+'<div class="velo" style="background:rgba(20,9,7,.45)"></div>':''}
     <div class="mid"><div class="q">${esc(d.pregunta)}</div><div class="stk">${(d.opciones||[]).map((o,i)=>`<div class="op">${d.quiz?`<b>${'ABC'[i]}</b>`:''}${esc(o)}</div>`).join('')}</div></div></div>`,
@@ -113,9 +113,11 @@ const T={
   // cuadros de reel
   cuadro:d=>d.foto?`<div class="s tr">${ph(d.foto,d.pos)}${d.pantalla?`<div class="tx ${d.serif?'ser':''}"><span>${br(d.pantalla)}</span></div>`:''}</div>`
     :`<div class="s tr gr"><img class="gal" src="${B('grabado-granja.png')}" alt=""><div class="grb">${ic(d.ico||'camara')}<b>${esc(d.lbl||'A grabar')}</b><p>${esc(d.desc)}</p></div>${d.pantalla?`<div class="tx" style="top:76%"><span>${br(d.pantalla)}</span></div>`:''}</div>`,
-  placa:d=>`<div class="s tpl f-trama"><div class="cen"><img class="iso" src="${B('isotipo-blanco.png')}" alt=""><div class="hf">${esc(d.texto||'Hacer las cosas bien lleva tiempo.')}</div></div>
+  placa:d=>`<div class="s tpl f-trama"><div class="cen"><img class="iso" src="${B('isotipo-blanco.png')}" alt=""><div class="hf">${br(d.texto||FIRMA(d.area))}</div></div>
     <div class="pad bot"><img src="${B('logo-h-blanco.png')}" alt="Las Camelias"></div></div>`
 };
+// Dos firmas: recetas y producto llevan «Puro sabor, puro pollo»; gente, lugares, calidad e institucional, «Hacer las cosas bien lleva tiempo».
+function FIRMA(a){return a==='comida'?'Puro sabor,\npuro pollo.':'Hacer las cosas bien lleva tiempo.'}
 function pieza(d,fmt){const f=fmt||d.fmt||'feed';return `<div class="pz ${f==='story'?'st':f==='sq'?'sq':''}">${(T[d.t]||T.foto)(d)}</div>`}
-window.LC={pieza,ic,tag,esc,br,AR,zig,IC};
+window.LC={FIRMA,pieza,ic,tag,esc,br,AR,zig,IC};
 })();

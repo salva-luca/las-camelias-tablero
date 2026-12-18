@@ -117,6 +117,7 @@
 .t4c .cen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(48*var(--k));text-align:center;color:#fff;padding:0 calc(110*var(--k))}
 .t4c .l90{width:calc(360*var(--k))}
 .t4c .cen .hm{font-size:calc(64*var(--k))}
+.t4c .cen .fm{font:900 calc(40*var(--k))/1 var(--fb);text-transform:uppercase;letter-spacing:.04em;color:rgba(255,255,255,.9)}
 .t4c .bot{text-align:center;color:rgba(255,255,255,.85)}
 
 /* ---------- T5 Hora y lugar ---------- */

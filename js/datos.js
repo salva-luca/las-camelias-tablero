@@ -101,7 +101,7 @@ Subí el volumen: es el sonido del campo.`,
   {t:'paso',serie:'Del freezer al plato',cnt:'3/6',num:'2',titulo:'Sándwich de pollo y huevo',texto:'Bife de pechuga a la plancha, huevo y pan de campo.',foto:'c-sandwich-armado.jpg',pos:'center 55%'},
   {t:'paso',serie:'Del freezer al plato',cnt:'4/6',num:'3',titulo:'Brochettes',texto:'Pechuga en cubos, cebolla y morrón. 12 minutos a la parrilla.',foto:'c-brochette.jpg',pos:'center'},
   {t:'paso',serie:'Del freezer al plato',cnt:'5/6',num:'4',titulo:'Pollo crocante',texto:'Pechuguitas con pan rallado, al horno fuerte o en air fryer. 15 minutos.',foto:'c-alitas.jpg',pos:'center 55%'},
-  {t:'cierre',texto:'Guardalo para la semana.'}],
+  {t:'cierre',texto:'Guardalo para la semana.',firma:'Puro sabor, puro pollo.'}],
  copy:`Cuatro cenas para cuando son las 20:30 y no hay plan. Todas salen con los packs nuevos, sin descongelar el pack entero.
 
 1. Pechuga al limón
