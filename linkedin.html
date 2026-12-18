@@ -66,10 +66,10 @@
 <p class="intro">Lo propio de LinkedIn lo traen ustedes: nosotros le damos forma y voz. El resto sale de lo que ya producimos para Instagram.</p>
 <div class="grid g3">
 <div class="card"><span class="ic">1</span><h3>Lo que pasa en la empresa</h3><ul class="rule">
-<li>Certificaciones y auditorías, contadas simple.</li><li>Convenciones, ferias y visitas.</li><li>Aperturas de locales.</li><li>Exportación y novedades de la planta.</li><li>Búsquedas laborales de RRHH.</li></ul>
+<li>Certificaciones y auditorías, contadas simple.</li><li>Convenciones, ferias y visitas.</li><li>Aperturas de locales.</li><li>Exportación y novedades del año.</li><li>Búsquedas laborales de RRHH.</li></ul>
 <p class="small" style="margin-top:12px">Llega de Las Camelias: el dato, una foto y quién lo confirma.</p></div>
 <div class="card"><span class="ic">2</span><h3>Lo que se adapta de Instagram</h3><ul class="rule">
-<li>Calidad real: cómo se cría, la planta, los packs.</li><li>Gente real: las familias que crían con nosotros.</li><li>Lugares reales: Colonia San José, los galpones.</li><li>Fechas propias: fiestas y fin de año.</li></ul>
+<li>Calidad real: cómo se cría y los packs.</li><li>Gente real: las familias que crían con nosotros.</li><li>Lugares reales: Colonia San José, los galpones.</li><li>Fechas propias: fiestas y fin de año.</li></ul>
 <p class="small" style="margin-top:12px">La misma pieza, con un texto más largo e institucional. Las recetas no van.</p></div>
 <div class="card"><span class="ic">3</span><h3>Los dueños, en primera persona</h3><ul class="rule">
 <li>Lo mismo que publica la empresa, contado por ellos.</li><li>Un manual de tono corto para cada uno.</li><li>Lo publicamos nosotros o les mandamos el texto listo.</li></ul>
@@ -92,7 +92,7 @@
 <tbody>
 <tr><td>Imagen</td><td>4:5, 1080 × 1350</td><td>Fiestas, aperturas, una familia, un dato</td><td>La misma pieza de Instagram, sin cambios</td></tr>
 <tr><td>Documento</td><td>1:1, 1080 × 1080, en PDF</td><td>Balances, certificaciones, procesos en pasos</td><td>Las láminas del carrusel de Instagram, exportadas en cuadrado</td></tr>
-<tr><td>Video</td><td>4:5 o 1:1, hasta 1 minuto</td><td>La planta, la granja, la gente</td><td>Los reels, reencuadrados y siempre con subtítulos</td></tr>
+<tr><td>Video</td><td>4:5 o 1:1, hasta 1 minuto</td><td>La granja, la gente, los locales</td><td>Los reels, reencuadrados y siempre con subtítulos</td></tr>
 <tr><td>Búsqueda</td><td>4:5 y story</td><td>Empleo</td><td>Una plantilla de RRHH (se arma con ellos), la misma en LinkedIn y en Las Camelias y su gente</td></tr>
 </tbody></table></div>
 <div class="grid g2" style="margin-top:22px">
@@ -124,7 +124,7 @@ const doc90=[
 const posts=[
  {cap:'Imagen de la empresa',d:'24/12. La pieza de Nochebuena de Instagram, con un texto pensado para la industria.',
   who:['Pollo Las Camelias','Industria de alimentos · 1936'],
-  t:`Este año cumplimos 90.\nGracias a las familias que crían con nosotros, a quienes trabajan en la planta y en los locales, y a cada casa que eligió Las Camelias.\n\nQue la mesa sea larga. Felices fiestas.\n\n#LasCamelias #EntreRíos`,
+  t:`Este año cumplimos 90.\nGracias a las familias que crían con nosotros, a quienes trabajan con nosotros en cada local, y a cada casa que eligió Las Camelias.\n\nQue la mesa sea larga. Felices fiestas.\n\n#LasCamelias #EntreRíos`,
   md:LC.pieza(P('p9').slides[0],'feed'),rx:'Ejemplo de cómo se ve'},
  {cap:'Documento de la empresa',d:'21/12. El año 90 en cinco láminas. LinkedIn lo muestra como un carrusel que se pasa con flechas.',
   who:['Pollo Las Camelias','Industria de alimentos · 1936'],
@@ -148,12 +148,11 @@ const plan=[
  ['24/12','Jueves',P('p9').slides[0],'Imagen','Felices fiestas','La pieza de Nochebuena con texto institucional.','ok','Lista'],
  ['28/12','Lunes',{t:'foto',foto:'l-local-tandil.jpg',area:'lugares',texto:'Las aperturas de 2026.'},'Imagen o documento','Las aperturas de 2026','Una lámina por local, con ciudad y fecha.','fd','Falta: lista de locales, fechas y fotos'],
  ['31/12','Jueves',P('p10').slides[0],'Imagen','Feliz 2027','La pieza de fin de año con texto institucional.','ok','Lista'],
- ['4/1','Lunes',P('p6').slides[0],'Documento','Packs nuevos: lo que cambió en la planta','El carrusel de los packs, contado desde el proceso.','fd','Falta: qué cambió en la línea de envasado'],
+ ['4/1','Lunes',P('p6').slides[0],'Documento','Packs nuevos','El carrusel de los packs de Instagram, con un texto pensado para la industria.','ok','Sale del carrusel del 7/1'],
  ['11/1','Lunes',{t:'frase',fondo:'crema',kicker:'Certificación',titulo:'[Certificación], contada simple.'},'Documento','Una certificación, contada simple','Qué certifica, quién audita y qué cambia para el que compra.','fd','Falta: cuál certificación y el documento']
 ];
 document.getElementById('plan').innerHTML=plan.map(r=>`<div class="row"><div class="dt">${r[0]}<small>${r[1]}</small></div><div class="th">${LC.pieza(r[2],'feed')}</div>
-<div><h3>${esc(r[4])}</h3><p>${esc(r[3])}. ${esc(r[5])}</p><span class="st ${r[6]}">${esc(r[7])}</span></div></div>`).join('')+
-`<div class="pend"><b>Después del 17/12:</b> completamos enero (18/1 «Quiénes trabajan en Las Camelias» y 25/1, lo que salga de la visita a la planta). Las búsquedas laborales entran como comodín cuando RRHH las pida.</div>`;
+<div><h3>${esc(r[4])}</h3><p>${esc(r[3])}. ${esc(r[5])}</p><span class="st ${r[6]}">${esc(r[7])}</span></div></div>`).join('');
 </script>
 </body>
 </html>

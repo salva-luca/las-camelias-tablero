@@ -138,18 +138,18 @@ stories:[
  {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}}
 ],
 reels:[
-{id:'r1',post:'p2',titulo:'Pollo entero para el 24',area:'comida',dur:'30 s',audio:'Sin locución. Música acústica alegre de la biblioteca de Instagram y el sonido real del horno y el corte.',
+{id:'r1',post:'p2',titulo:'Pollo entero para el 24',area:'comida',dur:'29 s',video:'video/r1-pollo-entero-24.mp4',poster:'img/r1-poster.jpg',audio:'Sin locución. Música acústica alegre de la biblioteca de Instagram y el sonido real del horno y el corte.',
  idea:'El plato terminado en el segundo 0, el pack en el segundo 2 y la receta en cuatro pasos.',
  planos:[
-  {t:'0 a 2 s',plano:'El pollo dorado sale del horno y se apoya en la mesa.',pantalla:'Pollo entero\npara el 24',est:'ia',nota:'Desde la foto del pollo entero en la mesa: piel dorada y pareja, se apoya con calma.'},
-  {t:'2 a 4 s',plano:'Manos con el pack de pollo entero Las Camelias, sobre la tabla.',pantalla:'Uno Las Camelias',foto:'c-pollo-entero-manos.jpg',est:'hay'},
-  {t:'4 a 9 s',plano:'Cenital de la tabla: limón, ajo y romero al lado del pack cerrado.',pantalla:'Limón, ajo y romero',est:'ia',nota:'Cenital fijo, manos tranquilas. El pollo crudo no sale de la bolsa (regla del 15/12).'},
-  {t:'9 a 14 s',plano:'La fuente con papas y cebollas ya está en el horno; se cierra la puerta.',pantalla:'Papas alrededor',est:'ia',nota:'El pollo aparece recién en el horno, ya en cocción.'},
-  {t:'14 a 20 s',plano:'Time-lapse del horno: el pollo se dora.',pantalla:'180 °C · 1 h 30',est:'ia',nota:'Se anima desde una foto del pollo en la fuente: se dora de a poco, sin efectos ni brillos.'},
-  {t:'20 a 26 s',plano:'La mesa: alguien corta y sirve.',pantalla:'Y a la mesa',foto:'v-mesa-familia.jpg',est:'hay'},
+  {t:'0 a 2 s',plano:'El pollo dorado sale del horno y se apoya en la mesa.',pantalla:'Pollo entero\npara el 24',foto:'r1-ia-dorado.jpg',est:'ia',nota:'Desde la foto del pollo entero en la mesa: piel dorada y pareja, se apoya con calma.'},
+  {t:'2 a 4 s',plano:'El pack de pollo entero Las Camelias.',pantalla:'Uno Las Camelias',foto:'c-pollo-entero-manos.jpg',est:'hay'},
+  {t:'4 a 9 s',plano:'Cenital de la tabla: limón, ajo y romero.',pantalla:'Limón, ajo y romero',foto:'r1-ia-tabla.jpg',est:'ia',nota:'Cenital fijo, manos tranquilas. El pollo crudo no sale de la bolsa (regla del 15/12).'},
+  {t:'9 a 14 s',plano:'La fuente con papas y cebollas ya está en el horno; se cierra la puerta.',pantalla:'Papas alrededor',foto:'r1-ia-horno.jpg',est:'ia',nota:'El pollo aparece recién en el horno, ya en cocción.'},
+  {t:'14 a 20 s',plano:'Time-lapse del horno: el pollo se dora.',pantalla:'180 °C · 1 h 30',foto:'r1-ia-dora.jpg',est:'ia',nota:'Se anima desde una foto del pollo en la fuente: se dora de a poco, sin efectos ni brillos.'},
+  {t:'20 a 26 s',plano:'Llega el pollo a la mesa.',pantalla:'Y a la mesa',foto:'v-mesa-familia.jpg',est:'hay'},
   {t:'26 a 30 s',plano:'Placa final.',placa:true,est:'hay'}]},
 {id:'r2',post:'p4',titulo:'Algo fresco para el 31',area:'comida',dur:'18 s',video:'video/r2-algo-fresco-31.mp4',poster:'img/r2-poster.jpg',audio:'Sin locución. El chirrido real de la plancha en el plano de IA; al subirlo se suma una música liviana de verano de la biblioteca de Instagram.',
- idea:'Mostrar que el 31 se resuelve sin horno: la ensalada terminada abre y cierra. Editado con las fotos de la sesión y el plano de la plancha hecho con IA: está listo para subir.',
+ idea:'Mostrar que el 31 se resuelve sin horno: la ensalada terminada abre y cierra.',
  planos:[
   {t:'0 a 2 s',plano:'Cenital de la ensalada terminada.',pantalla:'Algo fresco\npara el 31',foto:'c-ensalada-top.jpg',est:'hay'},
   {t:'2 a 5 s',plano:'El pack de bife de pechuga en la mesada.',pantalla:'Bife de pechuga',foto:'p-bife-marmol.jpg',est:'hay'},
@@ -158,7 +158,7 @@ reels:[
   {t:'13 a 15 s',plano:'Se exprime el limón sobre la ensalada.',pantalla:'Limón al final',foto:'c-ensalada-limon.jpg',est:'hay'},
   {t:'15 a 18 s',plano:'Placa final.',placa:true,est:'hay'}]},
 {id:'r3',post:'p5',titulo:'La mila de todos los días, en air fryer',area:'comida',dur:'30 s',audio:'Voz en off opcional, cercana y tranquila, o solo texto en pantalla. El crujido del corte bien arriba.',
- idea:'La escena de todos los días: llegás tarde y no descongelaste nada. Las milas que empanaste el domingo con el bife de pechuga lo resuelven. Receta nuestra: Las Camelias no vende milanesas.',
+ idea:'La escena de todos los días: llegás tarde y no descongelaste nada. Las milas que empanaste el domingo con el bife de pechuga lo resuelven.',
  planos:[
   {t:'0 a 2 s',plano:'Corte de la mila dorada, con sonido crocante.',pantalla:'Martes, 20:40',foto:'c-mila-salsa.jpg',est:'ref',nota:'Mismo encuadre que la foto.'},
   {t:'2 a 4 s',plano:'Se abre el freezer y una mano saca un táper con las milas que empanó el domingo, separadas con papel; al lado, el pack de bife de pechuga Las Camelias.',pantalla:'Las del domingo',est:'ia',nota:'El pack de bife de pechuga sale de la foto oficial, idéntico. Las milas se ven ya empanadas: el pollo crudo nunca a la vista.'},
@@ -169,7 +169,7 @@ reels:[
   {t:'24 a 28 s',plano:'La mila con su guarnición.',pantalla:'¿Con qué la acompañás?',foto:'c-napo.jpg',est:'hay'},
   {t:'28 a 30 s',plano:'Placa final.',placa:true,est:'hay'}]},
 {id:'r4',post:'p7',titulo:'6:10 en Colonia San José',area:'lugares',dur:'18 s',video:'video/r4-610-colonia-san-jose.mp4',poster:'img/r4-poster.jpg',audio:'Sin música: sonido ambiente del amanecer en la granja (pájaros e insectos), tomado del mismo material.',
- idea:'Amanece en la granja, con calma: fundidos suaves entre planos y las manos en cámara lenta. Editado entero con el material que ya filmó Fabri: está listo para subir.',
+ idea:'Amanece en la granja, con calma: fundidos suaves entre planos y las manos en cámara lenta.',
  planos:[
   {t:'0 a 3 s',plano:'Dron: amanecer sobre los galpones.',pantalla:'6:10',serif:true,foto:'r4-1-amanecer.jpg',est:'hay'},
   {t:'3 a 5 s',plano:'La camioneta toma el camino de tierra.',pantalla:'Colonia San José,\nEntre Ríos',foto:'r4-2-camioneta.jpg',est:'hay'},

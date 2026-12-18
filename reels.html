@@ -4,64 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Reels: guiones y storyboards</title>
-<meta name="claude:search" content="Guiones y storyboards de los cuatro reels del primer mes de Pollo Las Camelias: plano por plano con tiempo, texto en pantalla, audio y si el material ya existe o se hace con IA. Incluye la lista de planos a hacer con IA todo lo que falta filmar.">
+<meta name="claude:search" content="Los cuatro reels del primer mes de Pollo Las Camelias: título, idea, portada o video y el storyboard plano por plano, con el estado de cada plano: material propio, producido o por producir.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="css/marca.css"><link rel="stylesheet" href="css/sitio.css">
 <style>
-.rh{display:grid;grid-template-columns:220px minmax(0,1fr);gap:30px;align-items:start}
+.rh{display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px;align-items:start}
 .rh .meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.rh dl{display:grid;grid-template-columns:110px 1fr;gap:8px 14px;margin:16px 0 0}
-.rh dt{font:700 14px/1.4 var(--fb);color:var(--sub)}
-.rh dd{margin:0}
-.sb{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;margin-top:26px;scroll-snap-type:x proximity}
-.sb figure{margin:0;flex:0 0 190px;scroll-snap-align:start}
-.sb figcaption{margin-top:8px;font-size:13.5px;line-height:1.35}
-.sb figcaption b{font-family:var(--fb);display:block;font-size:14px}
-.est{display:inline-block;font:700 11.5px/1 var(--fb);border-radius:6px;padding:5px 7px;margin-top:6px}
-.est.hay{background:light-dark(#DDF1E6,#1E3A2B);color:light-dark(#145A35,#9FE0BD)}
-.est.ref{background:light-dark(#FFF1C2,#3A3212);color:light-dark(#6B5200,#F3D77A)}
-.est.cel{background:light-dark(#FFE0E4,#45161D);color:light-dark(#9A0020,#FF9AA8)}
-.est.ia{background:light-dark(#E6E3FA,#2A2647);color:light-dark(#3D3391,#C3BCFF)}
+.rh .idea{font-size:18px;line-height:1.5;max-width:60ch;margin:0}
 .rh .cv video{width:100%;aspect-ratio:9/16;display:block;border-radius:3px;background:#000}
+.sb{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;margin-top:28px;scroll-snap-type:x proximity}
+.sb figure{margin:0;flex:0 0 180px;scroll-snap-align:start}
+.sb figcaption{margin-top:8px;font-size:14px;line-height:1.35}
+.sb figcaption b{font-family:var(--fb);display:block;font-size:13px;color:var(--sub)}
+.est{display:inline-block;font:700 12px/1 var(--fb);border-radius:6px;padding:5px 8px;margin-top:7px}
+.est.propio{background:light-dark(#DDF1E6,#1E3A2B);color:light-dark(#145A35,#9FE0BD)}
+.est.prod{background:light-dark(#E6E3FA,#2A2647);color:light-dark(#3D3391,#C3BCFF)}
+.est.por{background:light-dark(#FFF1C2,#3A3212);color:light-dark(#6B5200,#F3D77A)}
 .listo{display:inline-block;font:700 12px/1 var(--fb);background:light-dark(#DDF1E6,#1E3A2B);color:light-dark(#145A35,#9FE0BD);border-radius:6px;padding:6px 8px}
-@media(max-width:760px){.rh{grid-template-columns:1fr}.rh .cv{max-width:220px}}
+@media(max-width:760px){.rh{grid-template-columns:1fr}.rh .cv{max-width:240px}}
 </style>
 </head>
 <body>
 <header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
-<h1>Cuatro reels, plano por plano</h1>
-<p class="lead">Guion y storyboard de cada reel del primer mes. El plato terminado en el segundo 0, el producto en el segundo 2 y una placa final igual para todos. Cada cuadro dice si el material ya existe o si se hace con IA.</p>
-<div class="meta"><span class="chip"><span class="dot" style="background:#9FE0BD"></span>Material existente</span><span class="chip"><span class="dot" style="background:#F3D77A"></span>Hay foto, se anima con IA</span><span class="chip"><span class="dot" style="background:#C3BCFF"></span>Con IA</span></div>
+<h1>Cuatro reels para el primer mes</h1>
+<p class="lead">Cada reel con su idea, su portada y el storyboard plano por plano. El plato terminado en el segundo 0, el producto en el segundo 2 y la misma placa final para todos.</p>
+<div class="meta"><span class="chip"><span class="dot" style="background:#9FE0BD"></span>Material propio</span><span class="chip"><span class="dot" style="background:#C3BCFF"></span>Producido</span><span class="chip"><span class="dot" style="background:#F3D77A"></span>Por producir</span></div>
 </div></header>
 <div class="band" style="padding-block:0"><div class="wrap scroll"><div class="jump" id="jump"></div></div></div>
 <main id="lista"></main>
-<section class="band sec" id="material"><div class="wrap">
-<h2>Planos a hacer con IA</h2>
-<p class="intro">Por ahora no hay material propio de cocina, así que lo que falta se hace con IA, partiendo de las fotos de la sesión de recetas y de las fotos oficiales de los packs. La regla es que se vea natural: luz real, movimientos simples a velocidad real y nada de efectos. Cuando aparece un pack, tiene que ser idéntico al real y se revisa cuadro por cuadro contra la foto oficial. Más adelante se suma lo que filmemos en la visita a la granja.</p>
-<div class="scroll"><table class="stack"><thead><tr><th>Reel</th><th>Plano</th><th>Texto en pantalla</th><th>Cómo</th></tr></thead><tbody id="rod"></tbody></table></div>
-</div></section>
-<footer class="band foot"><div class="wrap">Las Camelias · guiones de reels · primer mes</div></footer>
+<footer class="band foot"><div class="wrap">Las Camelias · reels del primer mes</div></footer>
 <script src="js/piezas.js"></script><script src="js/datos.js"></script><script src="js/sitio.js"></script>
 <script>
 {
 const M=window.MES,E=LC.esc,AR=LC.AR;
-const EST={hay:'Material existente',ref:'Hay foto: se anima con IA',ia:'Con IA, natural'};
 const pd=s=>{const[a,m,d]=s.split('-').map(Number);return new Date(a,m-1,d)};
 const DS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],MS=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const fl=s=>{const d=pd(s);return `${DS[d.getDay()]} ${d.getDate()} de ${MS[d.getMonth()]}`};
-const cuadro=p=>p.placa?{t:'placa'}:p.est==='ia'&&!p.foto?{t:'cuadro',desc:p.plano,pantalla:p.pantalla,lbl:'Con IA',ico:'chispa'}:{t:'cuadro',foto:p.foto,pos:p.pos,pantalla:p.pantalla,serif:p.serif};
-document.getElementById('jump').innerHTML=M.reels.map(r=>`<a href="#${r.id}">${E(r.titulo)}</a>`).join('')+'<a href="#material">Planos a hacer con IA</a>';
+const estado=(r,x)=>x.est==='hay'?['propio','Material propio']:(r.video||(x.est==='ia'&&x.foto))?['prod','Producido']:['por','Por producir'];
+const cuadro=(r,x)=>x.placa?{t:'placa'}:!x.foto?{t:'cuadro',desc:x.plano,pantalla:x.pantalla,lbl:'Por producir',ico:'chispa'}:{t:'cuadro',foto:x.foto,pos:x.pos,pantalla:x.pantalla,serif:x.serif};
+document.getElementById('jump').innerHTML=M.reels.map(r=>`<a href="#${r.id}">${E(r.titulo)}</a>`).join('');
 document.getElementById('lista').innerHTML=M.reels.map(r=>{const p=M.posts.find(x=>x.id===r.post);return `<section class="band sec" id="${r.id}"><div class="wrap">
- <div class="rh"><div class="cv">${r.video?`<video src="${r.video}" poster="${r.poster||''}" controls playsinline preload="metadata"></video><p class="small" style="margin-top:8px"><a href="${r.video}" download>Descargar el reel (mp4)</a></p>`:`${LC.pieza(p.slides[0],'story')}<p class="small" style="margin-top:8px">Portada</p>`}</div>
- <div><h2>${E(r.titulo)}</h2>${r.video?'<span class="listo">Editado, listo para subir</span>':''}<div class="meta"><span class="chip l"><span class="dot" style="background:var(--${AR[r.area].c});box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)"></span>${AR[r.area].n}</span><span class="chip l">${r.dur}</span><span class="chip l">${fl(p.fecha)} · ${p.hora} h</span></div>
- <dl><dt>La idea</dt><dd>${E(r.idea)}</dd><dt>Audio</dt><dd>${E(r.audio)}</dd><dt>Planos</dt><dd>${r.planos.length} · ${(c=>c?c+' con IA':'todo con material existente')(r.planos.filter(x=>x.est==='ia'||x.est==='ref').length)}</dd></dl>
- ${p.pend?`<div class="pend" style="margin-top:16px"><b>Para revisar:</b> ${E(p.pend)}</div>`:''}
- <a class="btn" style="margin-top:16px" href="calendario.html#${p.id}">Ver el posteo y su texto</a></div></div>
- <div class="sb">${r.planos.map(x=>`<figure>${LC.pieza(cuadro(x),'story')}<figcaption><b>${x.t}</b>${E(x.plano)}${x.nota?`<br><i>${E(x.nota)}</i>`:''}<br><span class="est ${x.est}">${EST[x.est]}</span></figcaption></figure>`).join('')}</div>
- <div class="scroll" style="margin-top:22px"><table class="stack"><thead><tr><th>Tiempo</th><th>Plano</th><th>Texto en pantalla</th><th>Material</th></tr></thead><tbody>${r.planos.map(x=>`<tr><td>${x.t}</td><td>${E(x.plano)}</td><td>${x.placa?'Isotipo, «Hacer las cosas bien lleva tiempo.» y logo':E(x.pantalla||'Sin texto')}</td><td>${EST[x.est]}</td></tr>`).join('')}</tbody></table></div>
+ <div class="rh"><div class="cv">${r.video?`<video src="${r.video}" poster="${r.poster||''}" controls playsinline preload="metadata"></video>`:`${LC.pieza(p.slides[0],'story')}<p class="small" style="margin-top:8px">Portada</p>`}</div>
+ <div><h2>${E(r.titulo)}</h2>${r.video?'<span class="listo">Producido</span>':''}<div class="meta"><span class="chip l"><span class="dot" style="background:var(--${AR[r.area].c});box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)"></span>${AR[r.area].n}</span><span class="chip l">${r.dur}</span><span class="chip l">${fl(p.fecha)}</span></div>
+ <p class="idea">${E(r.idea)}</p>
+ <a class="btn" style="margin-top:18px" href="calendario.html#${p.id}">Ver el posteo y su texto</a></div></div>
+ <div class="sb">${r.planos.map(x=>{const[c,t]=estado(r,x);return `<figure>${LC.pieza(cuadro(r,x),'story')}<figcaption><b>${x.t}</b>${x.placa?'Placa final':E(x.plano)}<br><span class="est ${c}">${t}</span></figcaption></figure>`}).join('')}</div>
 </div></section>`}).join('');
-document.getElementById('rod').innerHTML=M.reels.flatMap(r=>r.planos.filter(x=>x.est!=='hay'&&!(x.est==='ia'&&x.foto)).map(x=>`<tr><td>${E(r.titulo)}</td><td>${E(x.plano)}</td><td>${E(x.pantalla||'')}</td><td>${EST[x.est]}${x.nota?'. '+E(x.nota):''}</td></tr>`)).join('');
 }
 </script>
 </body>

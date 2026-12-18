@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Preguntas para Las Camelias</title>
-<meta name="claude:search" content="Lista de preguntas para Las Camelias, con lugar para responder cada una: datos de productores, packs, certificaciones, LinkedIn y fotos oficiales.">
+<meta name="claude:search" content="Lista de preguntas para Las Camelias, con lugar para responder cada una y un botón para enviar las respuestas: datos de productores, packs, certificaciones, LinkedIn y fotos oficiales.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="css/marca.css"><link rel="stylesheet" href="css/sitio.css">
@@ -35,19 +35,24 @@
 .pie label{display:inline-flex;align-items:center;gap:8px;font:700 14px/1 var(--fb);cursor:pointer;min-height:40px}
 .pie input{width:20px;height:20px;accent-color:var(--rojo)}
 .est{font-size:13px;color:var(--sub)}
+.envio{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin-top:26px;padding:20px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.envio label{display:grid;gap:6px;font:700 14px/1.3 var(--fb);flex:1 1 240px}
+.envio input{font:400 16px/1.4 var(--ft);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+#estEnvio{font-size:15px;font-weight:600}
 </style>
 </head>
 <body>
 <header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
 <h1>Preguntas para Las Camelias</h1>
-<p class="lead">Lo que necesitamos saber para que lo que publicamos sea exacto. Ninguna frena el arranque del 21/12. Pueden responder acá mismo, de a una y cuando puedan; cada respuesta se guarda sola.</p>
+<p class="lead">Lo que necesitamos saber para que lo que publicamos sea exacto. Ninguna frena el arranque del 21/12. Respondan acá mismo, las que puedan, y toquen «Enviar respuestas». Nos llegan directo; si después suman algo, se puede volver a enviar.</p>
 </div></header>
 
 <section class="band"><div class="wrap">
 <div class="top"><div class="prog"><div class="bar"><i id="pb"></i></div><span id="pt">0 de 0 respondidas</span></div>
-<button class="btn" id="copiar"><span class="ic">⧉</span>Copiar todas las respuestas</button></div>
+</div>
 <div class="pend aviso" id="aviso" hidden></div>
 <div class="qs" id="qs"></div>
+<div class="envio" id="envio"><label>Tu nombre<input type="text" id="nombre" autocomplete="name"></label><button class="btn" id="enviar" type="button">Enviar respuestas</button><span class="est" id="estEnvio" role="status"></span></div>
 </div></section>
 
 <script src="js/piezas.js"></script><script src="js/datos.js"></script><script src="js/sitio.js"></script>
@@ -73,7 +78,7 @@ const Q=[
   f:[['lista','¿Cuáles tienen? (nombre de cada una)','area'],['primera','¿Con cuál empezamos el 11/1?']]},
  {id:'linkedin',para:'LinkedIn de la empresa · 21/12 y 28/12',t:'Datos para LinkedIn',
   ctx:'El 21/12 publicamos un balance del año 90 y el 28/12, las aperturas de 2026. Sin estos datos, esos posteos esperan.',
-  f:[['aperturas','Locales que abrieron en 2026: ciudad y mes','area'],['granjas','¿Cuántas familias o granjas crían para Las Camelias?'],['novedades','Otras novedades del año: convenciones, exportación, cambios en la planta','area']]},
+  f:[['aperturas','Locales que abrieron en 2026: ciudad y mes','area'],['granjas','¿Cuántas familias o granjas crían para Las Camelias?'],['novedades','Otras novedades del año: convenciones, exportación, premios','area']]},
  {id:'duenos',para:'LinkedIn de los dueños',t:'¿Los dueños quieren publicar en LinkedIn?',
   ctx:'Es opcional: el mismo contenido de la empresa, contado en primera persona. Lo publicamos nosotros o les mandamos el texto listo.',
   op:['Sí, quieren','Más adelante','No por ahora'],f:[['quien','¿Quiénes? (nombre y cargo de cada uno)']]},
@@ -97,34 +102,28 @@ const pinta=id=>{const s=S[id],el=document.getElementById('q-'+id);
  if(s.cuando)document.getElementById('e-'+id).textContent='Guardado '+new Date(s.cuando).toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});};
 const prog=()=>{const n=Q.filter(q=>S[q.id].listo).length;document.getElementById('pt').textContent=`${n} de ${Q.length} respondidas`;document.getElementById('pb').style.width=(100*n/Q.length)+'%'};
 Q.forEach(q=>pinta(q.id));prog();
-let db=null,modoLocal=false;const tm={},enVuelo={},otra={};
-const aviso=t=>{const a=document.getElementById('aviso');a.hidden=false;a.innerHTML=t};
-const guarda=id=>{S[id].cuando=Date.now();local[id]=S[id];try{localStorage.setItem(LS,JSON.stringify(local))}catch(e){}
- const e=document.getElementById('e-'+id);
- if(!db||modoLocal){pinta(id);return}
- clearTimeout(tm[id]);e.textContent='Guardando…';
- tm[id]=setTimeout(async function w(){if(enVuelo[id]){otra[id]=true;return}enVuelo[id]=true;
-  try{await db.doc('respuestas/'+id).set({campos:S[id].campos,op:S[id].op,listo:S[id].listo,cuando:S[id].cuando});pinta(id)}
-  catch(err){modoLocal=true;e.textContent='Guardado en este navegador';
-   aviso('<b>Tu usuario no puede guardar respuestas en el tablero.</b> Quedan guardadas en este navegador. Cuando termines, tocá «Copiar todas las respuestas» y mandalas por WhatsApp o mail.')}
-  enVuelo[id]=false;if(otra[id]){otra[id]=false;w()}},700);};
+// Envío: el Artifact no puede mandar datos afuera, así que las respuestas se envían desde la copia del tablero en GitHub Pages
+// a la planilla de Google (Apps Script, ver respuestas-apps-script.js). En el Artifact, el botón lleva a esa copia.
+const URL_ENVIO='';
+const GH='https://salva-luca.github.io/las-camelias-tablero/preguntas.html';
+const enGH=/github\.io$/.test(location.hostname);
+const guarda=id=>{S[id].cuando=Date.now();local[id]=S[id];try{localStorage.setItem(LS,JSON.stringify(local))}catch(e){}pinta(id)};
 document.getElementById('qs').addEventListener('input',ev=>{const x=ev.target;if(!x.dataset.c)return;S[x.dataset.q].campos[x.dataset.c]=x.value;guarda(x.dataset.q)});
-document.getElementById('qs').addEventListener('click',ev=>{const b=ev.target.closest('[data-op]');if(!b)return;const s=S[b.dataset.q];s.op=s.op===b.dataset.op?'':b.dataset.op;pinta(b.dataset.q);guarda(b.dataset.q)});
-document.getElementById('qs').addEventListener('change',ev=>{const x=ev.target;if(!x.dataset.listo)return;S[x.dataset.listo].listo=x.checked;pinta(x.dataset.listo);prog();guarda(x.dataset.listo)});
-document.getElementById('copiar').addEventListener('click',async ev=>{
- const txt='Preguntas para Las Camelias: respuestas\n\n'+Q.map((q,i)=>{const s=S[q.id];const l=[`${i+1}. ${q.t}`];if(s.op)l.push('   '+s.op);q.f.forEach(f=>{const v=(s.campos[f[0]]||'').trim();if(v)l.push(`   ${f[1]}: ${v}`)});if(l.length===1)l.push('   (sin responder)');return l.join('\n')}).join('\n\n');
- try{await navigator.clipboard.writeText(txt);ev.currentTarget.lastChild.textContent='Copiadas'}catch(e){prompt('Copiá el texto:',txt)}
- setTimeout(()=>{document.getElementById('copiar').lastChild.textContent='Copiar todas las respuestas'},2500)});
-(async()=>{
- const t=setTimeout(()=>{if(!db){modoLocal=true;aviso('Las respuestas se guardan en este navegador. Cuando termines, tocá «Copiar todas las respuestas» y mandalas por WhatsApp o mail.')}},10000);
- const d=await (window.claude?.use?window.claude.use('db'):Promise.resolve(null)).catch(()=>null);
- clearTimeout(t);
- if(!d){modoLocal=true;aviso('Las respuestas se guardan en este navegador. Cuando termines, tocá «Copiar todas las respuestas» y mandalas por WhatsApp o mail.');return}
- db=d;modoLocal=false;document.getElementById('aviso').hidden=true;
- db.collection('respuestas').onSnapshot(snap=>{snap.docs.forEach(doc=>{const id=doc.id;if(!S[id]||!doc.exists)return;const v=doc.data();
-   if(enVuelo[id]||tm[id]&&S[id].cuando>(v.cuando||0))return;
-   S[id]={campos:Object.assign({},v.campos||{}),op:v.op||'',listo:!!v.listo,cuando:v.cuando};pinta(id)});prog()},()=>{});
-})();
+document.getElementById('qs').addEventListener('click',ev=>{const b=ev.target.closest('[data-op]');if(!b)return;const s=S[b.dataset.q];s.op=s.op===b.dataset.op?'':b.dataset.op;guarda(b.dataset.q)});
+document.getElementById('qs').addEventListener('change',ev=>{const x=ev.target;if(!x.dataset.listo)return;S[x.dataset.listo].listo=x.checked;guarda(x.dataset.listo);prog()});
+const nom=document.getElementById('nombre'),est=document.getElementById('estEnvio'),btn=document.getElementById('enviar');
+try{nom.value=localStorage.getItem('lc-nombre')||''}catch(e){}
+if(!enGH){document.getElementById('envio').innerHTML=`<p style="margin:0;flex:1 1 300px">Para enviar las respuestas, abrí esta misma página en su versión para responder. Cargás todo ahí y tocás «Enviar respuestas».</p><a class="btn" href="${GH}">Responder las preguntas</a>`}
+else btn.addEventListener('click',async()=>{
+ const n=nom.value.trim();if(!n){est.textContent='Poné tu nombre para saber quién responde.';nom.focus();return}
+ try{localStorage.setItem('lc-nombre',n)}catch(e){}
+ const r={};Q.forEach(q=>{const s=S[q.id];const c={};q.f.forEach(f=>{const v=(s.campos[f[0]]||'').trim();if(v)c[f[1]]=v});if(s.op||Object.keys(c).length)r[q.t]=Object.assign(s.op?{'Respuesta':s.op}:{},c)});
+ if(!Object.keys(r).length){est.textContent='Todavía no hay respuestas para enviar.';return}
+ if(!URL_ENVIO){est.textContent='El envío todavía no está conectado. Probá de nuevo en un rato.';return}
+ btn.disabled=true;est.textContent='Enviando…';
+ try{const x=await fetch(URL_ENVIO,{method:'POST',body:JSON.stringify({nombre:n,respuestas:r})}).then(x=>x.json());if(!x.ok)throw 0;est.textContent='Enviado. ¡Gracias! Si después suman algo, pueden volver a enviar.'}
+ catch(e){est.textContent='No se pudo enviar. Probá de nuevo en un rato.'}
+ btn.disabled=false});
 </script>
 </body>
 </html>

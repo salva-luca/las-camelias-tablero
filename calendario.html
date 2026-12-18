@@ -146,8 +146,7 @@ function abrir(id){
  <h2>${E(x.titulo)}</h2><p class="sub">${fl(x.fecha)}${x.hora?' · '+x.hora+' h':''}${x.plantillas?' · Plantillas '+E(x.plantillas):''}</p>
  ${x.copy?`<div><div class="row" style="justify-content:space-between;margin-bottom:8px"><b style="font-family:var(--fb)">Texto del posteo</b><button class="btn" id="copiar">Copiar texto</button></div><div class="cp" id="cp">${E(x.copy)}</div></div>`:''}
  ${r?`<a class="btn p" href="reels.html#${r.id}">Ver guion y storyboard</a>`:''}
- ${x.files?`<div><b style="font-family:var(--fb);display:block;margin-bottom:8px">Descargar</b><div class="row">${x.files.map(f=>`<a class="btn" href="${f[0]}" download>${E(f[1])}</a>`).join('')}</div></div>`:''}
- ${x.pend?`<div class="pend"><b>Para revisar:</b> ${E(x.pend)}</div>`:''}</div></div>`;
+ ${x.files?`<div><b style="font-family:var(--fb);display:block;margin-bottom:8px">Descargar</b><div class="row">${x.files.map(f=>`<a class="btn" href="${f[0]}" download>${E(f[1])}</a>`).join('')}</div></div>`:''}</div></div>`;
  if(!dlg.open)dlg.showModal();
  carrusel(dlg.querySelector('.car'));
  const c=document.getElementById('copiar');c&&c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(x.copy);c.textContent='Copiado'}catch(e){c.textContent='Seleccioná y copiá'}});
