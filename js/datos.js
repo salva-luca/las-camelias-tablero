@@ -113,11 +113,11 @@ Guardalo para la semana. ¿Cuál hacés primero?`,
  pend:'Revisar tiempos de cocción con el equipo de Las Camelias.'}
 ,
 {id:'p9',fecha:'2026-12-24',hora:'11:00',area:'gente',formato:'Posteo',plantillas:'Fiestas',titulo:'Nochebuena: que la mesa sea larga',files:[['export/2026-12-24-nochebuena-posteo.png','Posteo 4:5'],['export/2026-12-24-nochebuena-story.png','Story 9:16']],
- slides:[{t:'fiesta',foto:'v-mesa-noche.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}],
+ slides:[{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center 80%',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}],
  copy:`Que esta noche la mesa sea larga, que nadie cocine solo y que sobre para el 25.
 
 Felices fiestas, de parte de las familias que hacen Las Camelias.`,
- pend:'Listo para publicar: las imágenes están en «Descargar». La foto es un fotograma del spot de Las Camelias pasado a la noche con IA.'},
+ pend:'Listo para publicar: las imágenes están en «Descargar».'},
 {id:'p10',fecha:'2026-12-31',hora:'11:00',area:'lugares',formato:'Posteo',plantillas:'Fiestas',titulo:'Fin de año: por lo que lleva tiempo',files:[['export/2026-12-31-fin-de-ano-posteo.png','Posteo 4:5'],['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],
  slides:[{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}],
  copy:`Este año brindamos por lo que lleva tiempo: hacer las cosas bien, cocinar sin apuro y sentarse a la mesa con los de siempre.
@@ -141,7 +141,7 @@ stories:[
  {id:'s5',fecha:'2027-01-06',area:'comida',titulo:'Receta de Tefi Russo (2 de 2)',p:{t:'creador',kicker:'Receta de Tefi Russo',marco:'Repost del reel de Tefi',titulo:'La segunda de diciembre.'}},
  {id:'s6',fecha:'2027-01-08',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
  {id:'s7',fecha:'2027-01-12',area:'comida',titulo:'Caja de preguntas',p:{t:'pregunta',foto:'c-mila-mano.jpg',pos:'center',pregunta:'¿Qué cocinás cuando no hay ganas de cocinar?'}},
- {id:'s9',fecha:'2026-12-24',area:'gente',titulo:'Saludo de Nochebuena',files:[['export/2026-12-24-nochebuena-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-mesa-noche.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}},
+ {id:'s9',fecha:'2026-12-24',area:'gente',titulo:'Saludo de Nochebuena',files:[['export/2026-12-24-nochebuena-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}},
  {id:'s10',fecha:'2026-12-31',area:'lugares',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}},
  {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}}
 ],
