@@ -31,6 +31,8 @@ Ingredientes:
 
 Horno a 180 °C, 1 h 30 aprox. A la mitad, lo das vuelta. Está listo cuando el jugo sale transparente.
 
+¿Lo hacés en air fryer? Adobalo y ponelo con la pechuga para abajo, a 180 °C, 50 a 60 min aprox. A mitad de cocción, lo das vuelta.
+
 Guardalo para el 24.`,
  pend:'No hay foto ni video de un pollo entero al horno: los planos de cocina se hacen con IA. La portada usa por ahora la foto del pack.'},
 
