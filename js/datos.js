@@ -19,7 +19,7 @@ Hacer las cosas bien lleva tiempo. Acá te lo vamos a mostrar.
 #pollolascamelias #tradicionavicola #purosaborpuropollo #lascameliasysugente`,
  pend:'Publicado el 22/12 en Instagram y Facebook. Falta fijarlo arriba del perfil de Instagram desde la app.'},
 
-{id:'p2',fecha:'2026-12-23',hora:'12:30',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 24',
+{id:'p2',fecha:'2026-12-28',hora:'19:00',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 24',
  slides:[{t:'portada',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'Pollo entero al horno',sub:'para el 24, sin vueltas',fmt:'story'}],
  copy:`Para el 24, un pollo entero al horno y listo. Limón, ajo, papas y una hora y media de horno. Lo demás lo pone la mesa.
 
@@ -34,7 +34,7 @@ Horno a 180 °C, 1 h 30 aprox. A la mitad, lo das vuelta. Está listo cuando el 
 ¿Lo hacés en air fryer? Adobalo y ponelo con la pechuga para abajo, a 180 °C, 50 a 60 min aprox. A mitad de cocción, lo das vuelta.
 
 Guardalo para el 24.`,
- pend:'No hay foto ni video de un pollo entero al horno: los planos de cocina se hacen con IA. La portada usa por ahora la foto del pack.'},
+ pend:'Lo movimos para darle el 23 al pollito toné de Tefi. Fecha a confirmar: el texto y el video dicen «para el 24» y se adaptan a la nueva fecha.'},
 
 {id:'p3',fecha:'2027-01-15',hora:'19:00',area:'gente',formato:'Carrusel',plantillas:'T1 · T3 · T4',titulo:'Familias Las Camelias N.º 1: los Moretto',
  slides:[
@@ -127,18 +127,18 @@ Felices fiestas, de parte de las familias que hacen Las Camelias.`,
 Feliz 2027. Mañana, bien temprano, el campo arranca de nuevo.`,
  pend:'Listo para publicar: las imágenes están en «Descargar».'}
 ,
-{id:'p11',fecha:'2026-12-29',hora:'19:00',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
+{id:'p11',fecha:'2026-12-23',hora:'12:30',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
  slides:[{t:'portada',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné',sub:'la receta de Tefi Russo',fmt:'story'}],
  copy:`Pollito toné para las fiestas: el vitel toné de siempre, hecho con pechuguitas Las Camelias. Tefi Russo te lo muestra paso a paso.
 
-¿Lo hacés para el 31? Guardalo.
+¿Lo hacés para el 24? Guardalo.
 
 #pollolascamelias #purosaborpuropollo`,
  pend:''}
 ],
 stories:[
  {id:'s1',fecha:'2026-12-22',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
- {id:'s2',fecha:'2026-12-23',area:'comida',titulo:'Repost del reel del pollo entero',p:{t:'repost',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'La receta para hoy',boton:'Ver receta'}},
+ {id:'s2',fecha:'2026-12-23',area:'comida',titulo:'Repost del reel de Tefi Russo',p:{t:'repost',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné para el 24',boton:'Ver receta'}},
  {id:'s4',fecha:'2027-01-05',area:'comida',titulo:'Quiz: la mila en air fryer',p:{t:'encuesta',quiz:true,pregunta:'¿Cuánto tarda una mila del freezer en la air fryer?',opciones:['8 minutos','15 a 18 minutos','30 minutos']}},
  {id:'s5',fecha:'2027-01-06',area:'comida',titulo:'Receta de Tefi Russo (2 de 2)',p:{t:'creador',kicker:'Receta de Tefi Russo',marco:'Repost del reel de Tefi',titulo:'La segunda de diciembre.'}},
  {id:'s6',fecha:'2027-01-08',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
