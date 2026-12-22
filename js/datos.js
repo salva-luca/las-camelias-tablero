@@ -17,7 +17,7 @@ En esta cuenta vas a conocer más de eso: la gente que lo hace posible, cómo tr
 Hacer las cosas bien lleva tiempo. Acá te lo vamos a mostrar.
 
 #pollolascamelias #tradicionavicola #purosaborpuropollo #lascameliasysugente`,
- pend:'Es la primera pieza de la nueva etapa: conviene fijarla arriba del perfil.'},
+ pend:'Publicado el 22/12 en Instagram y Facebook. Falta fijarlo arriba del perfil de Instagram desde la app.'},
 
 {id:'p2',fecha:'2026-12-23',hora:'12:30',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 24',
  slides:[{t:'portada',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'Pollo entero al horno',sub:'para el 24, sin vueltas',fmt:'story'}],
