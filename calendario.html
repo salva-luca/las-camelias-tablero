@@ -176,7 +176,7 @@ function vPer(){
 }
 function vLis(){
  const its=items.filter(vis).sort((a,b)=>a.fecha.localeCompare(b.fecha));
- return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b>${x.pend?`<div class="small">${E(x.pend)}</div>`:''}</td><td>${cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`;
+ return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b></td><td>${cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`;
 }
 function resumen(){
  const el=document.getElementById('rvres');

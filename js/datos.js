@@ -10,13 +10,13 @@ posts:[
   {t:'foto',foto:'c-sandwich-huevo.jpg',pos:'center 60%',area:'comida',texto:'Para la comida de todos los días.'},
   {t:'producto',foto:'p-todos.jpg',titulo:'Y ahora, packs nuevos',sub:'pensados para tu freezer',tags:[['Pechuguitas','yema',4,36,-6],['Bife de pechuga','lima',58,47,4],['Pechuga','menta',6,70,3],['Pata muslo','lino',62,78,-4]]},
   {t:'cierre',texto:'Todas las semanas, algo real de Las Camelias.'}],
- copy:`Hace 90 años que hacemos lo mismo: criar pollo en Entre Ríos, sin apuro y con familias que conocemos por su nombre.
+ copy:`Hace 90 años que criamos pollo en Entre Ríos. Cambiaron muchas cosas, pero seguimos trabajando junto a familias de acá.
 
-Desde hoy, en esta cuenta vas a ver eso. La gente que lo cría, la comida de todos los días, los lugares donde nace y cómo trabajamos.
+En esta cuenta vas a conocer más de eso: la gente que lo hace posible, cómo trabajamos y la comida de todos los días.
 
 Hacer las cosas bien lleva tiempo. Acá te lo vamos a mostrar.
 
-#LasCamelias #PolloEntrerriano`,
+#pollolascamelias #tradicionavicola #purosaborpuropollo #lascameliasysugente`,
  pend:'Es la primera pieza de la nueva etapa: conviene fijarla arriba del perfil.'},
 
 {id:'p2',fecha:'2026-12-23',hora:'12:30',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 24',
@@ -77,28 +77,28 @@ El domingo empanaste el bife de pechuga Las Camelias (viene finito y parejo, no 
   {t:'producto',foto:'p-todos.jpg',titulo:'Lo nuevo en tu freezer',sub:'cuatro cortes, el mismo pollo',tags:[['Pechuguitas','yema',4,36,-6],['Bife de pechuga','lima',58,47,4],['Pechuga','menta',6,70,3],['Pata muslo','lino',62,78,-4]]},
   {t:'pack',foto:'p-pechuguitas.jpg',nombre:'Pechuguitas de pollo',desc:'Centro de pechuga congelada',color:'yema',texto:'Para rebozar, saltear o al horno.'},
   {t:'pack',foto:'p-bife.jpg',nombre:'Bife de pechuga',desc:'De pollo, sin piel, sin hueso, congelado',color:'lima',texto:'Finito y parejo: va directo a la plancha.'},
-  {t:'pack',foto:'p-pechuga.jpg',nombre:'Pechuga de pollo',desc:'Congelada en mitades, sin hueso, sin piel',color:'menta',texto:'Sacás las mitades que vas a usar.'},
+  {t:'pack',foto:'p-pechuga.jpg',nombre:'Pechuga de pollo',desc:'Sin hueso, sin piel, congelada',color:'menta',texto:'Al horno, a la plancha o en tiras.'},
   {t:'pack',foto:'p-patamuslo.jpg',nombre:'Pata muslo',desc:'De pollo deshuesada congelada',color:'lino',texto:'Para el horno, la parrilla o el disco.'},
   {t:'paso',serie:'Packs nuevos',cnt:'6/6',icon:'freezer',titulo:'Sacás lo que usás. El resto, al freezer.',texto:'Las piezas vienen separadas: no hace falta descongelar el pack entero.',foto:'p-bife-marmol.jpg',pos:'center 40%'}],
- copy:`Cambiamos los packs. El mismo pollo de Entre Ríos, ahora en cuatro cortes pensados para el freezer de todos los días: pechuguitas, bife de pechuga, pechuga en mitades y pata muslo deshuesada.
+ copy:`Cambiamos los packs. El mismo pollo de Entre Ríos, ahora en cuatro cortes pensados para el freezer de todos los días: pechuguitas, bife de pechuga, pechuga y pata muslo deshuesada.
 
 Las piezas vienen separadas: sacás lo que vas a usar y el resto queda en el freezer.
 
 ¿Cuál es el de tu casa?`,
- pend:'Validar que las piezas vienen separadas (congelado individual) en los cuatro packs.'},
+ pend:''},
 
-{id:'p7',fecha:'2027-01-11',hora:'19:00',area:'lugares',formato:'Reel',reel:'r4',plantillas:'T5 portada',titulo:'6:10 en Colonia San José',
- slides:[{t:'lugar',foto:'v-amanecer-galpones.jpg',pos:'center',hora:'6:10',lugar:'Colonia San José · Entre Ríos',texto:'Amanece en la granja.',fmt:'story'}],
- copy:`6:10 en Colonia San José, Entre Ríos. Así empieza el día donde nace el pollo Las Camelias.
+{id:'p7',fecha:'2027-01-11',hora:'19:00',area:'lugares',formato:'Reel',reel:'r4',plantillas:'T5 portada',titulo:'6:10 en San José',
+ slides:[{t:'lugar',foto:'v-amanecer-galpones.jpg',pos:'center',hora:'6:10',lugar:'San José · Entre Ríos',texto:'Amanece en la granja.',fmt:'story'}],
+ copy:`6:10 en San José, Entre Ríos. Así empieza el día donde se cría el pollo Las Camelias.
 
-Subí el volumen: es el sonido del campo.`,
- pend:'El reel ya está editado. Falta confirmar en qué granja y localidad se filmaron las tomas: si no es Colonia San José, cambiamos el texto de la segunda placa.'},
+Subí el volumen: así suena el campo.`,
+ pend:''},
 
 {id:'p8',fecha:'2027-01-14',hora:'19:00',area:'comida',formato:'Carrusel',plantillas:'T2 · T3 · T4',titulo:'Del freezer al plato: 4 cenas en 15 minutos',
  slides:[
-  {t:'receta',foto:'c-pechuga-plato.jpg',pos:'center 45%',titulo:'Del freezer al plato',sub:'cuatro cenas en 15 minutos',meta:[['reloj','15 min'],['pack','Packs nuevos'],['sarten','Una sartén']]},
-  {t:'paso',serie:'Del freezer al plato',cnt:'2/6',num:'1',titulo:'Pechuga al limón',texto:'Plancha bien caliente, 6 minutos por lado, limón y pimienta.',foto:'c-ensalada-limon.jpg',pos:'center 30%'},
-  {t:'paso',serie:'Del freezer al plato',cnt:'3/6',num:'2',titulo:'Sándwich de pollo y huevo',texto:'Bife de pechuga a la plancha, huevo y pan de campo.',foto:'c-sandwich-armado.jpg',pos:'center 55%'},
+  {t:'receta',foto:'c-pechuga-plato.jpg',pos:'center 40%',titulo:'Del freezer al plato',sub:'cuatro cenas en 15 minutos',meta:[['reloj','15 min'],['pack','Packs nuevos'],['sarten','Una sartén']]},
+  {t:'paso',serie:'Del freezer al plato',cnt:'2/6',num:'1',titulo:'Pechuga al limón',texto:'Plancha bien caliente, 6 minutos por lado, limón y pimienta.',foto:'c-ensalada-limon.jpg',pos:'center 70%'},
+  {t:'paso',serie:'Del freezer al plato',cnt:'3/6',num:'2',titulo:'Sándwich de pollo y huevo',texto:'Bife de pechuga a la plancha, huevo y pan de campo.',foto:'c-sandwich-armado.jpg',pos:'center 70%'},
   {t:'paso',serie:'Del freezer al plato',cnt:'4/6',num:'3',titulo:'Brochettes',texto:'Pechuga en cubos, cebolla y morrón. 12 minutos a la parrilla.',foto:'c-brochette.jpg',pos:'center'},
   {t:'paso',serie:'Del freezer al plato',cnt:'5/6',num:'4',titulo:'Pollo crocante',texto:'Pechuguitas con pan rallado, al horno fuerte o en air fryer. 15 minutos.',foto:'c-alitas.jpg',pos:'center 55%'},
   {t:'cierre',texto:'Guardalo para la semana.',firma:'Puro sabor, puro pollo.'}],
@@ -120,15 +120,23 @@ Felices fiestas, de parte de las familias que hacen Las Camelias.`,
  pend:'Listo para publicar: las imágenes están en «Descargar». La foto es un fotograma del spot de Las Camelias pasado a la noche con IA.'},
 {id:'p10',fecha:'2026-12-31',hora:'11:00',area:'lugares',formato:'Posteo',plantillas:'Fiestas',titulo:'Fin de año: por lo que lleva tiempo',files:[['export/2026-12-31-fin-de-ano-posteo.png','Posteo 4:5'],['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],
  slides:[{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}],
- copy:`Este año brindamos por lo que lleva tiempo: criar bien, cocinar sin apuro y sentarse a la mesa con los de siempre.
+ copy:`Este año brindamos por lo que lleva tiempo: hacer las cosas bien, cocinar sin apuro y sentarse a la mesa con los de siempre.
 
-Feliz 2027. Mañana, a las 6:10, el campo arranca de nuevo.`,
+Feliz 2027. Mañana, bien temprano, el campo arranca de nuevo.`,
  pend:'Listo para publicar: las imágenes están en «Descargar».'}
+,
+{id:'p11',fecha:'2026-12-29',hora:'19:00',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
+ slides:[{t:'portada',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné',sub:'la receta de Tefi Russo',fmt:'story'}],
+ copy:`Pollito toné para las fiestas: el vitel toné de siempre, hecho con pechuguitas Las Camelias. Tefi Russo te lo muestra paso a paso.
+
+¿Lo hacés para el 31? Guardalo.
+
+#pollolascamelias #purosaborpuropollo`,
+ pend:''}
 ],
 stories:[
  {id:'s1',fecha:'2026-12-22',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
  {id:'s2',fecha:'2026-12-23',area:'comida',titulo:'Repost del reel del pollo entero',p:{t:'repost',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'La receta para hoy',boton:'Ver receta'}},
- {id:'s3',fecha:'2026-12-29',area:'comida',titulo:'Receta de Tefi Russo (1 de 2)',p:{t:'creador',kicker:'Receta de Tefi Russo',marco:'Repost del reel de Tefi',titulo:'Mirala completa en su cuenta.'}},
  {id:'s4',fecha:'2027-01-05',area:'comida',titulo:'Quiz: la mila en air fryer',p:{t:'encuesta',quiz:true,pregunta:'¿Cuánto tarda una mila del freezer en la air fryer?',opciones:['8 minutos','15 a 18 minutos','30 minutos']}},
  {id:'s5',fecha:'2027-01-06',area:'comida',titulo:'Receta de Tefi Russo (2 de 2)',p:{t:'creador',kicker:'Receta de Tefi Russo',marco:'Repost del reel de Tefi',titulo:'La segunda de diciembre.'}},
  {id:'s6',fecha:'2027-01-08',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
@@ -168,11 +176,11 @@ reels:[
   {t:'16 a 24 s',plano:'Al plato y a la mesa.',pantalla:'Y comen todos',foto:'c-mila-mano.jpg',est:'hay'},
   {t:'24 a 28 s',plano:'La mila con su guarnición.',pantalla:'¿Con qué la acompañás?',foto:'c-napo.jpg',est:'hay'},
   {t:'28 a 30 s',plano:'Placa final.',placa:true,est:'hay'}]},
-{id:'r4',post:'p7',titulo:'6:10 en Colonia San José',area:'lugares',dur:'18 s',video:'video/r4-610-colonia-san-jose.mp4',poster:'img/r4-poster.jpg',audio:'Sin música: sonido ambiente del amanecer en la granja (pájaros e insectos), tomado del mismo material.',
+{id:'r4',post:'p7',titulo:'6:10 en San José',area:'lugares',dur:'18 s',video:'video/r4-610-san-jose.mp4',poster:'img/r4-poster.jpg',audio:'Sin música: sonido ambiente del amanecer en la granja (pájaros e insectos), tomado del mismo material.',
  idea:'Amanece en la granja, con calma: fundidos suaves entre planos y las manos en cámara lenta.',
  planos:[
   {t:'0 a 3 s',plano:'Dron: amanecer sobre los galpones.',pantalla:'6:10',serif:true,foto:'r4-1-amanecer.jpg',est:'hay'},
-  {t:'3 a 5 s',plano:'La camioneta toma el camino de tierra.',pantalla:'Colonia San José,\nEntre Ríos',foto:'r4-2-camioneta.jpg',est:'hay'},
+  {t:'3 a 5 s',plano:'La camioneta toma el camino de tierra.',pantalla:'San José,\nEntre Ríos',foto:'r4-2-camioneta.jpg',est:'hay'},
   {t:'5 a 8 s',plano:'El productor junto a la cortina del galpón, a contraluz.',pantalla:'Arranca el día',foto:'r4-3-productor.jpg',est:'hay'},
   {t:'8 a 10 s',plano:'Adentro del galpón: las gallinas en el bebedero.',pantalla:'Acá empieza todo',foto:'r4-4-gallinas.jpg',est:'hay'},
   {t:'10 a 13 s',plano:'Manos de una productora atando un alambre, en cámara lenta.',foto:'r4-5-manos.jpg',est:'hay'},
