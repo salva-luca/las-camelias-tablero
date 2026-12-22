@@ -2,14 +2,14 @@
 window.MES={
 desde:'2026-12-21',hasta:'2027-01-17',
 posts:[
-{id:'p1',fecha:'2026-12-21',hora:'19:00',area:'calidad',formato:'Carrusel',plantillas:'T4 · T1 · T5 · T2 · T6',titulo:'Presentamos la cuenta',
+{id:'p1',fecha:'2026-12-21',hora:'19:00',area:'calidad',formato:'Carrusel',plantillas:'T4 · T1 · T5 · T2 · T6',titulo:'Presentamos la cuenta',files:[['export/2026-12-21-presentamos-la-cuenta-1.png','Lámina 1'],['export/2026-12-21-presentamos-la-cuenta-2.png','Lámina 2'],['export/2026-12-21-presentamos-la-cuenta-3.png','Lámina 3'],['export/2026-12-21-presentamos-la-cuenta-4.png','Lámina 4'],['export/2026-12-21-presentamos-la-cuenta-5.png','Lámina 5'],['export/2026-12-21-presentamos-la-cuenta-6.png','Lámina 6']],
  slides:[
   {t:'frase',kicker:'Calidad desde 1936',titulo:'Hacer las cosas bien lleva tiempo.',texto:'Desde hoy, esta cuenta muestra cómo.'},
   {t:'foto',foto:'g-moretto-retrato.jpg',pos:'68% center',area:'gente',texto:'Lo crían familias con nombre y apellido.'},
   {t:'foto',foto:'v-amanecer-galpones.jpg',pos:'center',area:'lugares',texto:'En granjas de Entre Ríos.'},
-  {t:'foto',foto:'c-sandwich-huevo.jpg',pos:'center 60%',area:'comida',texto:'Para la comida de todos los días.'},
+  {t:'foto',foto:'c-sandwich-huevo.jpg',pos:'center 60%',area:'comida',texto:'Para la comida de todos los días.'},
   {t:'producto',foto:'p-todos.jpg',titulo:'Y ahora, packs nuevos',sub:'pensados para tu freezer',tags:[['Pechuguitas','yema',4,36,-6],['Bife de pechuga','lima',58,47,4],['Pechuga','menta',6,70,3],['Pata muslo','lino',62,78,-4]]},
-  {t:'cierre',texto:'Todas las semanas, algo real de Las Camelias.'}],
+  {t:'cierre',texto:'Todas las semanas, algo real de Las Camelias.'}],
  copy:`Hace 90 años que criamos pollo en Entre Ríos. Cambiaron muchas cosas, pero seguimos trabajando junto a familias de acá.
 
 En esta cuenta vas a conocer más de eso: la gente que lo hace posible, cómo trabajamos y la comida de todos los días.
