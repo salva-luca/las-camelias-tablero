@@ -36,7 +36,7 @@ Horno a 180 °C, 1 h 30 aprox. A la mitad, lo das vuelta. Está listo cuando el 
 Guardalo para el 24.`,
  pend:'No hay foto ni video de un pollo entero al horno: los planos de cocina se hacen con IA. La portada usa por ahora la foto del pack.'},
 
-{id:'p3',fecha:'2026-12-28',hora:'19:00',area:'gente',formato:'Carrusel',plantillas:'T1 · T3 · T4',titulo:'Familias Las Camelias N.º 1: los Moretto',
+{id:'p3',fecha:'2027-01-15',hora:'19:00',area:'gente',formato:'Carrusel',plantillas:'T1 · T3 · T4',titulo:'Familias Las Camelias N.º 1: los Moretto',
  slides:[
   {t:'familia',foto:'g-moretto-retrato.jpg',pos:'68% center',apellido:'Moretto',linea:'Franco Moretto cría pollos para Las Camelias en Entre Ríos.'},
   {t:'familia2',foto:'g-moretto-atardecer.jpg',pos:'center 40%',serie:'Familias Las Camelias · N.º 1',titulo:'Franco, al atardecer',texto:'Recorre los galpones antes de cerrar el día.'},
@@ -50,7 +50,7 @@ Franco cría pollos para Las Camelias en Entre Ríos. Es una de las familias int
 Todos los meses te vamos a presentar a una. Porque detrás de cada pollo hay una familia con nombre y apellido.
 
 #FamiliasLasCamelias`,
- pend:'Validar con Las Camelias: localidad de los Moretto, años con la empresa y cómo se explica el modelo de integración (lámina 4).'},
+ pend:'Lo dejamos para el final del mes hasta conocer mejor la historia de la familia. Fecha a confirmar. Validar con Las Camelias: localidad de los Moretto, años con la empresa y cómo se explica el modelo de integración (lámina 4).'},
 
 {id:'p4',fecha:'2026-12-30',hora:'12:30',area:'comida',formato:'Reel',reel:'r2',plantillas:'T2 portada',titulo:'Algo fresco para el 31',
  slides:[{t:'portada',foto:'c-ensalada-top.jpg',pos:'center',titulo:'Algo fresco para el 31',sub:'15 minutos, sin horno',fmt:'story'}],
