@@ -127,7 +127,7 @@ Felices fiestas, de parte de las familias que hacen Las Camelias.`,
 Feliz 2027. Mañana, bien temprano, el campo arranca de nuevo.`,
  pend:'Listo para publicar: las imágenes están en «Descargar».'}
 ,
-{id:'p11',fecha:'2026-12-23',hora:'12:30',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
+{id:'p11',fecha:'2026-12-23',hora:'19:00',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
  slides:[{t:'portada',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné',sub:'la receta de Tefi Russo',fmt:'story'}],
  copy:`En la mesa del 24 no puede faltar el vitel toné. Este año, Tefi Russo lo hace con pechuguitas Las Camelias: más fácil, más rápido e igual de rico.
 
@@ -145,7 +145,7 @@ Ingredientes:
 Hacelo hoy y mañana a la noche está en su punto. ¿Quién lo lleva a la mesa en tu familia?
 
 #pollolascamelias #purosaborpuropollo`,
- pend:''}
+ pend:'Programado para el 23/12 a las 19:00 en Instagram y Facebook.'}
 ],
 stories:[
  {id:'s1',fecha:'2026-12-22',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
