@@ -119,7 +119,7 @@ Guardalo para la semana. ¿Cuál hacés primero?`,
  copy:`Que esta noche la mesa sea larga, que nadie cocine solo y que sobre para el 25.
 
 Felices fiestas, de parte de las familias que hacen Las Camelias.`,
- pend:'Listo para publicar: las imágenes están en «Descargar».'},
+ pend:'Programado para el 24/12 a las 11:00 en Instagram y Facebook, posteo y story.'},
 {id:'p10',fecha:'2026-12-31',hora:'11:00',area:'lugares',formato:'Posteo',plantillas:'Fiestas',titulo:'Fin de año: por lo que lleva tiempo',files:[['export/2026-12-31-fin-de-ano-posteo.png','Posteo 4:5'],['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],
  slides:[{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}],
  copy:`Este año brindamos por lo que lleva tiempo: hacer las cosas bien, cocinar sin apuro y sentarse a la mesa con los de siempre.
