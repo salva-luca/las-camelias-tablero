@@ -129,9 +129,20 @@ Feliz 2027. Mañana, bien temprano, el campo arranca de nuevo.`,
 ,
 {id:'p11',fecha:'2026-12-23',hora:'12:30',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
  slides:[{t:'portada',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné',sub:'la receta de Tefi Russo',fmt:'story'}],
- copy:`Pollito toné para las fiestas: el vitel toné de siempre, hecho con pechuguitas Las Camelias. Tefi Russo te lo muestra paso a paso.
+ copy:`En la mesa del 24 no puede faltar el vitel toné. Este año, Tefi Russo lo hace con pechuguitas Las Camelias: más fácil, más rápido e igual de rico.
 
-¿Lo hacés para el 24? Guardalo.
+Ingredientes:
+· ½ bolsa de pechuguitas Las Camelias (van congeladas, directo al caldo)
+· Para el caldo: cebolla, zanahoria, puerro, apio, laurel, pimienta en grano y sal
+· Para la salsa: atún, alcaparras, anchoas, mostaza, jugo de limón, mayonesa y crema
+· Huevo duro y alcaparras para decorar
+
+1. Cociná las pechuguitas en el caldo a hervor suave, sin tapar, 15 minutos. Así quedan tiernitas.
+2. Guardá un poco del caldo. Procesá el atún, las alcaparras, las anchoas, la mostaza, el limón y la mitad del caldo ya frío, hasta que quede bien liso.
+3. Sumá la mayonesa, la crema y el resto del caldo según la consistencia. Que quede medio líquida: en la heladera toma cuerpo.
+4. Un poco de salsa abajo, las pechuguitas arriba y más salsa, que nunca sobra. Huevo duro rallado, alcaparras y alguna aromática fresca.
+
+Hacelo hoy y mañana a la noche está en su punto. ¿Quién lo lleva a la mesa en tu familia?
 
 #pollolascamelias #purosaborpuropollo`,
  pend:''}
