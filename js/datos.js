@@ -19,9 +19,9 @@ Hacer las cosas bien lleva tiempo. Acá te lo vamos a mostrar.
 #pollolascamelias #tradicionavicola #purosaborpuropollo #lascameliasysugente`,
  pend:'Publicado el 22/12 en Instagram y Facebook. Fijalo arriba del perfil desde la app de Instagram.'},
 
-{id:'p2',fecha:'2026-12-28',hora:'19:00',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 24',
- slides:[{t:'portada',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'Pollo entero al horno',sub:'para el 24, sin vueltas',fmt:'story'}],
- copy:`Para el 24, un pollo entero al horno y listo. Limón, ajo, papas y una hora y media de horno. Lo demás lo pone la mesa.
+{id:'p2',fecha:'2026-12-29',hora:'19:00',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 31',
+ slides:[{t:'portada',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'Pollo entero al horno',sub:'para el 31, sin vueltas',fmt:'story'}],
+ copy:`Para el 31, un pollo entero al horno y listo. Limón, ajo, papas y una hora y media de horno. Lo demás lo pone la mesa.
 
 Ingredientes:
 · 1 pollo entero Las Camelias
@@ -33,8 +33,10 @@ Horno a 180 °C, 1 h 30 aprox. A la mitad, lo das vuelta. Está listo cuando el 
 
 ¿Lo hacés en air fryer? Adobalo y ponelo con la pechuga para abajo, a 180 °C, 50 a 60 min aprox. A mitad de cocción, lo das vuelta.
 
-Guardalo para el 24.`,
- pend:'Lo movimos para darle el 23 al pollito toné de Tefi. Fecha a confirmar: el texto y el video dicen «para el 24» y se adaptan a la nueva fecha.'},
+¿Mucho calor para prender el horno? Mañana te pasamos una opción más fresca.
+
+Guardalo para el 31.`,
+ pend:'Ahora es la opción de horno para el 31; al día siguiente sale «Algo fresco para el 31» como opción sin horno.'},
 
 {id:'p3',fecha:'2027-01-15',hora:'19:00',area:'gente',formato:'Carrusel',plantillas:'T1 · T3 · T4',titulo:'Familias Las Camelias N.º 1: los Moretto',
  slides:[
@@ -159,10 +161,10 @@ stories:[
  {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}}
 ],
 reels:[
-{id:'r1',post:'p2',titulo:'Pollo entero para el 24',area:'comida',dur:'29 s',video:'video/r1-pollo-entero-24.mp4',poster:'img/r1-poster.jpg',audio:'Sin locución. Música acústica alegre de la biblioteca de Instagram y el sonido real del horno y el corte.',
+{id:'r1',post:'p2',titulo:'Pollo entero para el 31',area:'comida',dur:'29 s',video:'video/r1-pollo-entero-31.mp4',poster:'img/r1-poster.jpg',audio:'Sin locución. Música acústica alegre de la biblioteca de Instagram y el sonido real del horno y el corte.',
  idea:'El plato terminado en el segundo 0, el pack en el segundo 2 y la receta en cuatro pasos.',
  planos:[
-  {t:'0 a 2 s',plano:'El pollo dorado sale del horno y se apoya en la mesa.',pantalla:'Pollo entero\npara el 24',foto:'r1-ia-dorado.jpg',est:'ia',nota:'Desde la foto del pollo entero en la mesa: piel dorada y pareja, se apoya con calma.'},
+  {t:'0 a 2 s',plano:'El pollo dorado sale del horno y se apoya en la mesa.',pantalla:'Pollo entero\npara el 31',foto:'r1-ia-dorado.jpg',est:'ia',nota:'Desde la foto del pollo entero en la mesa: piel dorada y pareja, se apoya con calma.'},
   {t:'2 a 4 s',plano:'El pack de pollo entero Las Camelias.',pantalla:'Uno Las Camelias',foto:'c-pollo-entero-manos.jpg',est:'hay'},
   {t:'4 a 9 s',plano:'Cenital de la tabla: limón, ajo y romero.',pantalla:'Limón, ajo y romero',foto:'r1-ia-tabla.jpg',est:'ia',nota:'Cenital fijo, manos tranquilas. El pollo crudo no sale de la bolsa (regla del 15/12).'},
   {t:'9 a 14 s',plano:'La fuente con papas y cebollas ya está en el horno; se cierra la puerta.',pantalla:'Papas alrededor',foto:'r1-ia-horno.jpg',est:'ia',nota:'El pollo aparece recién en el horno, ya en cocción.'},
