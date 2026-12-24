@@ -148,8 +148,8 @@ Hacelo hoy y mañana a la noche está en su punto. ¿Quién lo lleva a la mesa e
  pend:'Publicado el 23/12 a las 19:00 en Instagram y Facebook.'}
 ],
 stories:[
- {id:'s1',fecha:'2026-12-24',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
- {id:'s2',fecha:'2026-12-24',area:'comida',titulo:'Repost del reel de Tefi Russo',p:{t:'repost',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné para el 24',boton:'Ver receta'}},
+ {id:'s1',pub:true,fecha:'2026-12-24',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
+ {id:'s2',pub:true,fecha:'2026-12-24',area:'comida',titulo:'Repost del reel de Tefi Russo',p:{t:'repost',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné para el 24',boton:'Ver receta'}},
  {id:'s4',fecha:'2027-01-05',area:'comida',titulo:'Quiz: la mila en air fryer',p:{t:'encuesta',quiz:true,pregunta:'¿Cuánto tarda una mila del freezer en la air fryer?',opciones:['8 minutos','15 a 18 minutos','30 minutos']}},
  {id:'s5',fecha:'2027-01-06',area:'comida',titulo:'Receta de Tefi Russo (2 de 2)',p:{t:'creador',kicker:'Receta de Tefi Russo',marco:'Repost del reel de Tefi',titulo:'La segunda de diciembre.'}},
  {id:'s6',fecha:'2027-01-08',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
