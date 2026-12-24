@@ -101,7 +101,7 @@ const T={
     <div class="pad bot">${d.area?tag(AR[d.area].n,AR[d.area].c):''}<div class="hm">${esc(d.texto)}</div>${d.firma?`<div class="fm">${esc(d.firma)}</div>`:''}</div></div>`,
   // stories
   encuesta:d=>`<div class="s ts ${d.foto?'':'f-trama'}">${d.foto?ph(d.foto,d.pos)+'<div class="velo" style="background:rgba(20,9,7,.45)"></div>':''}
-    <div class="mid"><div class="q">${esc(d.pregunta)}</div><div class="stk">${(d.opciones||[]).map((o,i)=>`<div class="op">${d.quiz?`<b>${'ABC'[i]}</b>`:''}${esc(o)}</div>`).join('')}</div></div></div>`,
+    <div class="mid"><div class="q">${esc(d.pregunta)}</div><div class="stk"${(d.opciones||[]).length?'':' style="display:none"'}>${(d.opciones||[]).map((o,i)=>`<div class="op">${d.quiz?`<b>${'ABC'[i]}</b>`:''}${esc(o)}</div>`).join('')}</div></div></div>`,
   pregunta:d=>`<div class="s ts">${ph(d.foto,d.pos)}<div class="velo" style="background:rgba(20,9,7,.4)"></div>
     <div class="mid"><div class="qb"><div class="qh">${esc(d.pregunta)}</div><div class="qi">Escribí tu respuesta</div></div></div></div>`,
   repost:d=>`<div class="s ts f-trama"><div class="mid"><span class="kick w">${esc(d.kicker||'Nuevo reel')}</span><img class="mini" src="${I(d.foto)}" alt="" style="aspect-ratio:4/5;object-fit:cover;object-position:${d.pos||'center'}">

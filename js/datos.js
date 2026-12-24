@@ -2,7 +2,7 @@
 window.MES={
 desde:'2026-12-21',hasta:'2027-01-17',
 posts:[
-{id:'p1',fecha:'2026-12-21',hora:'19:00',area:'calidad',formato:'Carrusel',plantillas:'T4 · T1 · T5 · T2 · T6',titulo:'Presentamos la cuenta',files:[['export/2026-12-21-presentamos-la-cuenta-1.png','Lámina 1'],['export/2026-12-21-presentamos-la-cuenta-2.png','Lámina 2'],['export/2026-12-21-presentamos-la-cuenta-3.png','Lámina 3'],['export/2026-12-21-presentamos-la-cuenta-4.png','Lámina 4'],['export/2026-12-21-presentamos-la-cuenta-5.png','Lámina 5'],['export/2026-12-21-presentamos-la-cuenta-6.png','Lámina 6']],
+{id:'p1',pub:true,fecha:'2026-12-22',hora:'18:21',area:'calidad',formato:'Carrusel',plantillas:'T4 · T1 · T5 · T2 · T6',titulo:'Presentamos la cuenta',files:[['export/2026-12-21-presentamos-la-cuenta-1.png','Lámina 1'],['export/2026-12-21-presentamos-la-cuenta-2.png','Lámina 2'],['export/2026-12-21-presentamos-la-cuenta-3.png','Lámina 3'],['export/2026-12-21-presentamos-la-cuenta-4.png','Lámina 4'],['export/2026-12-21-presentamos-la-cuenta-5.png','Lámina 5'],['export/2026-12-21-presentamos-la-cuenta-6.png','Lámina 6']],
  slides:[
   {t:'frase',kicker:'Calidad desde 1936',titulo:'Hacer las cosas bien lleva tiempo.',texto:'Desde hoy, esta cuenta muestra cómo.'},
   {t:'foto',foto:'g-moretto-retrato.jpg',pos:'68% center',area:'gente',texto:'Lo crían familias con nombre y apellido.'},
@@ -17,7 +17,7 @@ En esta cuenta vas a conocer más de eso: la gente que lo hace posible, cómo tr
 Hacer las cosas bien lleva tiempo. Acá te lo vamos a mostrar.
 
 #pollolascamelias #tradicionavicola #purosaborpuropollo #lascameliasysugente`,
- pend:'Publicado el 22/12 en Instagram y Facebook. Falta fijarlo arriba del perfil de Instagram desde la app.'},
+ pend:'Publicado el 22/12 en Instagram y Facebook. Fijalo arriba del perfil desde la app de Instagram.'},
 
 {id:'p2',fecha:'2026-12-28',hora:'19:00',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 24',
  slides:[{t:'portada',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'Pollo entero al horno',sub:'para el 24, sin vueltas',fmt:'story'}],
@@ -114,12 +114,12 @@ Subí el volumen: así suena el campo.`,
 Guardalo para la semana. ¿Cuál hacés primero?`,
  pend:'Revisar tiempos de cocción con el equipo de Las Camelias.'}
 ,
-{id:'p9',fecha:'2026-12-24',hora:'11:00',area:'gente',formato:'Posteo',plantillas:'Fiestas',titulo:'Nochebuena: que la mesa sea larga',files:[['export/2026-12-24-nochebuena-posteo.png','Posteo 4:5'],['export/2026-12-24-nochebuena-story.png','Story 9:16']],
+{id:'p9',pub:true,fecha:'2026-12-24',hora:'11:00',area:'gente',formato:'Posteo',plantillas:'Fiestas',titulo:'Nochebuena: que la mesa sea larga',files:[['export/2026-12-24-nochebuena-posteo.png','Posteo 4:5'],['export/2026-12-24-nochebuena-story.png','Story 9:16']],
  slides:[{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center 80%',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}],
  copy:`Que esta noche la mesa sea larga, que nadie cocine solo y que sobre para el 25.
 
 Felices fiestas, de parte de las familias que hacen Las Camelias.`,
- pend:'Programado para el 24/12 a las 11:00 en Instagram y Facebook, posteo y story.'},
+ pend:'Publicado el 24/12 a las 11:00 en Instagram y Facebook, posteo y story.'},
 {id:'p10',fecha:'2026-12-31',hora:'11:00',area:'lugares',formato:'Posteo',plantillas:'Fiestas',titulo:'Fin de año: por lo que lleva tiempo',files:[['export/2026-12-31-fin-de-ano-posteo.png','Posteo 4:5'],['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],
  slides:[{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}],
  copy:`Este año brindamos por lo que lleva tiempo: hacer las cosas bien, cocinar sin apuro y sentarse a la mesa con los de siempre.
@@ -127,7 +127,7 @@ Felices fiestas, de parte de las familias que hacen Las Camelias.`,
 Feliz 2027. Mañana, bien temprano, el campo arranca de nuevo.`,
  pend:'Listo para publicar: las imágenes están en «Descargar».'}
 ,
-{id:'p11',fecha:'2026-12-23',hora:'19:00',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
+{id:'p11',pub:true,fecha:'2026-12-23',hora:'19:00',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
  slides:[{t:'portada',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné',sub:'la receta de Tefi Russo',fmt:'story'}],
  copy:`En la mesa del 24 no puede faltar el vitel toné. Este año, Tefi Russo lo hace con pechuguitas Las Camelias: más fácil, más rápido e igual de rico.
 
@@ -145,16 +145,16 @@ Ingredientes:
 Hacelo hoy y mañana a la noche está en su punto. ¿Quién lo lleva a la mesa en tu familia?
 
 #pollolascamelias #purosaborpuropollo`,
- pend:'Programado para el 23/12 a las 19:00 en Instagram y Facebook.'}
+ pend:'Publicado el 23/12 a las 19:00 en Instagram y Facebook.'}
 ],
 stories:[
- {id:'s1',fecha:'2026-12-22',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
- {id:'s2',fecha:'2026-12-23',area:'comida',titulo:'Repost del reel de Tefi Russo',p:{t:'repost',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné para el 24',boton:'Ver receta'}},
+ {id:'s1',fecha:'2026-12-24',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
+ {id:'s2',fecha:'2026-12-24',area:'comida',titulo:'Repost del reel de Tefi Russo',p:{t:'repost',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné para el 24',boton:'Ver receta'}},
  {id:'s4',fecha:'2027-01-05',area:'comida',titulo:'Quiz: la mila en air fryer',p:{t:'encuesta',quiz:true,pregunta:'¿Cuánto tarda una mila del freezer en la air fryer?',opciones:['8 minutos','15 a 18 minutos','30 minutos']}},
  {id:'s5',fecha:'2027-01-06',area:'comida',titulo:'Receta de Tefi Russo (2 de 2)',p:{t:'creador',kicker:'Receta de Tefi Russo',marco:'Repost del reel de Tefi',titulo:'La segunda de diciembre.'}},
  {id:'s6',fecha:'2027-01-08',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
  {id:'s7',fecha:'2027-01-12',area:'comida',titulo:'Caja de preguntas',p:{t:'pregunta',foto:'c-mila-mano.jpg',pos:'center',pregunta:'¿Qué cocinás cuando no hay ganas de cocinar?'}},
- {id:'s9',fecha:'2026-12-24',area:'gente',titulo:'Saludo de Nochebuena',files:[['export/2026-12-24-nochebuena-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}},
+ {id:'s9',pub:true,fecha:'2026-12-24',area:'gente',titulo:'Saludo de Nochebuena',files:[['export/2026-12-24-nochebuena-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}},
  {id:'s10',fecha:'2026-12-31',area:'lugares',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}},
  {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}}
 ],

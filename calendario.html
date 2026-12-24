@@ -79,6 +79,7 @@
 .rb.ok,.rst.ok{background:light-dark(#DDF1E6,#1E3A2B);color:light-dark(#145A35,#9FE0BD)}
 .rb.cam,.rst.cam{background:light-dark(#FFF1C2,#3A3212);color:light-dark(#6B5200,#F3D77A)}
 .rb.cor,.rst.cor{background:light-dark(#E3ECFA,#1E2B40);color:light-dark(#1F4A8A,#A9C6F2)}
+.rb.pub,.rst.pub{background:var(--rojo);color:#fff}
 .rb.sin,.rst.sin{background:light-dark(#EFE8DD,#2E2A26);color:var(--sub)}
 .rst{display:inline-block;border-radius:6px;padding:5px 8px;font:700 12px/1 var(--fb)}
 .rv{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card);display:grid;gap:12px}
@@ -121,7 +122,7 @@
 <footer class="band foot"><div class="wrap">Las Camelias · primer calendario de contenido · se presenta en la reunión del 17/12</div></footer>
 <dialog id="dlg" aria-label="Detalle de la pieza"><button class="btn x" id="cerrar" aria-label="Cerrar">✕</button><div id="dlgc"></div></dialog>
 
-<script src="js/piezas.js?v=202612221807"></script><script src="js/datos.js?v=202612231746"></script><script src="js/sitio.js?v=202612221807"></script>
+<script src="js/piezas.js?v=202612241151"></script><script src="js/datos.js?v=202612241151"></script><script src="js/sitio.js?v=202612221807"></script>
 <script>
 {
 const M=window.MES,AR=LC.AR,E=LC.esc;
@@ -141,7 +142,7 @@ const ts=s=>{const t=Date.parse(String(s).replace(/\s*\(.*\)\s*$/,''));return is
 const revDe=id=>rev.filter(r=>r.id===id&&!/^Prueba/.test(r.quien)).sort((a,b)=>ts(a.fecha)-ts(b.fecha));
 const estado=id=>{let st='sin';revDe(id).forEach(r=>{if(r.estado==='Aprobado')st='ok';else if(r.estado==='Pide cambios')st='cam';else if(r.estado==='Corregido')st='cor'});return st};
 const enFiltro=x=>{if(rfil==='todos')return true;const st=estado(x.id);return rfil==='sin'?(st==='sin'||st==='cor'):st===rfil};
-const rb=x=>cargado&&!falla&&estado(x.id)!=='sin'?`<span class="rb ${estado(x.id)}">${estado(x.id)==='ok'?'✓ ':''}${EST[estado(x.id)]}</span>`:'';
+const rb=x=>x.pub?'<span class="rb pub">Publicado</span>':cargado&&!falla&&estado(x.id)!=='sin'?`<span class="rb ${estado(x.id)}">${estado(x.id)==='ok'?'✓ ':''}${EST[estado(x.id)]}</span>`:'';
 const fh=s=>{const d=new Date(ts(s));return isNaN(d)?'':d.toLocaleString('es-AR',{day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'})};
 const items=[...M.posts.map(p=>({...p,tipo:'post'})),...M.stories.map(s=>({...s,tipo:'story',formato:'Story'}))];
 const vis=x=>on.has(x.area)&&enFiltro(x);
@@ -176,7 +177,7 @@ function vPer(){
 }
 function vLis(){
  const its=items.filter(vis).sort((a,b)=>a.fecha.localeCompare(b.fecha));
- return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b></td><td>${cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`;
+ return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b></td><td>${x.pub?'<span class="rst pub">Publicado</span>':cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`;
 }
 function resumen(){
  const el=document.getElementById('rvres');
