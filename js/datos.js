@@ -197,8 +197,8 @@ Hacer las cosas bien lleva tiempo. Nosotros llevamos 90 años.
  pend:''},
 {id:'p15',fecha:'2027-01-28',hora:'12:30',area:'comida',formato:'Carrusel',plantillas:'T2 · T3 · T4',titulo:'Chicos en casa: 3 almuerzos de vacaciones',
  slides:[
-  {t:'receta',foto:'c-medallones.jpg',pos:'center',titulo:'Chicos en casa',sub:'tres almuerzos de vacaciones',meta:[['reloj','20 min'],['pack','Packs nuevos'],['sarten','Una sartén']]},
-  {t:'paso',serie:'Chicos en casa',cnt:'2/5',num:'1',titulo:'Medallones caseros',texto:'Bife de pechuga procesado con huevo, queso rallado y pan rallado. A la plancha, 4 a 5 minutos por lado.'},
+  {t:'receta',foto:'c-nene-almuerzo.jpg',pos:'center 45%',titulo:'Chicos en casa',sub:'tres almuerzos de vacaciones',meta:[['reloj','20 min'],['pack','Packs nuevos'],['sarten','Una sartén']]},
+  {t:'paso',serie:'Chicos en casa',cnt:'2/5',num:'1',titulo:'Medallones caseros',texto:'Bife de pechuga procesado con huevo, queso rallado y pan rallado. A la plancha, 4 a 5 minutos por lado.',foto:'c-medallones.jpg',pos:'center 40%'},
   {t:'paso',serie:'Chicos en casa',cnt:'3/5',num:'2',titulo:'Salteado con verduras',texto:'Pechuguitas en tiras, sartén bien caliente, 6 a 8 minutos. Morrón, cebolla y zanahoria, 3 minutos más.',foto:'c-sarten-fuego.jpg',pos:'center 40%'},
   {t:'paso',serie:'Chicos en casa',cnt:'4/5',num:'3',titulo:'Bowl de verduras',texto:'Pechuga en tiras con verduras salteadas, sobre arroz o fideos.',foto:'c-ensalada-mano.jpg',pos:'center 60%'},
   {t:'cierre',texto:'Guardalo para las vacaciones.',firma:'Puro sabor, puro pollo.'}],
