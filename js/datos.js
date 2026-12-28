@@ -183,9 +183,9 @@ Hacer las cosas bien lleva tiempo. Nosotros llevamos 90 años.
  pend:'Si tienen fotos de los primeros años, las sumamos a este carrusel.'},
 {id:'p14',fecha:'2027-01-25',hora:'19:00',area:'lugares',formato:'Carrusel',plantillas:'T5 · Foto · T4 cierre',titulo:'Postales de Entre Ríos',
  slides:[
-  {t:'lugar',foto:'l-camino.jpg',pos:'center',hora:'Postales',lugar:'Campos de Entre Ríos',texto:'Donde se cría el pollo Las Camelias.'},
+  {t:'lugar',foto:'l-camino.jpg',pos:'center',hora:'Postales',lugar:'Campos de Entre Ríos',texto:'Donde se cría nuestro pollo.'},
   {t:'foto',foto:'l-tractor-camino.jpg',pos:'center',texto:'El camino de todos los días.'},
-  {t:'foto',foto:'l-galpon-arboles.jpg',pos:'center',texto:'Los galpones, entre los árboles.'},
+  {t:'foto',foto:'l-galpon-arboles.jpg',pos:'center',texto:'Entre los árboles, todos los días.'},
   {t:'foto',foto:'l-fardo.jpg',pos:'center',texto:'Fardos al sol.'},
   {t:'foto',foto:'g-sombrero.jpg',pos:'center',texto:'Recorrer el campo, sin apuro.'},
   {t:'cierre',texto:'Acá empieza todo.',firma:'Hacer las cosas bien lleva tiempo.'}],
@@ -200,13 +200,13 @@ Hacer las cosas bien lleva tiempo. Nosotros llevamos 90 años.
   {t:'receta',foto:'c-medallones.jpg',pos:'center',titulo:'Chicos en casa',sub:'tres almuerzos de vacaciones',meta:[['reloj','20 min'],['pack','Packs nuevos'],['sarten','Una sartén']]},
   {t:'paso',serie:'Chicos en casa',cnt:'2/5',num:'1',titulo:'Medallones caseros',texto:'Bife de pechuga procesado con huevo, queso rallado y pan rallado. A la plancha, 4 a 5 minutos por lado.'},
   {t:'paso',serie:'Chicos en casa',cnt:'3/5',num:'2',titulo:'Salteado con verduras',texto:'Pechuguitas en tiras, sartén bien caliente, 6 a 8 minutos. Morrón, cebolla y zanahoria, 3 minutos más.',foto:'c-sarten-fuego.jpg',pos:'center 40%'},
-  {t:'paso',serie:'Chicos en casa',cnt:'4/5',num:'3',titulo:'Bowl fresco',texto:'Arroz, pechuga a la plancha en cubos, choclo, tomate y zanahoria rallada.',foto:'c-ensalada-mano.jpg',pos:'center 60%'},
+  {t:'paso',serie:'Chicos en casa',cnt:'4/5',num:'3',titulo:'Bowl de verduras',texto:'Pechuga en tiras con verduras salteadas, sobre arroz o fideos.',foto:'c-ensalada-mano.jpg',pos:'center 60%'},
   {t:'cierre',texto:'Guardalo para las vacaciones.',firma:'Puro sabor, puro pollo.'}],
  copy:`Vacaciones, chicos en casa y la pregunta de todos los días: ¿qué comemos? Tres almuerzos con los packs nuevos, listos en 20 minutos.
 
 1. Medallones caseros
 2. Salteado con verduras
-3. Bowl fresco
+3. Bowl de verduras
 
 ¿Cuál piden en tu casa?
 
