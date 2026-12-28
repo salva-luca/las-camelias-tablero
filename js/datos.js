@@ -21,7 +21,7 @@ Hacer las cosas bien lleva tiempo. Acá te lo vamos a mostrar.
 
 {id:'p2',fecha:'2026-12-29',hora:'19:00',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 31',
  slides:[{t:'portada',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'Pollo entero al horno',sub:'para el 31, sin vueltas',fmt:'story'}],
- copy:`Para el 31, un pollo entero al horno y listo. Limón, ajo, papas y una hora y media de horno. Lo demás lo pone la mesa.
+ copy:`Para el 31, un pollo entero al horno y listo. Limón, ajo, papas y una hora y media de horno. Mientras se hace, vos disfrutás la noche.
 
 Ingredientes:
 · 1 pollo entero Las Camelias
@@ -161,16 +161,16 @@ stories:[
  {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}}
 ],
 reels:[
-{id:'r1',post:'p2',titulo:'Pollo entero para el 31',area:'comida',dur:'29 s',video:'video/r1-pollo-entero-31.mp4',poster:'img/r1-poster.jpg',audio:'Sin locución. Música acústica alegre de la biblioteca de Instagram y el sonido real del horno y el corte.',
- idea:'El plato terminado en el segundo 0, el pack en el segundo 2 y la receta en cuatro pasos.',
+{id:'r1',post:'p2',titulo:'Pollo entero para el 31',area:'comida',dur:'21 s',video:'video/r1-pollo-entero-31-v2.mp4',poster:'img/r1-poster.jpg',audio:'Sin locución. Música pop folk luminosa (guitarra rasgueada, piano y palmas) y, por debajo, el sonido real del horno y el corte.',
+ idea:'El plato terminado en el segundo 0, el pack en el segundo 3 y la receta en cuatro pasos.',
  planos:[
-  {t:'0 a 2 s',plano:'El pollo dorado sale del horno y se apoya en la mesa.',pantalla:'Pollo entero\npara el 31',foto:'r1-ia-dorado.jpg',est:'ia',nota:'Desde la foto del pollo entero en la mesa: piel dorada y pareja, se apoya con calma.'},
-  {t:'2 a 4 s',plano:'El pack de pollo entero Las Camelias.',pantalla:'Uno Las Camelias',foto:'c-pollo-entero-manos.jpg',est:'hay'},
-  {t:'4 a 9 s',plano:'Cenital de la tabla: limón, ajo y romero.',pantalla:'Limón, ajo y romero',foto:'r1-ia-tabla.jpg',est:'ia',nota:'Cenital fijo, manos tranquilas. El pollo crudo no sale de la bolsa (regla del 15/12).'},
-  {t:'9 a 14 s',plano:'La fuente con papas y cebollas ya está en el horno; se cierra la puerta.',pantalla:'Papas alrededor',foto:'r1-ia-horno.jpg',est:'ia',nota:'El pollo aparece recién en el horno, ya en cocción.'},
-  {t:'14 a 20 s',plano:'Time-lapse del horno: el pollo se dora.',pantalla:'180 °C · 1 h 30',foto:'r1-ia-dora.jpg',est:'ia',nota:'Se anima desde una foto del pollo en la fuente: se dora de a poco, sin efectos ni brillos.'},
-  {t:'20 a 26 s',plano:'Llega el pollo a la mesa.',pantalla:'Y a la mesa',foto:'v-mesa-familia.jpg',est:'hay'},
-  {t:'26 a 30 s',plano:'Placa final.',placa:true,est:'hay'}]},
+  {t:'0 a 3 s',plano:'El pollo dorado sale del horno y se apoya en la mesa.',pantalla:'Pollo entero\npara el 31',foto:'r1-ia-dorado.jpg',est:'ia',nota:'Desde la foto del pollo entero en la mesa: piel dorada y pareja, se apoya con calma.'},
+  {t:'3 a 5 s',plano:'El pack de pollo entero Las Camelias.',pantalla:'Pollo Las Camelias',foto:'c-pollo-entero-manos.jpg',est:'hay'},
+  {t:'5 a 8 s',plano:'Cenital de la tabla: limón, ajo y romero.',pantalla:'Limón, ajo y romero',foto:'r1-ia-tabla.jpg',est:'ia',nota:'Cenital fijo, manos tranquilas. El pollo crudo no sale de la bolsa (regla del 15/12).'},
+  {t:'8 a 10 s',plano:'La fuente con papas y cebollas ya está en el horno; se cierra la puerta.',pantalla:'Papas alrededor',foto:'r1-ia-horno.jpg',est:'ia',nota:'El pollo aparece recién en el horno, ya en cocción.'},
+  {t:'10 a 13 s',plano:'Time-lapse del horno: el pollo se dora.',pantalla:'180 °C · 1 h 30',foto:'r1-ia-dora.jpg',est:'ia',nota:'Se anima desde una foto del pollo en la fuente: se dora de a poco, sin efectos ni brillos.'},
+  {t:'13 a 18 s',plano:'Llega el pollo a la mesa.',pantalla:'Y a la mesa',foto:'v-mesa-familia.jpg',est:'hay'},
+  {t:'18 a 21 s',plano:'Placa final.',placa:true,est:'hay'}]},
 {id:'r2',post:'p4',titulo:'Algo fresco para el 31',area:'comida',dur:'18 s',video:'video/r2-algo-fresco-31.mp4',poster:'img/r2-poster.jpg',audio:'Sin locución. El chirrido real de la plancha en el plano de IA; al subirlo se suma una música liviana de verano de la biblioteca de Instagram.',
  idea:'Mostrar que el 31 se resuelve sin horno: la ensalada terminada abre y cierra.',
  planos:[
