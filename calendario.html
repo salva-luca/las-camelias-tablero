@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Primer mes de contenido</title>
-<meta name="claude:search" content="Calendario interactivo del primer mes de Instagram de Pollo Las Camelias, del 21 de diciembre al 17 de enero: carruseles, reels y stories con sus piezas diseñadas y los textos. Se ve como calendario, como grilla del perfil o como lista, y cada posteo se abre con sus láminas y el copy para copiar.">
+<title>Contenido de diciembre y enero</title>
+<meta name="claude:search" content="Calendario interactivo de Instagram de Pollo Las Camelias, del 21 de diciembre al 31 de enero: carruseles, reels y stories con sus piezas diseñadas y los textos. Se ve como calendario, como grilla del perfil o como lista, y cada posteo se abre con sus láminas y el copy para copiar.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="css/marca.css"><link rel="stylesheet" href="css/sitio.css">
@@ -103,7 +103,7 @@
 </head>
 <body>
 <header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
-<h1>Primer mes en Pollo Las Camelias</h1>
+<h1>Diciembre y enero en Pollo Las Camelias</h1>
 <p class="lead">Del lunes 21 de diciembre al viernes 15 de enero en Instagram, solo de lunes a viernes, con Facebook replicando el mismo día. Dos posteos y dos stories por semana, siguiendo las cuatro áreas. Tocá cualquier pieza para ver todas sus láminas y el texto, y para aprobarla o dejar comentarios.</p>
 <div class="tots" id="tots"></div>
 </div></header>
@@ -122,7 +122,7 @@
 <footer class="band foot"><div class="wrap">Las Camelias · primer calendario de contenido · se presenta en la reunión del 17/12</div></footer>
 <dialog id="dlg" aria-label="Detalle de la pieza"><button class="btn x" id="cerrar" aria-label="Cerrar">✕</button><div id="dlgc"></div></dialog>
 
-<script src="js/piezas.js?v=202612241151"></script><script src="js/datos.js?v=202612281545"></script><script src="js/sitio.js?v=202612221807"></script>
+<script src="js/piezas.js?v=202612241151"></script><script src="js/datos.js?v=202612281714"></script><script src="js/sitio.js?v=202612281714"></script>
 <script>
 {
 const M=window.MES,AR=LC.AR,E=LC.esc;
@@ -173,7 +173,7 @@ function vPer(){
  return `<div class="tel"><div class="phd"><div class="av"><img src="brand/isotipo.png" alt=""></div><div><div class="nm">pollolascamelias</div><div style="font-size:14px;color:#555">Pollo Las Camelias</div></div></div>
  <div class="bio">Pollo de Entre Ríos desde 1936.<br>Puro sabor, puro pollo.<br><span style="color:#00376b">linktr.ee/pollolascamelias</span></div>
  <div class="gr">${ps.map(p=>{const s=p.slides[0],v=(s.fmt||'feed')==='story';return `<button data-id="${p.id}" aria-label="${E(p.titulo)}">${p.id==='p1'?`<svg class="pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z"/></svg>`:''}<div class="in ${v?'v':''}">${LC.pieza(s,s.fmt||'feed')}</div></button>`}).join('')}</div></div>
- <p class="small" style="text-align:center;margin-top:10px">Así queda la grilla del perfil al 17 de enero. El primer carrusel va fijado arriba.</p>`;
+ <p class="small" style="text-align:center;margin-top:10px">Así queda la grilla del perfil al 31 de enero. El primer carrusel va fijado arriba.</p>`;
 }
 function vLis(){
  const its=items.filter(vis).sort((a,b)=>a.fecha.localeCompare(b.fecha));

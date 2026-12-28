@@ -1,6 +1,6 @@
-/* Primer mes de Pollo Las Camelias (Instagram y Facebook): 21/12/2026 al 17/1/2027 */
+/* Contenido de Pollo Las Camelias (Instagram y Facebook): 21/12/2026 al 31/1/2027 */
 window.MES={
-desde:'2026-12-21',hasta:'2027-01-17',
+desde:'2026-12-21',hasta:'2027-01-31',
 posts:[
 {id:'p1',pub:true,fecha:'2026-12-22',hora:'18:21',area:'calidad',formato:'Carrusel',plantillas:'T4 · T1 · T5 · T2 · T6',titulo:'Presentamos la cuenta',files:[['export/2026-12-21-presentamos-la-cuenta-1.png','Lámina 1'],['export/2026-12-21-presentamos-la-cuenta-2.png','Lámina 2'],['export/2026-12-21-presentamos-la-cuenta-3.png','Lámina 3'],['export/2026-12-21-presentamos-la-cuenta-4.png','Lámina 4'],['export/2026-12-21-presentamos-la-cuenta-5.png','Lámina 5'],['export/2026-12-21-presentamos-la-cuenta-6.png','Lámina 6']],
  slides:[
@@ -40,19 +40,21 @@ Guardalo para el 31.`,
 
 {id:'p3',fecha:'2027-01-15',hora:'19:00',area:'gente',formato:'Carrusel',plantillas:'T1 · T3 · T4',titulo:'Familias Las Camelias N.º 1: los Moretto',
  slides:[
-  {t:'familia',foto:'g-moretto-retrato.jpg',pos:'68% center',apellido:'Moretto',linea:'Franco Moretto cría pollos para Las Camelias en Entre Ríos.'},
-  {t:'familia2',foto:'g-moretto-atardecer.jpg',pos:'center 40%',serie:'Familias Las Camelias · N.º 1',titulo:'Franco, al atardecer',texto:'Recorre los galpones antes de cerrar el día.'},
-  {t:'familia2',foto:'g-moretto-tractor.jpg',pos:'center',serie:'Familias Las Camelias · N.º 1',titulo:'Una familia, una granja',texto:'Detrás de cada pollo Las Camelias hay una familia que lo cría.'},
+  {t:'familia',foto:'g-moretto-retrato.jpg',pos:'68% center',apellido:'Moretto',linea:'Franco cría pollos para Las Camelias en Estación Yeruá, Entre Ríos, hace 8 años.'},
+  {t:'familia2',foto:'g-moretto-atardecer.jpg',pos:'center 40%',serie:'Familias Las Camelias · N.º 1',titulo:'Desde que llega el pollito',texto:'«Lo que más disfruto es acompañar todo el proceso de crianza, desde que llega el pollito bebé hasta que sale el pollo terminado.»'},
+  {t:'familia2',foto:'g-moretto-tractor.jpg',pos:'center',serie:'Familias Las Camelias · N.º 1',titulo:'El trabajo de cada día',texto:'«Ver el resultado del esfuerzo y el trabajo de cada día.»\nFranco Moretto'},
   {t:'paso',serie:'Qué es una familia integrada',cnt:'4/5',icon:'familia',titulo:'Ellos crían. Nosotros acompañamos.',texto:'Las familias crían los pollos en su granja. Las Camelias les da los pollitos, el alimento y la asistencia veterinaria.'},
   {t:'cierre',texto:'Todos los meses, una familia.'}],
  copy:`Familias Las Camelias, N.º 1: los Moretto.
 
-Franco cría pollos para Las Camelias en Entre Ríos. Es una de las familias integradas que hacen posible lo que llega a tu mesa.
+Franco cría pollos para Las Camelias en Estación Yeruá, Entre Ríos, hace 8 años.
 
-Todos los meses te vamos a presentar a una. Porque detrás de cada pollo hay una familia con nombre y apellido.
+«Lo que más disfruto es acompañar todo el proceso de crianza, desde que llega el pollito bebé hasta que sale el pollo terminado, viendo el resultado del esfuerzo y el trabajo de cada día.»
+
+Todos los meses te vamos a presentar a una de las familias que hacen posible lo que llega a tu mesa. Porque detrás de cada pollo hay una familia con nombre y apellido.
 
 #FamiliasLasCamelias`,
- pend:'Lo dejamos para el final del mes hasta conocer mejor la historia de la familia. Fecha a confirmar. Validar con Las Camelias: localidad de los Moretto, años con la empresa y cómo se explica el modelo de integración (lámina 4).'},
+ pend:'Con los datos y la frase que mandó Lean: Estación Yeruá, 8 años con Las Camelias.'},
 
 {id:'p4',fecha:'2026-12-30',hora:'12:30',area:'comida',formato:'Reel',reel:'r2',plantillas:'T2 portada',titulo:'Algo fresco para el 31',
  slides:[{t:'portada',foto:'c-ensalada-top.jpg',pos:'center',titulo:'Algo fresco para el 31',sub:'15 minutos, sin horno',fmt:'story'}],
@@ -74,7 +76,7 @@ Una cosa menos para pensar el 31.`,
 El domingo empanaste el bife de pechuga Las Camelias (viene finito y parejo, no hay que aplastarlo) y las guardaste en el freezer, separadas. Hoy van directo a la air fryer: 200 °C, 15 a 18 minutos, dándolas vuelta a la mitad. Y comen todos.
 
 ¿Con qué la acompañás vos? Te leemos.`,
- pend:'Receta nuestra con el bife de pechuga Las Camelias (no venden milanesas). Tiempos: 200 °C, 8 a 12 min recién empanadas y 15 a 18 min desde el freezer; probarlo en una air fryer antes de publicar.'},
+ pend:'Recién empanadas: 200 °C, 10 a 12 min. Desde el freezer: 200 °C, 15 a 18 min, dándolas vuelta a la mitad.'},
 
 {id:'p6',fecha:'2027-01-07',hora:'19:00',area:'calidad',formato:'Carrusel',plantillas:'T6 · T3',titulo:'Packs nuevos: qué cambia en tu freezer',
  slides:[
@@ -114,7 +116,7 @@ Subí el volumen: así suena el campo.`,
 4. Pollo crocante
 
 Guardalo para la semana. ¿Cuál hacés primero?`,
- pend:'Revisar tiempos de cocción con el equipo de Las Camelias.'}
+ pend:''}
 ,
 {id:'p9',pub:true,fecha:'2026-12-24',hora:'11:00',area:'gente',formato:'Posteo',plantillas:'Fiestas',titulo:'Nochebuena: que la mesa sea larga',files:[['export/2026-12-24-nochebuena-posteo.png','Posteo 4:5'],['export/2026-12-24-nochebuena-story.png','Story 9:16']],
  slides:[{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center 80%',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}],
@@ -148,6 +150,68 @@ Hacelo hoy y mañana a la noche está en su punto. ¿Quién lo lleva a la mesa e
 
 #pollolascamelias #purosaborpuropollo`,
  pend:'Publicado el 23/12 a las 19:00 en Instagram y Facebook.'}
+,
+{id:'p12',fecha:'2027-01-18',hora:'19:00',area:'comida',formato:'Reel',reel:'r5',plantillas:'T2 portada',titulo:'Pollo a la parrilla, sin apuro',
+ slides:[{t:'portada',foto:'c-pollo-parrilla.jpg',pos:'center',titulo:'Pollo a la parrilla',sub:'abierto y sin apuro',fmt:'story'}],
+ copy:`Domingo, fuego medio y un pollo entero Las Camelias abierto al medio. No hace falta mucho más.
+
+· 1 pollo entero Las Camelias
+· Sal gruesa, limón y chimichurri
+
+Abrilo en mariposa: cortá por el espinazo con una tijera y aplastalo con la mano. Salalo de los dos lados.
+
+A la parrilla, fuego medio. Primero del lado del hueso, unos 40 minutos. Lo das vuelta y 20 minutos más del lado de la piel, hasta que esté bien dorada. Está listo cuando el jugo sale transparente.
+
+¿Quién maneja el fuego en tu casa?
+
+#pollolascamelias #purosaborpuropollo`,
+ pend:''},
+{id:'p13',fecha:'2027-01-21',hora:'19:00',area:'calidad',formato:'Carrusel',plantillas:'T4 · Foto · T4 cierre',titulo:'Desde 1936',
+ slides:[
+  {t:'frase',kicker:'Desde 1936',titulo:'90 años criando pollo en Entre Ríos.',texto:'Algunas cosas cambiaron. Lo importante, no.'},
+  {t:'foto',foto:'l-aerea.jpg',pos:'center',area:'lugares',texto:'Las granjas siguen en el campo entrerriano.'},
+  {t:'foto',foto:'g-familia-grande.jpg',pos:'center',area:'gente',texto:'Las crían familias de acá.'},
+  {t:'foto',foto:'v-servir.jpg',pos:'center',area:'comida',texto:'Y el pollo sigue llegando a la mesa de todos los días.'},
+  {t:'cierre',texto:'90 años, y seguimos.',firma:'Hacer las cosas bien lleva tiempo.'}],
+ copy:`Hace 90 años que criamos pollo en Entre Ríos. Cambiaron las granjas, los packs y la forma de cocinar. Lo que no cambió es cómo hacemos las cosas: sin apuro y bien.
+
+Seguimos trabajando con familias de acá, para que el pollo llegue a la mesa de todos los días.
+
+Hacer las cosas bien lleva tiempo. Nosotros llevamos 90 años.
+
+#pollolascamelias #tradicionavicola #lascameliasysugente`,
+ pend:'Si tienen fotos de los primeros años, las sumamos a este carrusel.'},
+{id:'p14',fecha:'2027-01-25',hora:'19:00',area:'lugares',formato:'Carrusel',plantillas:'T5 · Foto · T4 cierre',titulo:'Postales de Entre Ríos',
+ slides:[
+  {t:'lugar',foto:'l-camino.jpg',pos:'center',hora:'Postales',lugar:'Campos de Entre Ríos',texto:'Donde se cría el pollo Las Camelias.'},
+  {t:'foto',foto:'l-tractor-camino.jpg',pos:'center',texto:'El camino de todos los días.'},
+  {t:'foto',foto:'l-galpon-arboles.jpg',pos:'center',texto:'Los galpones, entre los árboles.'},
+  {t:'foto',foto:'l-fardo.jpg',pos:'center',texto:'Fardos al sol.'},
+  {t:'foto',foto:'g-sombrero.jpg',pos:'center',texto:'Recorrer el campo, sin apuro.'},
+  {t:'cierre',texto:'Acá empieza todo.',firma:'Hacer las cosas bien lleva tiempo.'}],
+ copy:`Postales de los campos de Entre Ríos, donde se cría el pollo Las Camelias. Caminos de tierra, galpones entre los árboles y mucho cielo.
+
+¿Con cuál te quedás?
+
+#pollolascamelias #lascameliasysugente`,
+ pend:''},
+{id:'p15',fecha:'2027-01-28',hora:'12:30',area:'comida',formato:'Carrusel',plantillas:'T2 · T3 · T4',titulo:'Chicos en casa: 3 almuerzos de vacaciones',
+ slides:[
+  {t:'receta',foto:'c-medallones.jpg',pos:'center',titulo:'Chicos en casa',sub:'tres almuerzos de vacaciones',meta:[['reloj','20 min'],['pack','Packs nuevos'],['sarten','Una sartén']]},
+  {t:'paso',serie:'Chicos en casa',cnt:'2/5',num:'1',titulo:'Medallones caseros',texto:'Bife de pechuga procesado con huevo, queso rallado y pan rallado. A la plancha, 4 a 5 minutos por lado.'},
+  {t:'paso',serie:'Chicos en casa',cnt:'3/5',num:'2',titulo:'Salteado con verduras',texto:'Pechuguitas en tiras, sartén bien caliente, 6 a 8 minutos. Morrón, cebolla y zanahoria, 3 minutos más.',foto:'c-sarten-fuego.jpg',pos:'center 40%'},
+  {t:'paso',serie:'Chicos en casa',cnt:'4/5',num:'3',titulo:'Bowl fresco',texto:'Arroz, pechuga a la plancha en cubos, choclo, tomate y zanahoria rallada.',foto:'c-ensalada-mano.jpg',pos:'center 60%'},
+  {t:'cierre',texto:'Guardalo para las vacaciones.',firma:'Puro sabor, puro pollo.'}],
+ copy:`Vacaciones, chicos en casa y la pregunta de todos los días: ¿qué comemos? Tres almuerzos con los packs nuevos, listos en 20 minutos.
+
+1. Medallones caseros
+2. Salteado con verduras
+3. Bowl fresco
+
+¿Cuál piden en tu casa?
+
+#pollolascamelias #purosaborpuropollo`,
+ pend:''}
 ],
 stories:[
  {id:'s1',pub:true,fecha:'2026-12-24',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
@@ -158,7 +222,11 @@ stories:[
  {id:'s7',fecha:'2027-01-12',area:'comida',titulo:'Caja de preguntas',p:{t:'pregunta',foto:'c-mila-mano.jpg',pos:'center',pregunta:'¿Qué cocinás cuando no hay ganas de cocinar?'}},
  {id:'s9',pub:true,fecha:'2026-12-24',area:'gente',titulo:'Saludo de Nochebuena',files:[['export/2026-12-24-nochebuena-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}},
  {id:'s10',fecha:'2026-12-31',area:'lugares',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}},
- {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}}
+ {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}},
+ {id:'s11',fecha:'2027-01-19',area:'comida',titulo:'Encuesta: ¿con qué va el pollo a la parrilla?',p:{t:'encuesta',foto:'c-pollo-parrilla.jpg',pos:'center',pregunta:'¿El pollo a la parrilla va con…?',opciones:['Chimichurri','Limón y sal']}},
+ {id:'s12',fecha:'2027-01-22',area:'calidad',titulo:'Quiz: desde qué año',p:{t:'encuesta',quiz:true,pregunta:'¿Desde qué año cría pollo Las Camelias?',opciones:['1936','1976','1996']}},
+ {id:'s13',fecha:'2027-01-26',area:'lugares',titulo:'Caja de preguntas: el campo',p:{t:'pregunta',foto:'l-galpon-arboles.jpg',pos:'center',pregunta:'¿Qué te gustaría conocer del campo?'}},
+ {id:'s14',fecha:'2027-01-29',area:'comida',titulo:'Repost del reel de la parrilla',p:{t:'repost',foto:'c-pollo-parrilla.jpg',pos:'center',titulo:'Pollo a la parrilla, sin apuro',boton:'Ver receta'}}
 ],
 reels:[
 {id:'r1',post:'p2',titulo:'Pollo entero para el 31',area:'comida',dur:'21 s',video:'video/r1-pollo-entero-31-v2.mp4',poster:'img/r1-poster.jpg',audio:'Sin locución. Música pop folk luminosa (guitarra rasgueada, piano y palmas) y, por debajo, el sonido real del horno y el corte.',
@@ -180,17 +248,18 @@ reels:[
   {t:'10 a 13 s',plano:'Las pechugas doradas en el plato.',pantalla:'Dorado de\nlos dos lados',foto:'c-pechuga-plato.jpg',est:'hay'},
   {t:'13 a 15 s',plano:'Se exprime el limón sobre la ensalada.',pantalla:'Limón al final',foto:'c-ensalada-limon.jpg',est:'hay'},
   {t:'15 a 18 s',plano:'Placa final.',placa:true,est:'hay'}]},
-{id:'r3',post:'p5',titulo:'La mila de todos los días, en air fryer',area:'comida',dur:'30 s',audio:'Voz en off opcional, cercana y tranquila, o solo texto en pantalla. El crujido del corte bien arriba.',
+{id:'r3',post:'p5',titulo:'La mila de todos los días, en air fryer',area:'comida',dur:'25 s',audio:'Sin locución. Música folk pop suave y, por debajo, el sonido real de la cocina y la air fryer.',
  idea:'La escena de todos los días: llegás tarde y no descongelaste nada. Las milas que empanaste el domingo con el bife de pechuga lo resuelven.',
  planos:[
-  {t:'0 a 2 s',plano:'Corte de la mila dorada, con sonido crocante.',pantalla:'Martes, 20:40',foto:'c-mila-salsa.jpg',est:'ref',nota:'Mismo encuadre que la foto.'},
-  {t:'2 a 4 s',plano:'Se abre el freezer y una mano saca un táper con las milas que empanó el domingo, separadas con papel; al lado, el pack de bife de pechuga Las Camelias.',pantalla:'Las del domingo',est:'ia',nota:'El pack de bife de pechuga sale de la foto oficial, idéntico. Las milas se ven ya empanadas: el pollo crudo nunca a la vista.'},
-  {t:'4 a 6 s',plano:'Las milas van directo a la canasta.',pantalla:'Tranqui.',est:'ia',nota:'Misma cocina que el plano anterior.'},
-  {t:'6 a 12 s',plano:'La air fryer: 200 °C y el timer.',pantalla:'200 °C · 15 a 18 min',est:'ia'},
-  {t:'12 a 16 s',plano:'A la mitad, se dan vuelta con una pinza.',pantalla:'La das vuelta a la mitad',est:'ia',nota:'Vuelta simple con la pinza, a velocidad real.'},
-  {t:'16 a 24 s',plano:'Al plato y a la mesa.',pantalla:'Y comen todos',foto:'c-mila-mano.jpg',est:'hay'},
-  {t:'24 a 28 s',plano:'La mila con su guarnición.',pantalla:'¿Con qué la acompañás?',foto:'c-napo.jpg',est:'hay'},
-  {t:'28 a 30 s',plano:'Placa final.',placa:true,est:'hay'}]},
+  {t:'0 a 3 s',plano:'La mila dorada en el plato.',pantalla:'Martes, 20:40',foto:'c-mila-salsa.jpg',est:'hay'},
+  {t:'3 a 6 s',plano:'Se abre el freezer y una mano saca el táper con las milas que empanó el domingo, separadas con papel.',pantalla:'Las del domingo',foto:'r3-ia-freezer.jpg',est:'ia'},
+  {t:'6 a 8 s',plano:'El pack de bife de pechuga Las Camelias.',foto:'p-bife.jpg',est:'hay'},
+  {t:'8 a 11 s',plano:'Las milas van directo a la canasta, sin descongelar.',pantalla:'Directo a la canasta',foto:'r3-ia-canasta.jpg',est:'ia'},
+  {t:'11 a 14 s',plano:'La air fryer andando a 200 °C.',pantalla:'200 °C · 15 a 18 min',foto:'r3-ia-airfryer.jpg',est:'ia'},
+  {t:'14 a 17 s',plano:'A la mitad, se dan vuelta con una pinza.',pantalla:'La das vuelta a la mitad',foto:'r3-ia-vuelta.jpg',est:'ia'},
+  {t:'17 a 20 s',plano:'Al plato y a la mesa.',pantalla:'Y comen todos',foto:'c-mila-mano.jpg',est:'hay'},
+  {t:'20 a 22 s',plano:'La mila con su guarnición.',pantalla:'¿Con qué la acompañás?',foto:'c-napo.jpg',est:'hay'},
+  {t:'22 a 25 s',plano:'Placa final.',placa:true,est:'hay'}]},
 {id:'r4',post:'p7',titulo:'6:10 en San José',area:'lugares',dur:'18 s',video:'video/r4-610-san-jose.mp4',poster:'img/r4-poster.jpg',audio:'Sin música: sonido ambiente del amanecer en la granja (pájaros e insectos), tomado del mismo material.',
  idea:'Amanece en la granja, con calma: fundidos suaves entre planos y las manos en cámara lenta.',
  planos:[
@@ -200,5 +269,16 @@ reels:[
   {t:'8 a 10 s',plano:'Adentro del galpón: las gallinas en el bebedero.',pantalla:'Acá empieza todo',foto:'r4-4-gallinas.jpg',est:'hay'},
   {t:'10 a 13 s',plano:'Manos de una productora atando un alambre, en cámara lenta.',foto:'r4-5-manos.jpg',est:'hay'},
   {t:'13 a 15 s',plano:'Dron: los galpones entre los árboles.',foto:'r4-6-galpones.jpg',est:'hay'},
-  {t:'15 a 18 s',plano:'Placa final.',placa:true,est:'hay'}]}
+  {t:'15 a 18 s',plano:'Placa final.',placa:true,est:'hay'}]},
+{id:'r5',post:'p12',titulo:'Pollo a la parrilla, sin apuro',area:'comida',dur:'22 s',audio:'Sin locución. Música folk acústica y, por debajo, el sonido real del fuego.',
+ idea:'Todo con material propio de la sesión de parrilla: el fuego, el pack, la vuelta y el pollo dorado en la tabla.',
+ planos:[
+  {t:'0 a 3 s',plano:'Los pollos dorándose sobre el fuego.',pantalla:'Pollo a la parrilla',foto:'r5-1-fuego.jpg',est:'hay'},
+  {t:'3 a 6 s',plano:'El pack de pollo entero Las Camelias.',pantalla:'Pollo entero\nLas Camelias',foto:'r5-2-pack.jpg',est:'hay'},
+  {t:'6 a 9 s',plano:'Las brasas bajo la parrilla.',pantalla:'Fuego medio, sin apuro',foto:'r5-3-brasas.jpg',est:'hay'},
+  {t:'9 a 12 s',plano:'Los pollos abiertos, del lado del hueso.',pantalla:'40 min del\nlado del hueso',foto:'r5-4-hueso.jpg',est:'hay'},
+  {t:'12 a 15 s',plano:'Con la pinza, se dan vuelta.',pantalla:'Lo das vuelta',foto:'r5-5-vuelta.jpg',est:'hay'},
+  {t:'15 a 17 s',plano:'La piel dorada, de cerca.',pantalla:'20 min del\nlado de la piel',foto:'r5-6-piel.jpg',est:'hay'},
+  {t:'17 a 19 s',plano:'El pollo en la tabla.',pantalla:'Y a la mesa',foto:'r5-7-tabla.jpg',est:'hay'},
+  {t:'19 a 22 s',plano:'Placa final.',placa:true,est:'hay'}]}
 ]};
