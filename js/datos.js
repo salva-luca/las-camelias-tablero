@@ -124,12 +124,14 @@ Guardalo para la semana. ¿Cuál hacés primero?`,
 
 Felices fiestas, de parte de las familias que hacen Las Camelias.`,
  pend:'Publicado el 24/12 a las 11:00 en Instagram y Facebook, posteo y story.'},
-{id:'p10',fecha:'2026-12-31',hora:'11:00',area:'lugares',formato:'Posteo',plantillas:'Fiestas',titulo:'Fin de año: por lo que lleva tiempo',files:[['export/2026-12-31-fin-de-ano-posteo.png','Posteo 4:5'],['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],
- slides:[{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}],
- copy:`Este año brindamos por lo que lleva tiempo: hacer las cosas bien, cocinar sin apuro y sentarse a la mesa con los de siempre.
+{id:'p10',fecha:'2026-12-31',hora:'11:00',area:'gente',formato:'Posteo',plantillas:'Fiestas',titulo:'Fin de año: por lo que nos une',files:[['export/2026-12-31-fin-de-ano-posteo.png','Posteo 4:5'],['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],
+ slides:[{t:'fiesta',foto:'v-brindis-90.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nnos une.',sub:'Feliz 2027.'}],
+ copy:`Este año brindamos por lo que lleva tiempo y por los momentos que nos unen.
+Que el 2027 nos encuentre unidos, celebrando lo importante.
+¡Feliz Año Nuevo! 🥂
 
-Feliz 2027. Mañana, bien temprano, el campo arranca de nuevo.`,
- pend:'Listo para publicar: las imágenes están en «Descargar».'}
+#pollolascamelias #lascameliasysugente`,
+ pend:'Con la foto del brindis de los 90 años y el texto que mandó Lean. Listo para publicar: las imágenes están en «Descargar».'}
 ,
 {id:'p11',pub:true,fecha:'2026-12-23',hora:'19:00',area:'comida',formato:'Reel',plantillas:'Video de Tefi Russo',titulo:'Pollito toné, la receta de Tefi Russo',files:[['video/tefi-pollito-tone.mp4','Video del reel']],
  slides:[{t:'portada',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné',sub:'la receta de Tefi Russo',fmt:'story'}],
@@ -211,7 +213,22 @@ Hacer las cosas bien lleva tiempo. Nosotros llevamos 90 años.
 ¿Cuál piden en tu casa?
 
 #pollolascamelias #purosaborpuropollo`,
- pend:''}
+ pend:''},
+{id:'p16',fecha:'2027-01-08',hora:'19:00',area:'lugares',formato:'Carrusel',plantillas:'T5 · Foto · T4 cierre',titulo:'Nuevo local en Rosario',
+ slides:[
+  {t:'lugar',foto:'l-rosario-frente.jpg',pos:'center',hora:'Nuevo local',lugar:'Rosario, Santa Fe',texto:'Ya abrimos en Rosario.'},
+  {t:'foto',foto:'l-rosario-freezers.jpg',pos:'center',texto:'Todos nuestros productos, en un solo lugar.'},
+  {t:'foto',foto:'l-rosario-mostrador.jpg',pos:'center',texto:'Te atendemos como en casa.'},
+  {t:'foto',foto:'l-rosario-vereda.jpg',pos:'center',texto:'Pasá a conocerlo.'},
+  {t:'cierre',texto:'Te esperamos en Rosario.',firma:'Hacer las cosas bien lleva tiempo.'}],
+ copy:`Rosario, ya estamos en el barrio. Desde noviembre tenemos local nuevo, con todos los productos Las Camelias.
+
+📍 Dirección y horarios en el link de la bio.
+
+¿Ya lo conocés? Etiquetá a alguien de Rosario que tenga que pasar.
+
+#pollolascamelias #rosario`,
+ pend:'Con las fotos del local que mandó Lean. Para sumar al texto: la dirección y el horario del local.'}
 ],
 stories:[
  {id:'s1',pub:true,fecha:'2026-12-24',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
@@ -221,7 +238,7 @@ stories:[
  {id:'s6',fecha:'2027-01-08',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
  {id:'s7',fecha:'2027-01-12',area:'comida',titulo:'Caja de preguntas',p:{t:'pregunta',foto:'c-mila-mano.jpg',pos:'center',pregunta:'¿Qué cocinás cuando no hay ganas de cocinar?'}},
  {id:'s9',pub:true,fecha:'2026-12-24',area:'gente',titulo:'Saludo de Nochebuena',files:[['export/2026-12-24-nochebuena-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}},
- {id:'s10',fecha:'2026-12-31',area:'lugares',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-amanecer-galpones.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nlleva tiempo.',sub:'Feliz 2027.'}},
+ {id:'s10',fecha:'2026-12-31',area:'gente',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-brindis-90.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nnos une.',sub:'Feliz 2027.'}},
  {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}},
  {id:'s11',fecha:'2027-01-19',area:'comida',titulo:'Encuesta: ¿con qué va el pollo a la parrilla?',p:{t:'encuesta',foto:'c-pollo-parrilla.jpg',pos:'center',pregunta:'¿El pollo a la parrilla va con…?',opciones:['Chimichurri','Limón y sal']}},
  {id:'s12',fecha:'2027-01-22',area:'calidad',titulo:'Quiz: desde qué año',p:{t:'encuesta',quiz:true,pregunta:'¿Desde qué año cría pollo Las Camelias?',opciones:['1936','1976','1996']}},
