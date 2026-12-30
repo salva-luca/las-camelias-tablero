@@ -2,8 +2,11 @@
 (function(){
 const P=[['index.html','Tablero'],['manual.html','Manual de marca'],['plantillas.html','Plantillas'],['calendario.html','Diciembre y enero'],['reels.html','Reels'],['linkedin.html','LinkedIn'],['comercial.html','Comercial'],['verificaciones.html','Verificaciones'],['metricas.html','Métricas']];
 const here=location.pathname.split('/').pop()||'index.html';
+// Métricas se actualiza sola los lunes en GitHub Pages: fuera de ahí (Artifact) el link lleva a esa copia.
+const GH='https://salva-luca.github.io/las-camelias-tablero/';const fuera=!/github\.io$/.test(location.hostname)&&!/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+const href=p=>p[0]==='metricas.html'&&fuera?`${GH}metricas.html" target="_blank" rel="noopener`:p[0];
 const n=document.createElement('nav');n.className='nav';
-n.innerHTML=`<div class="wrap"><a class="home" href="index.html"><img src="brand/isotipo.png" alt="">Las Camelias · Redes</a><div class="links">${P.map(p=>`<a href="${p[0]}"${p[0]===here?' aria-current="page"':''}>${p[1]}</a>`).join('')}</div></div>`;
+n.innerHTML=`<div class="wrap"><a class="home" href="index.html"><img src="brand/isotipo.png" alt="">Las Camelias · Redes</a><div class="links">${P.map(p=>`<a href="${href(p)}"${p[0]===here?' aria-current="page"':''}>${p[1]}</a>`).join('')}</div></div>`;
 document.body.prepend(n);
 window.carrusel=function(el){
   const trk=el.querySelector('.trk'),dots=el.querySelector('.dots'),items=[...trk.children];
