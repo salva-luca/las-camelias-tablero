@@ -69,7 +69,7 @@ Plancha bien caliente, 3 a 4 minutos por lado. En tiras sobre las hojas y el lim
 Una cosa menos para pensar el 31.`,
  pend:'Usa la sesión de fotos de Jime con el pack de bife. El plano de la plancha ya está hecho con IA: revisar que el bife se vea como el del pack.'},
 
-{id:'p5',fecha:'2027-01-04',hora:'19:30',area:'comida',formato:'Reel',reel:'r3',plantillas:'T2 portada',titulo:'La mila de todos los días, en air fryer',
+{id:'p5',prog:true,fecha:'2027-01-04',hora:'19:30',area:'comida',formato:'Reel',reel:'r3',plantillas:'T2 portada',titulo:'La mila de todos los días, en air fryer',
  slides:[{t:'portada',foto:'c-mila-salsa.jpg',pos:'center 60%',titulo:'Mila en air fryer',sub:'del freezer, sin descongelar',fmt:'story'}],
  copy:`Martes, 20:40, no descongelaste nada. Tranqui.
 
