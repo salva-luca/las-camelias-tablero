@@ -38,7 +38,7 @@ Horno a 180 °C, 1 h 30 aprox. A la mitad, lo das vuelta. Está listo cuando el 
 Guardalo para el 31.`,
  pend:'Ahora es la opción de horno para el 31; al día siguiente sale «Algo fresco para el 31» como opción sin horno.'},
 
-{id:'p3',fecha:'2027-01-15',hora:'19:00',area:'gente',formato:'Carrusel',plantillas:'T1 · T3 · T4',titulo:'Familias Las Camelias N.º 1: los Moretto',
+{id:'p3',fecha:'2027-01-15',hora:'12:30',area:'gente',formato:'Carrusel',plantillas:'T1 · T3 · T4',titulo:'Familias Las Camelias N.º 1: los Moretto',
  slides:[
   {t:'familia',foto:'g-moretto-retrato.jpg',pos:'68% center',apellido:'Moretto',linea:'Franco cría pollos para Las Camelias en Estación Yeruá, Entre Ríos, hace 8 años.'},
   {t:'familia2',foto:'g-moretto-atardecer.jpg',pos:'center 40%',serie:'Familias Las Camelias · N.º 1',titulo:'Desde que llega el pollito',texto:'«Lo que más disfruto es acompañar todo el proceso de crianza, desde que llega el pollito bebé hasta que sale el pollo terminado.»'},
@@ -76,9 +76,9 @@ Una cosa menos para pensar el 31.`,
 El domingo empanaste el bife de pechuga Las Camelias (viene finito y parejo, no hay que aplastarlo) y las guardaste en el freezer, separadas. Hoy van directo a la air fryer: 200 °C, 15 a 18 minutos, dándolas vuelta a la mitad. Y comen todos.
 
 ¿Con qué la acompañás vos? Te leemos.`,
- pend:'Recién empanadas: 200 °C, 10 a 12 min. Desde el freezer: 200 °C, 15 a 18 min, dándolas vuelta a la mitad.'},
+ pend:'Recién empanadas: 200 °C, 10 a 12 min. Desde el freezer: 200 °C, 15 a 18 min, dándolas vuelta a\u00a0la\u00a0mitad.'},
 
-{id:'p6',fecha:'2027-01-07',hora:'19:00',area:'calidad',formato:'Carrusel',plantillas:'T6 · T3',titulo:'Packs nuevos: qué cambia en tu freezer',
+{id:'p6',fecha:'2027-01-07',hora:'12:30',area:'calidad',formato:'Carrusel',plantillas:'T6 · T3',titulo:'Packs nuevos: qué cambia en tu freezer',
  slides:[
   {t:'producto',foto:'p-todos.jpg',titulo:'Lo nuevo en tu freezer',sub:'cuatro cortes, el mismo pollo',tags:[['Pechuguitas','yema',4,36,-6],['Bife de pechuga','lima',58,47,4],['Pechuga','menta',6,70,3],['Pata muslo','lino',62,78,-4]]},
   {t:'pack',foto:'p-pechuguitas.jpg',nombre:'Pechuguitas de pollo',desc:'Centro de pechuga congelada',color:'yema',texto:'Para rebozar, saltear o al horno.'},
@@ -93,7 +93,7 @@ Las piezas vienen separadas: sacás lo que vas a usar y el resto queda en el fre
 ¿Cuál es el de tu casa?`,
  pend:''},
 
-{id:'p7',fecha:'2027-01-11',hora:'19:00',area:'lugares',formato:'Reel',reel:'r4',plantillas:'T5 portada',titulo:'6:10 en San José',
+{id:'p7',fecha:'2027-01-11',hora:'12:30',area:'lugares',formato:'Reel',reel:'r4',plantillas:'T5 portada',titulo:'6:10 en San José',
  slides:[{t:'lugar',foto:'v-amanecer-galpones.jpg',pos:'center',hora:'6:10',lugar:'San José · Entre Ríos',texto:'Amanece en la granja.',fmt:'story'}],
  copy:`6:10 en San José, Entre Ríos. Así empieza el día donde se cría el pollo Las Camelias.
 
@@ -168,7 +168,7 @@ A la parrilla, fuego medio. Primero del lado del hueso, unos 40 minutos. Lo das 
 
 #pollolascamelias #purosaborpuropollo`,
  pend:''},
-{id:'p13',fecha:'2027-01-21',hora:'19:00',area:'calidad',formato:'Carrusel',plantillas:'T4 · Foto · T4 cierre',titulo:'Desde 1936',
+{id:'p13',fecha:'2027-01-21',hora:'12:30',area:'calidad',formato:'Carrusel',plantillas:'T4 · Foto · T4 cierre',titulo:'Desde 1936',
  slides:[
   {t:'frase',kicker:'Desde 1936',titulo:'90 años criando pollo en Entre Ríos.',texto:'Algunas cosas cambiaron. Lo importante, no.'},
   {t:'foto',foto:'l-aerea.jpg',pos:'center',area:'lugares',texto:'Las granjas siguen en el campo entrerriano.'},
@@ -183,7 +183,7 @@ Hacer las cosas bien lleva tiempo. Nosotros llevamos 90 años.
 
 #pollolascamelias #tradicionavicola #lascameliasysugente`,
  pend:'Si tienen fotos de los primeros años, las sumamos a este carrusel.'},
-{id:'p14',fecha:'2027-01-25',hora:'19:00',area:'lugares',formato:'Carrusel',plantillas:'T5 · Foto · T4 cierre',titulo:'Postales de Entre Ríos',
+{id:'p14',fecha:'2027-01-25',hora:'12:30',area:'lugares',formato:'Carrusel',plantillas:'T5 · Foto · T4 cierre',titulo:'Postales de Entre Ríos',
  slides:[
   {t:'lugar',foto:'l-camino.jpg',pos:'center',hora:'Postales',lugar:'Campos de Entre Ríos',texto:'Donde se cría nuestro pollo.'},
   {t:'foto',foto:'l-tractor-camino.jpg',pos:'center',texto:'El camino de todos los días.'},
@@ -214,7 +214,7 @@ Hacer las cosas bien lleva tiempo. Nosotros llevamos 90 años.
 
 #pollolascamelias #purosaborpuropollo`,
  pend:''},
-{id:'p16',fecha:'2027-01-08',hora:'19:00',area:'lugares',formato:'Carrusel',plantillas:'T5 · Foto · T4 cierre',titulo:'Nuevo local en Rosario',
+{id:'p16',fecha:'2027-01-08',hora:'12:30',area:'lugares',formato:'Carrusel',plantillas:'T5 · Foto · T4 cierre',titulo:'Nuevo local en Rosario',
  slides:[
   {t:'lugar',foto:'l-rosario-frente.jpg',pos:'center',hora:'Nuevo local',lugar:'Rosario, Santa Fe',texto:'Ya abrimos en Rosario.'},
   {t:'foto',foto:'l-rosario-freezers.jpg',pos:'center',texto:'Todos nuestros productos, en un solo lugar.'},
@@ -233,17 +233,19 @@ Hacer las cosas bien lleva tiempo. Nosotros llevamos 90 años.
 stories:[
  {id:'s1',pub:true,fecha:'2026-12-24',area:'comida',titulo:'Encuesta: ¿pollo el 24?',p:{t:'encuesta',foto:'c-pollo-entero-mesa.jpg',pos:'center',pregunta:'¿El 24 hay pollo en tu mesa?',opciones:['Siempre','Este año sí']}},
  {id:'s2',pub:true,fecha:'2026-12-24',area:'comida',titulo:'Repost del reel de Tefi Russo',p:{t:'repost',foto:'c-tefi-pollito-tone.jpg',pos:'center 60%',titulo:'Pollito toné para el 24',boton:'Ver receta'}},
- {id:'s4',fecha:'2027-01-05',area:'comida',titulo:'Quiz: la mila en air fryer',p:{t:'encuesta',quiz:true,pregunta:'¿Cuánto tarda una mila del freezer en la air fryer?',opciones:['8 minutos','15 a 18 minutos','30 minutos']}},
- {id:'s5',fecha:'2027-01-06',area:'comida',titulo:'Receta de Tefi Russo (2 de 2)',p:{t:'creador',kicker:'Receta de Tefi Russo',marco:'Repost del reel de Tefi',titulo:'La segunda de diciembre.'}},
- {id:'s6',fecha:'2027-01-08',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
- {id:'s7',fecha:'2027-01-12',area:'comida',titulo:'Caja de preguntas',p:{t:'pregunta',foto:'c-mila-mano.jpg',pos:'center',pregunta:'¿Qué cocinás cuando no hay ganas de cocinar?'}},
+ {id:'s4',fecha:'2027-01-05',hora:'13:00',area:'comida',titulo:'Encuesta: la mila en air fryer',p:{t:'encuesta',quiz:true,pregunta:'¿Cuánto tarda una mila del freezer en\u00a0la\u00a0air\u00a0fryer?',opciones:['Entre 10 y 12 minutos','Entre 15 y 18 minutos','Entre 20 y 25 minutos']}},
+ {id:'s4b',fecha:'2027-01-05',hora:'21:00',area:'comida',titulo:'La respuesta: la mila en air fryer',p:{t:'encuesta',quiz:true,correcta:1,pregunta:'¿Cuánto tarda una mila del freezer en\u00a0la\u00a0air\u00a0fryer?',opciones:['Entre 10 y 12 minutos','Entre 15 y 18 minutos','Entre 20 y 25 minutos'],dato:'A 200 °C, directo del freezer y dándola vuelta a\u00a0la\u00a0mitad.'}},
+ {id:'s5',fecha:'2027-01-06',hora:'19:30',area:'comida',titulo:'Receta de Tefi Russo (2 de 2)',p:{t:'creador',kicker:'Receta de Tefi Russo',marco:'Repost del reel de Tefi',titulo:'La segunda de diciembre.'}},
+ {id:'s6',fecha:'2027-01-08',hora:'11:00',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
+ {id:'s7',fecha:'2027-01-12',hora:'13:00',area:'comida',titulo:'Caja de preguntas',p:{t:'pregunta',foto:'c-mila-mano.jpg',pos:'center',pregunta:'¿Qué cocinás cuando no hay ganas de cocinar?'}},
  {id:'s9',pub:true,fecha:'2026-12-24',area:'gente',titulo:'Saludo de Nochebuena',files:[['export/2026-12-24-nochebuena-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}},
- {id:'s10',fecha:'2026-12-31',area:'gente',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-brindis-90.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nnos une.',sub:'Feliz 2027.'}},
- {id:'s8',fecha:'2027-01-15',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}},
- {id:'s11',fecha:'2027-01-19',area:'comida',titulo:'Encuesta: ¿con qué va el pollo a la parrilla?',p:{t:'encuesta',foto:'c-pollo-parrilla.jpg',pos:'center',pregunta:'¿El pollo a la parrilla va con…?',opciones:['Chimichurri','Limón y sal']}},
- {id:'s12',fecha:'2027-01-22',area:'calidad',titulo:'Quiz: desde qué año',p:{t:'encuesta',quiz:true,pregunta:'¿Desde qué año cría pollo Las Camelias?',opciones:['1936','1976','1996']}},
- {id:'s13',fecha:'2027-01-26',area:'lugares',titulo:'Caja de preguntas: el campo',p:{t:'pregunta',foto:'l-galpon-arboles.jpg',pos:'center',pregunta:'¿Qué te gustaría conocer del campo?'}},
- {id:'s14',fecha:'2027-01-29',area:'comida',titulo:'Repost del reel de la parrilla',p:{t:'repost',foto:'c-pollo-parrilla.jpg',pos:'center',titulo:'Pollo a la parrilla, sin apuro',boton:'Ver receta'}}
+ {id:'s10',fecha:'2026-12-31',hora:'11:00',area:'gente',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-brindis-90.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nnos une.',sub:'Feliz 2027.'}},
+ {id:'s8',fecha:'2027-01-15',hora:'13:00',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}},
+ {id:'s11',fecha:'2027-01-19',hora:'18:00',area:'comida',titulo:'Encuesta: ¿con qué va el pollo a la parrilla?',p:{t:'encuesta',foto:'c-pollo-parrilla.jpg',pos:'center',pregunta:'¿El pollo a la parrilla va con…?',opciones:['Chimichurri','Limón y sal']}},
+ {id:'s12',fecha:'2027-01-22',hora:'13:00',area:'calidad',titulo:'Encuesta: desde qué año',p:{t:'encuesta',quiz:true,pregunta:'¿Desde cuándo cría pollo Las\u00a0Camelias?',opciones:['Entre 1930 y 1940','Entre 1950 y 1960','Entre 1970 y 1980']}},
+ {id:'s12b',fecha:'2027-01-22',hora:'21:00',area:'calidad',titulo:'La respuesta: desde qué año',p:{t:'encuesta',quiz:true,correcta:0,pregunta:'¿Desde cuándo cría pollo Las\u00a0Camelias?',opciones:['Entre 1930 y 1940','Entre 1950 y 1960','Entre 1970 y 1980'],dato:'Desde 1936. Son 90 años criando pollo en Entre\u00a0Ríos.'}},
+ {id:'s13',fecha:'2027-01-26',hora:'13:00',area:'lugares',titulo:'Caja de preguntas: el campo',p:{t:'pregunta',foto:'l-galpon-arboles.jpg',pos:'center',pregunta:'¿Qué te gustaría conocer del campo?'}},
+ {id:'s14',fecha:'2027-01-29',hora:'20:00',area:'comida',titulo:'Repost del reel de la parrilla',p:{t:'repost',foto:'c-pollo-parrilla.jpg',pos:'center',titulo:'Pollo a la parrilla, sin apuro',boton:'Ver receta'}}
 ],
 reels:[
 {id:'r1',post:'p2',titulo:'Pollo entero para el 31',area:'comida',dur:'21 s',video:'video/r1-pollo-entero-31-v2.mp4',poster:'img/r1-poster.jpg',audio:'Sin locución. Música pop folk luminosa (guitarra rasgueada, piano y palmas) y, por debajo, el sonido real del horno y el corte.',
@@ -256,7 +258,7 @@ reels:[
   {t:'10 a 13 s',plano:'Time-lapse del horno: el pollo se dora.',pantalla:'180 °C · 1 h 30',foto:'r1-ia-dora.jpg',est:'ia',nota:'Se anima desde una foto del pollo en la fuente: se dora de a poco, sin efectos ni brillos.'},
   {t:'13 a 18 s',plano:'Llega el pollo a la mesa.',pantalla:'Y a la mesa',foto:'v-mesa-familia.jpg',est:'hay'},
   {t:'18 a 21 s',plano:'Placa final.',placa:true,est:'hay'}]},
-{id:'r2',post:'p4',titulo:'Algo fresco para el 31',area:'comida',dur:'18 s',video:'video/r2-algo-fresco-31.mp4',poster:'img/r2-poster.jpg',audio:'Sin locución. El chirrido real de la plancha en el plano de IA; al subirlo se suma una música liviana de verano de la biblioteca de Instagram.',
+{id:'r2',post:'p4',titulo:'Algo fresco para el 31',area:'comida',dur:'18 s',video:'video/r2-algo-fresco-31.mp4',poster:'img/r2-poster.jpg',audio:'Sin locución. Música pop folk luminosa, la misma del reel del pollo entero, y por debajo el chirrido real de la plancha.',
  idea:'Mostrar que el 31 se resuelve sin horno: la ensalada terminada abre y cierra.',
  planos:[
   {t:'0 a 2 s',plano:'Cenital de la ensalada terminada.',pantalla:'Algo fresco\npara el 31',foto:'c-ensalada-top.jpg',est:'hay'},

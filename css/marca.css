@@ -161,6 +161,9 @@
 .ts .stk{background:#fff;border-radius:calc(34*var(--k));padding:calc(30*var(--k));width:calc(720*var(--k));box-shadow:0 calc(16*var(--k)) calc(40*var(--k)) rgba(0,0,0,.25);display:flex;flex-direction:column;gap:calc(18*var(--k));color:var(--tinta)}
 .ts .op{border-radius:calc(22*var(--k));background:#F1EFEC;padding:calc(26*var(--k));font:700 calc(36*var(--k))/1.1 var(--ft);text-align:center}
 .ts .op b{color:var(--rojo);margin-right:calc(16*var(--k))}
+.ts .op.ok{background:var(--rojo);color:#fff}.ts .op.ok b{color:#fff}.ts .op.no{opacity:.4}
+.ts .dato{font:italic 400 calc(46*var(--k))/1.2 var(--fs);color:#fff;max-width:calc(760*var(--k))}
+.ts .kick.w{color:#fff}
 .ts .qb{border-radius:calc(34*var(--k));overflow:hidden;width:calc(760*var(--k));background:#fff;box-shadow:0 calc(16*var(--k)) calc(40*var(--k)) rgba(0,0,0,.25)}
 .ts .qb .qh{background:var(--rojo);color:#fff;padding:calc(44*var(--k)) calc(40*var(--k));font:900 calc(60*var(--k))/1 var(--fb)}
 .ts .qb .qi{margin:calc(30*var(--k));background:#F1EFEC;border-radius:calc(20*var(--k));padding:calc(28*var(--k));color:#9a928b;font-size:calc(32*var(--k))}

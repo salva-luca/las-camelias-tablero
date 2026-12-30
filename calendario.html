@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Calendario interactivo de Instagram de Pollo Las Camelias, del 21 de diciembre al 31 de enero: carruseles, reels y stories con sus piezas diseñadas y los textos. Se ve como calendario, como grilla del perfil o como lista, y cada posteo se abre con sus láminas y el copy para copiar.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="css/marca.css"><link rel="stylesheet" href="css/sitio.css">
+<link rel="stylesheet" href="css/marca.css?v=202612301633"><link rel="stylesheet" href="css/sitio.css">
 <style>
 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .seg{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
@@ -104,7 +104,7 @@
 <body>
 <header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
 <h1>Diciembre y enero en Pollo Las Camelias</h1>
-<p class="lead">Del lunes 21 de diciembre al viernes 15 de enero en Instagram, solo de lunes a viernes, con Facebook replicando el mismo día. Dos posteos y dos stories por semana, siguiendo las cuatro áreas. Tocá cualquier pieza para ver todas sus láminas y el texto, y para aprobarla o dejar comentarios.</p>
+<p class="lead">Del lunes 21 de diciembre al viernes 29 de enero en Instagram, solo de lunes a viernes, con Facebook replicando el mismo día. Dos posteos y dos stories por semana, siguiendo las cuatro áreas. Tocá cualquier pieza para ver todas sus láminas y el texto, y para aprobarla o dejar comentarios.</p>
 <div class="tots" id="tots"></div>
 </div></header>
 
@@ -122,7 +122,7 @@
 <footer class="band foot"><div class="wrap">Las Camelias · primer calendario de contenido · se presenta en la reunión del 17/12</div></footer>
 <dialog id="dlg" aria-label="Detalle de la pieza"><button class="btn x" id="cerrar" aria-label="Cerrar">✕</button><div id="dlgc"></div></dialog>
 
-<script src="js/piezas.js?v=202612241151"></script><script src="js/datos.js?v=202612300015"></script><script src="js/sitio.js?v=202612281714"></script>
+<script src="js/piezas.js?v=202612301633"></script><script src="js/datos.js?v=202612301633"></script><script src="js/sitio.js?v=202612281714"></script>
 <script>
 {
 const M=window.MES,AR=LC.AR,E=LC.esc;
@@ -177,7 +177,7 @@ function vPer(){
 }
 function vLis(){
  const its=items.filter(vis).sort((a,b)=>a.fecha.localeCompare(b.fecha));
- return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b></td><td>${x.pub?'<span class="rst pub">Publicado</span>':cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div>`;
+ return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b></td><td>${x.pub?'<span class="rst pub">Publicado</span>':cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div><p class="small" style="margin-top:12px">Las horas son sugeridas según el tipo de pieza: recetas a la tardecita (19 h), cuando la gente llega a casa y piensa qué cocinar; institucional, calidad y lugares al mediodía; la respuesta de cada encuesta a la noche. Son una guía, se ajustan cuando haga falta.</p>`;
 }
 function resumen(){
  const el=document.getElementById('rvres');
@@ -196,7 +196,7 @@ function abrir(id){
  const r=x.reel&&M.reels.find(r=>r.id===x.reel);
  document.getElementById('dlgc').innerHTML=`<div class="md"><div class="vw ${v?'v':''}">${carHTML(sl,v?'story':'feed')}</div>
  <div class="inf"><div class="row"><span class="chip l"><span class="dot" style="background:var(--${AR[x.area].c});box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)"></span>${AR[x.area].n}</span><span class="chip l">${x.formato}${x.formato==='Carrusel'?' · '+sl.length+' láminas':''}${r?' · '+r.dur:''}</span></div>
- <h2>${E(x.titulo)}</h2><p class="sub">${fl(x.fecha)}${x.hora?' · '+x.hora+' h':''}${x.plantillas?' · Plantillas '+E(x.plantillas):''}</p>
+ <h2>${E(x.titulo)}</h2><p class="sub">${fl(x.fecha)}${x.hora?' · '+x.hora+' h'+(x.pub||x.prog?'':' (sugerida)'):''}${x.plantillas?' · Plantillas '+E(x.plantillas):''}</p>
  ${x.copy?`<div><div class="row" style="justify-content:space-between;margin-bottom:8px"><b style="font-family:var(--fb)">Texto del posteo</b><button class="btn" id="copiar">Copiar texto</button></div><div class="cp" id="cp">${E(x.copy)}</div></div>`:''}
  ${r?`<a class="btn p" href="reels.html#${r.id}">Ver guion y storyboard</a>`:''}
  ${x.files?`<div><b style="font-family:var(--fb);display:block;margin-bottom:8px">Descargar</b><div class="row">${x.files.map(f=>`<a class="btn" href="${f[0]}" download>${E(f[1])}</a>`).join('')}</div></div>`:''}
