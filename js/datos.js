@@ -124,7 +124,7 @@ Guardalo para la semana. ¿Cuál hacés primero?`,
 
 Felices fiestas, de parte de las familias que hacen Las Camelias.`,
  pend:'Publicado el 24/12 a las 11:00 en Instagram y Facebook, posteo y story.'},
-{id:'p10',fecha:'2026-12-31',hora:'11:00',area:'gente',formato:'Posteo',plantillas:'Fiestas',titulo:'Fin de año: por lo que nos une',files:[['export/2026-12-31-fin-de-ano-posteo.png','Posteo 4:5'],['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],
+{id:'p10',prog:true,fecha:'2026-12-31',hora:'11:00',area:'gente',formato:'Posteo',plantillas:'Fiestas',titulo:'Fin de año: por lo que nos une',files:[['export/2026-12-31-fin-de-ano-posteo.png','Posteo 4:5'],['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],
  slides:[{t:'fiesta',foto:'v-brindis-90.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nnos une.',sub:'Feliz 2027.'}],
  copy:`Este año brindamos por lo que lleva tiempo y por los momentos que nos unen.
 Que el 2027 nos encuentre unidos, celebrando lo importante.
@@ -239,7 +239,7 @@ stories:[
  {id:'s6',fecha:'2027-01-08',hora:'11:00',area:'lugares',titulo:'Dónde comprar',p:{t:'donde',foto:'l-local-frente.jpg',pos:'center 30%',titulo:'¿Dónde comprar?',items:[['local','9 locales propios'],['link','Tienda online'],['camion','Delivery desde Almagro y por Rappi']],link:'linktr.ee/pollolascamelias'}},
  {id:'s7',fecha:'2027-01-12',hora:'13:00',area:'comida',titulo:'Caja de preguntas',p:{t:'pregunta',foto:'c-mila-mano.jpg',pos:'center',pregunta:'¿Qué cocinás cuando no hay ganas de cocinar?'}},
  {id:'s9',pub:true,fecha:'2026-12-24',area:'gente',titulo:'Saludo de Nochebuena',files:[['export/2026-12-24-nochebuena-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-noche-2-mesa-larga.jpg',pos:'center',kicker:'24 de diciembre',titulo:'Que la mesa\nsea larga.',sub:'Felices fiestas.'}},
- {id:'s10',fecha:'2026-12-31',hora:'11:00',area:'gente',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-brindis-90.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nnos une.',sub:'Feliz 2027.'}},
+ {id:'s10',prog:true,fecha:'2026-12-31',hora:'11:00',area:'gente',titulo:'Saludo de fin de año',files:[['export/2026-12-31-fin-de-ano-story.png','Story 9:16']],p:{t:'fiesta',foto:'v-brindis-90.jpg',pos:'center',kicker:'31 de diciembre',titulo:'Por lo que\nnos une.',sub:'Feliz 2027.'}},
  {id:'s8',fecha:'2027-01-15',hora:'13:00',area:'calidad',titulo:'Encuesta: packs nuevos',p:{t:'encuesta',foto:'p-todos.jpg',pos:'center',pregunta:'¿Ya viste los packs nuevos?',opciones:['Sí, ya los tengo','Todavía no']}},
  {id:'s11',fecha:'2027-01-19',hora:'18:00',area:'comida',titulo:'Encuesta: ¿con qué va el pollo a la parrilla?',p:{t:'encuesta',foto:'c-pollo-parrilla.jpg',pos:'center',pregunta:'¿El pollo a la parrilla va con…?',opciones:['Chimichurri','Limón y sal']}},
  {id:'s12',fecha:'2027-01-22',hora:'13:00',area:'calidad',titulo:'Encuesta: desde qué año',p:{t:'encuesta',quiz:true,pregunta:'¿Desde cuándo cría pollo Las\u00a0Camelias?',opciones:['Entre 1930 y 1940','Entre 1950 y 1960','Entre 1970 y 1980']}},
