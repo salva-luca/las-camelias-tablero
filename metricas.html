@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Las Camelias · Redes</title>
+<link rel="icon" type="image/png" href="brand/favicon.png">
+<link rel="apple-touch-icon" href="brand/favicon.png">
+<meta name="claude:search" content="Métricas de las redes de Las Camelias: cómo rinde cada publicación contra la base propia de la cuenta, mejores franjas y días, formatos y lo más fuerte del año.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/marca.css?v=202612301633"><link rel="stylesheet" href="css/sitio.css">
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:34px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.kpi .lb{font:700 13px/1.3 var(--fb);text-transform:uppercase;letter-spacing:.06em;color:var(--sub)}
+.kpi .v{font:900 46px/1 var(--fb);margin:10px 0 8px;font-variant-numeric:tabular-nums}
+.kpi .v small{font-size:20px;font-weight:700;margin-left:4px}
+.kpi p{margin:0;font-size:14px;color:var(--sub)}
+.kpi p b{color:var(--ink)}
+.blk{margin:0 0 40px}
+.blk h2{font:900 28px/1.1 var(--fb);margin:0 0 6px}
+.blk>.small{margin:0 0 16px;max-width:760px;font-size:15px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font:700 17px/1.2 var(--fb);margin:0 0 4px}
+.card .small{margin:0 0 16px}
+.bars{display:grid;gap:10px}
+.br{display:grid;grid-template-columns:150px 1fr 64px;gap:10px;align-items:center;font-size:14px;border-radius:8px;padding:2px 0}
+.br:hover{background:color-mix(in srgb,var(--line) 45%,transparent)}
+.br .k{font-weight:600}
+.br .k small{display:block;font-weight:400;color:var(--sub);font-size:12px}
+.br .tr{height:14px;position:relative}
+.br .tr i{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--acc);min-width:2px}
+.br.mute .tr i{background:light-dark(#C9BDAD,#5A4D45)}
+.br .n{font:700 14px/1 var(--fb);text-align:right;font-variant-numeric:tabular-nums}
+.ref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--sub);opacity:.6}
+.cols{display:flex;align-items:flex-end;gap:6px;height:200px;padding-top:10px;border-bottom:1px solid var(--line)}
+.cols div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative}
+.cols div i{display:block;width:70%;max-width:34px;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}
+.cols div:hover i{filter:brightness(1.15)}
+.cols div b{font:700 11px/1 var(--fb);margin-bottom:4px;font-variant-numeric:tabular-nums}
+.cx{display:flex;gap:6px;margin-top:6px}.cx span{flex:1;text-align:center;font-size:12px;color:var(--sub)}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th{text-align:left;font:700 12px/1.2 var(--fb);text-transform:uppercase;letter-spacing:.05em;color:var(--sub);padding:8px 10px;border-bottom:1px solid var(--line)}
+table.t td{padding:10px;border-bottom:1px solid var(--line);vertical-align:middle}
+table.t td.num,table.t th.num{text-align:right;font-variant-numeric:tabular-nums}
+table.t tr:hover td{background:color-mix(in srgb,var(--line) 35%,transparent)}
+table.t a{color:inherit}
+.pill{display:inline-block;font:700 12px/1 var(--fb);border-radius:6px;padding:5px 8px;white-space:nowrap}
+.pill.up{background:light-dark(#DDF1E6,#1E3A2B);color:light-dark(#145A35,#9FE0BD)}
+.pill.eq{background:light-dark(#EFE8DD,#2E2622);color:var(--sub)}
+.pill.wait{background:light-dark(#FFF1C2,#3A3212);color:light-dark(#6B5200,#F3D77A)}
+.concl{background:var(--card);border:1px solid var(--line);border-left:0;border-radius:14px;padding:18px 20px;font-size:16px;margin-top:16px}
+.concl b{font-family:var(--fb)}
+.scroll{overflow-x:auto}
+@media (max-width:640px){.br{grid-template-columns:110px 1fr 54px}.kpi .v{font-size:38px}}
+</style>
+</head>
+<body>
+<header class="hero band"><img class="gal" src="brand/grabado-gallina-blanco.png" alt=""><div class="wrap">
+<h1>Métricas</h1>
+<p class="lead" id="lead">Cómo rinde la cuenta de Instagram, medida contra su propia base y no por seguidores.</p>
+</div></header>
+<main class="band"><div class="wrap">
+<div class="kpis" id="kpis"></div>
+
+<section class="blk">
+<h2>Lo que publicamos desde el 22 de diciembre</h2>
+<p class="small">La interacción (me gusta, comentarios, compartidos y guardados sobre el alcance) se compara desde el primer día. El alcance sigue sumando durante la primera semana, así que se compara con la base cuando la pieza cumple 7 días.</p>
+<div class="card scroll"><table class="t" id="nuestro"></table></div>
+</section>
+
+<section class="blk">
+<h2>Cuándo funciona mejor</h2>
+<p class="small">Interacción mediana de las publicaciones del año según cuándo salieron. La línea punteada es la base de la cuenta.</p>
+<div class="grid2"><div class="card"><h3>Por franja horaria</h3><p class="small">Hora de Argentina</p><div class="bars" id="franjas"></div></div>
+<div class="card"><h3>Por día</h3><p class="small">Sábado y domingo tienen muy pocas publicaciones: tomarlos como pista, no como regla.</p><div class="bars" id="dias"></div></div></div>
+<div class="concl" id="conclHora"></div>
+</section>
+
+<section class="blk">
+<h2>Qué formato rinde</h2>
+<p class="small">Alcance e interacción medianos de cada formato en el año.</p>
+<div class="grid2"><div class="card"><h3>Alcance mediano</h3><p class="small">Personas distintas que vieron cada publicación</p><div class="bars" id="formatos"></div></div>
+<div class="card"><h3>Interacción mediana</h3><p class="small">Sobre el alcance de cada publicación. La línea punteada es la base</p><div class="bars" id="formatosT"></div></div></div>
+</section>
+
+<section class="blk">
+<h2>Lo más fuerte del año</h2>
+<p class="small">Las publicaciones con más interacciones de 2026. Las colaboraciones con cocineros y creadores son las que más mueven la cuenta.</p>
+<div class="card scroll"><table class="t" id="top"></table></div>
+</section>
+<p class="small" id="fuente"></p>
+</div></main>
+<footer class="band foot"><div class="wrap">Las Camelias · métricas de redes</div></footer>
+<script src="js/piezas.js?v=202612301633"></script><script src="js/datos.js?v=202612301641"></script><script src="js/metricas.js?v=202612301737"></script><script src="js/sitio.js?v=202612301737"></script>
+<script>
+{
+const D=window.MET,B=D.base;
+const nf=new Intl.NumberFormat('es-AR');const N=x=>nf.format(x);const P=x=>(Math.round(x*10)/10).toLocaleString('es-AR')+' %';
+const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const fd=s=>{const [y,m,d]=s.split('-');return `${+d} ${MES[m-1]}`};
+const med=a=>{if(!a.length)return 0;const s=[...a].sort((x,y)=>x-y),h=s.length>>1;return s.length%2?s[h]:(s[h-1]+s[h])/2};
+const ours=D.nuestro,ti=med(ours.map(r=>r.tasa));
+document.getElementById('lead').textContent=`Cómo rinde la cuenta de Instagram, medida contra su propia base y no por seguidores. Datos al ${fd(D.corte)} de ${D.corte.slice(0,4)}.`;
+const x=ti/B.tasa;
+document.getElementById('kpis').innerHTML=[
+ ['Interacción de lo nuestro',P(ti),`<b>${x>=1?(Math.round(x*10)/10).toLocaleString('es-AR')+' veces':'cerca de'}</b> la base de la cuenta\u00a0(${P(B.tasa).replace(' ','\u00a0')})`],
+ ['Base de alcance',N(B.alcance),`Alcance mediano por publicación, julio a diciembre (${B.n} publicaciones)`],
+ ['Stories',N(D.historias.alcance_nuestras),`Alcance mediano de las ${D.historias.nuestras} stories desde el 22/12. Base: ${N(D.historias.base)}`],
+ ['Publicado',ours.length+'<small>piezas</small>',`En el feed desde el 22/12, más ${D.historias.nuestras} stories`]
+].map(k=>`<div class="kpi"><div class="lb">${k[0]}</div><div class="v">${k[1]}</div><p>${k[2]}</p></div>`).join('');
+
+document.getElementById('nuestro').innerHTML=`<thead><tr><th>Fecha</th><th>Pieza</th><th>Área</th><th class="num">Alcance</th><th class="num">Interacción</th><th>Contra la base</th></tr></thead><tbody>${ours.slice().reverse().map(r=>{
+ const it=r.tasa/B.tasa;const pi=it>=1.15?`<span class="pill up">Interacción ×${(Math.round(it*10)/10).toLocaleString('es-AR')}</span>`:`<span class="pill eq">Interacción cerca de la base</span>`;
+ const pa=r.dias<7?`<span class="pill wait">Alcance sumando · ${r.dias===0?'salió hoy':r.dias===1?'1 día':r.dias+' días'}</span>`:(r.indice>=1?`<span class="pill up">Alcance ×${(Math.round(r.indice*10)/10).toLocaleString('es-AR')}</span>`:`<span class="pill eq">Alcance ${Math.round(r.indice*100)} % de la base</span>`);
+ return `<tr><td>${fd(r.fecha)} · ${r.hora}</td><td><a href="${E(r.link)}" target="_blank" rel="noopener"><b>${E(r.titulo)}</b></a><br><span class="small">${r.formato}</span></td><td>${E(r.area)}</td><td class="num">${N(r.alcance)}</td><td class="num">${P(r.tasa)}</td><td>${pi} ${pa}</td></tr>`}).join('')}</tbody>`;
+
+function bars(id,rows,val,fmt,ref,lab){
+ const mx=Math.max(...rows.map(val),ref||0)*1.08;
+ document.getElementById(id).innerHTML=rows.map(r=>`<div class="br${r.n<4?' mute':''}" title="${E(lab(r))}: ${fmt(val(r))} · ${r.n} publicaciones"><div class="k">${E(lab(r))}<small>${r.n} publicaciones</small></div><div class="tr"><i style="width:${val(r)/mx*100}%"></i>${ref?`<span class="ref" style="left:${ref/mx*100}%"></span>`:''}</div><div class="n">${fmt(val(r))}</div></div>`).join('');
+}
+const lb=r=>r.k.replace(/^\d /,'');
+bars('franjas',D.franjas,r=>r.tasa,P,B.tasa,lb);
+bars('dias',D.dias,r=>r.tasa,P,B.tasa,lb);
+bars('formatos',D.formatos.slice().sort((a,b)=>b.alcance-a.alcance),r=>r.alcance,N,0,r=>r.k);
+const bf=D.franjas.slice().sort((a,b)=>b.tasa-a.tasa)[0],wf=D.franjas.slice().sort((a,b)=>a.alcance-b.alcance)[0];
+document.getElementById('conclHora').innerHTML=`<b>Lectura:</b> la mejor interacción llega a la <b>${lb(bf).toLowerCase()}</b> (${P(bf.tasa)}), cuando la gente vuelve a casa y piensa qué cocinar: ahí van las recetas. La <b>${lb(wf).toLowerCase()}</b> es la franja de menor alcance. Institucional y lugares quedan al mediodía.`;
+
+bars('formatosT',D.formatos.slice().sort((a,b)=>b.tasa-a.tasa),r=>r.tasa,P,B.tasa,r=>r.k);
+document.getElementById('top').innerHTML=`<thead><tr><th>Fecha</th><th>Publicación</th><th class="num">Alcance</th><th class="num">Interacciones</th><th class="num">Interacción</th></tr></thead><tbody>${D.top.map(r=>`<tr><td>${fd(r.fecha)}</td><td><a href="${E(r.link)}" target="_blank" rel="noopener">${E(r.texto)}</a><br><span class="small">${r.formato}</span></td><td class="num">${N(r.alcance)}</td><td class="num">${N(r.inter)}</td><td class="num">${P(r.tasa)}</td></tr>`).join('')}</tbody>`;
+document.getElementById('fuente').textContent=`Fuente: Meta Business Suite, exportación del ${fd(D.corte)}. ${D.total} publicaciones de Instagram en el año. Base: mediana de julio al 21 de diciembre. Se actualiza cada semana.`;
+}
+</script>
+</body>
+</html>

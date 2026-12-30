@@ -124,7 +124,7 @@
 <footer class="band foot"><div class="wrap">Las Camelias · primer calendario de contenido · se presenta en la reunión del 17/12</div></footer>
 <dialog id="dlg" aria-label="Detalle de la pieza"><button class="btn x" id="cerrar" aria-label="Cerrar">✕</button><div id="dlgc"></div></dialog>
 
-<script src="js/piezas.js?v=202612301633"></script><script src="js/datos.js?v=202612301641"></script><script src="js/sitio.js?v=202612281714"></script>
+<script src="js/piezas.js?v=202612301633"></script><script src="js/datos.js?v=202612301641"></script><script src="js/sitio.js?v=202612301737"></script>
 <script>
 {
 const M=window.MES,AR=LC.AR,E=LC.esc;
@@ -179,7 +179,7 @@ function vPer(){
 }
 function vLis(){
  const its=items.filter(vis).sort((a,b)=>a.fecha.localeCompare(b.fecha));
- return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b></td><td>${x.pub?'<span class="rst pub">Publicado</span>':cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div><p class="small" style="margin-top:12px">Las horas son sugeridas según el tipo de pieza: recetas a la tardecita (19 h), cuando la gente llega a casa y piensa qué cocinar; institucional, calidad y lugares al mediodía; la respuesta de cada encuesta a la noche. Son una guía, se ajustan cuando haga falta.</p>`;
+ return `<div class="scroll" style="margin-top:22px"><table class="stack lis"><thead><tr><th>Pieza</th><th>Fecha</th><th>Formato</th><th>Área</th><th>Tema</th><th>Revisión</th></tr></thead><tbody>${its.map(x=>`<tr><td><button class="it" data-id="${x.id}"><div class="pzw">${x.tipo==='story'?LC.pieza(x.p,'story'):LC.pieza(x.slides[0],x.slides[0].fmt||'feed')}</div></button></td><td>${fl(x.fecha)}${x.hora?' · '+x.hora:''}</td><td>${x.formato}</td><td>${AR[x.area].n}</td><td><b>${E(x.titulo)}</b></td><td>${x.pub?'<span class="rst pub">Publicado</span>':cargado&&!falla?`<span class="rst ${estado(x.id)}">${EST[estado(x.id)]}</span>`:''}</td></tr>`).join('')}</tbody></table></div><p class="small" style="margin-top:12px">Las horas son sugeridas según lo que rindió la cuenta en 2026 (ver Métricas): recetas a la tardecita (19 h), la franja con mejor interacción; institucional, calidad y lugares al mediodía; la respuesta de cada encuesta a la noche. Son una guía, se ajustan cuando haga falta.</p>`;
 }
 function resumen(){
  const el=document.getElementById('rvres');
