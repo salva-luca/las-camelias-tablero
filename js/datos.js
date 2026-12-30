@@ -19,8 +19,8 @@ Hacer las cosas bien lleva tiempo. Acá te lo vamos a mostrar.
 #pollolascamelias #tradicionavicola #purosaborpuropollo #lascameliasysugente`,
  pend:'Publicado el 22/12 en Instagram y Facebook. Fijalo arriba del perfil desde la app de Instagram.'},
 
-{id:'p2',fecha:'2026-12-29',hora:'19:00',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 31',
- slides:[{t:'portada',foto:'c-pollo-entero-mesa.jpg',pos:'60% center',titulo:'Pollo entero al horno',sub:'para el 31, sin vueltas',fmt:'story'}],
+{id:'p2',pub:true,fecha:'2026-12-29',hora:'19:00',area:'comida',formato:'Reel',reel:'r1',plantillas:'T2 portada',titulo:'Pollo entero para el 31',
+ slides:[{t:'portada',foto:'r1-portada-dorado.jpg',pos:'center',titulo:'Pollo entero al\u00a0horno',sub:'para el 31, sin vueltas',fmt:'story'}],
  copy:`Para el 31, un pollo entero al horno y listo. Limón, ajo, papas y una hora y media de horno. Mientras se hace, vos disfrutás la noche.
 
 Ingredientes:
@@ -56,8 +56,8 @@ Todos los meses te vamos a presentar a una de las familias que hacen posible lo 
 #FamiliasLasCamelias`,
  pend:'Con los datos y la frase que mandó Lean: Estación Yeruá, 8 años con Las Camelias.'},
 
-{id:'p4',fecha:'2026-12-30',hora:'12:30',area:'comida',formato:'Reel',reel:'r2',plantillas:'T2 portada',titulo:'Algo fresco para el 31',
- slides:[{t:'portada',foto:'c-ensalada-top.jpg',pos:'center',titulo:'Algo fresco para el 31',sub:'15 minutos, sin horno',fmt:'story'}],
+{id:'p4',prog:true,fecha:'2026-12-30',hora:'12:30',area:'comida',formato:'Reel',reel:'r2',plantillas:'T2 portada',titulo:'Algo fresco para el 31',
+ slides:[{t:'portada',foto:'c-ensalada-top.jpg',pos:'center',titulo:'Algo\u00a0fresco para\u00a0el\u00a031',sub:'15 minutos, sin horno',fmt:'story'}],
  copy:`El 31 hace calor y nadie quiere prender el horno. Bife de pechuga a la plancha, hojas verdes, tomates y limón. 15 minutos.
 
 · 2 bifes de pechuga Las Camelias
@@ -299,3 +299,5 @@ reels:[
   {t:'14 a 16 s',plano:'El pollo en la tabla.',pantalla:'Y a la mesa',foto:'r5-7-tabla.jpg',est:'hay'},
   {t:'16 a 19 s',plano:'Placa final.',placa:true,est:'hay'}]}
 ]};
+/* Lo programado en Meta (prog:true) pasa a «Publicado» solo cuando llega su fecha y hora (Argentina). */
+(function(){const now=Date.now();[...window.MES.posts,...window.MES.stories].forEach(x=>{if(x.prog&&!x.pub){const t=Date.parse(x.fecha+'T'+(x.hora||'09:00')+':00-03:00');if(now>=t)x.pub=true}})})();
